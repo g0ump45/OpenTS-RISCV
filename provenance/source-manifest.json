@@ -1,0 +1,5134 @@
+[
+  {
+    "path": "ACKNOWLEDGEMENTS.md",
+    "sha256": "9e4b7eef8f89e704b3e193754cd77cfad3ff2a4771276f1521406b9ff1f59d4f"
+  },
+  {
+    "path": "cmake/GitStamp.cmake",
+    "sha256": "647702c86a8946f6ad9e5b79b8d8ad8b46d7b25dcf0284a62aa45c1cf75f69f0"
+  },
+  {
+    "path": "cmake/toolchains/clang-cl-msvc.cmake",
+    "sha256": "018703b94a0c27c4f6dfea30264f7a35937501ae13ba5119840d8e5f71b25561"
+  },
+  {
+    "path": "cmake/toolchains/clang-cl-rc-rules.cmake",
+    "sha256": "2c33159803bdd8d679c2927e967836a561f637b7bd20e4d62f7e554b27d2e29c"
+  },
+  {
+    "path": "CMakeLists.txt",
+    "sha256": "12e8800576d59690a42dbcedc9c5e1f681bdb5434c2c16112481aaf45b51a021"
+  },
+  {
+    "path": "code/_alpha.cpp",
+    "sha256": "1e67ac7576f5d0d98d7b53f739a0ed0b102c6951fc316ab7941150fe3b97c863"
+  },
+  {
+    "path": "code/_alpha.h",
+    "sha256": "8a9ff08b4e5722b1af0941b561825e1a537ec9bf0dd01baafbc123c4a91b4f6c"
+  },
+  {
+    "path": "code/_astar.cpp",
+    "sha256": "82903af11b2847bb22bfd0d64081200a94b046868a8c86a8087f2513e34d7f32"
+  },
+  {
+    "path": "code/_astar.h",
+    "sha256": "87f5fcaf25a4f0b166bde69ee95ec8c5fa4033b2458c22c49244629150b0847a"
+  },
+  {
+    "path": "code/_audio.cpp",
+    "sha256": "1ae4adce83345972cd727031c904b0ef6a0674a69b31e85909eada1c205585a9"
+  },
+  {
+    "path": "code/_bench.cpp",
+    "sha256": "d0001b07e67d982e40bf74d0a7586069859f980ea10a1bc0284154ba21d68e2e"
+  },
+  {
+    "path": "code/_bench.h",
+    "sha256": "66dbaf969439a8378e3a5a4cf427d2d3bc7279167d9ae27cd4e4aa45279158f0"
+  },
+  {
+    "path": "code/_command.cpp",
+    "sha256": "aec690479880417b3f1d1fe35ae1d1c8361d3362dd77475b9f93d582e1153ccb"
+  },
+  {
+    "path": "code/_command.h",
+    "sha256": "7b88c99b13d7f16eeafb8bb655617299e0123cadec74ce9ea12fbf14fec70c1e"
+  },
+  {
+    "path": "code/_convert.cpp",
+    "sha256": "ecbaa083ce212f5a97d662492222285ec8c9f8e47cf2c94213cf751cfae93732"
+  },
+  {
+    "path": "code/_convert.h",
+    "sha256": "098347e8c792299f2c78257065844c002f6270e625b097718d028812647a7e08"
+  },
+  {
+    "path": "code/_deploymentconfig.cpp",
+    "sha256": "ea7836406ea83bce0570a5e7ebd9f0d6a6bea84f5fa932e15529e32d4282af81"
+  },
+  {
+    "path": "code/_deploymentconfig.h",
+    "sha256": "ff1d6908e90d88efcefc7a3726fb2492faa9cd0ca6efe2e149d22e862a61d591"
+  },
+  {
+    "path": "code/_desyncdlg.cpp",
+    "sha256": "c3660f0a05d3a05cd49afd26f3f3c2afbd3a832540ba99645e4a7fd0e42201a8"
+  },
+  {
+    "path": "code/_event.cpp",
+    "sha256": "7452ebb2fc3e1eea12d18a464c426319b42af55ef8302bcdf44e96211a70a6a6"
+  },
+  {
+    "path": "code/_font.cpp",
+    "sha256": "50c19e53951172a7a5f2cab902a0cc60f1d1f340f1339331d3857a261ac01f26"
+  },
+  {
+    "path": "code/_font.h",
+    "sha256": "972c2bc571408f388f58e03013259ef7c31fa1789dbebfeef9258e46746a44d6"
+  },
+  {
+    "path": "code/_house.h",
+    "sha256": "cce2aab3063cc0a2a0388546262bce076cb707249ea615416c82319ef69d1a95"
+  },
+  {
+    "path": "code/_infantr.h",
+    "sha256": "c4c17f4f9e08dbf62a877e50a830e362b99f8fcf7975c81e12917d46de7b3acf"
+  },
+  {
+    "path": "code/_isotile.cpp",
+    "sha256": "a43f383d467dc789348f966950cb047c39608352c108fd4d04eca62a0223f1fa"
+  },
+  {
+    "path": "code/_isotile.h",
+    "sha256": "625558f44451d3584163f821a4534be294383e45379257fd9a6b784b806cac67"
+  },
+  {
+    "path": "code/_keyboar.cpp",
+    "sha256": "f41b58c1d687511ddb5c7d6814b21589296da8c4b693b672ef956633f9e8267e"
+  },
+  {
+    "path": "code/_keyboar.h",
+    "sha256": "4b8e9339f6d3a342c16f4753915e4f6d4542b619a42a1f49e051b1adf5050156"
+  },
+  {
+    "path": "code/_logic.cpp",
+    "sha256": "08ec37a7b8fcfcc9ced181a66a4378ee223f2485d5a5ea6128923bcba3c97588"
+  },
+  {
+    "path": "code/_logic.h",
+    "sha256": "0ddbacf637d34bf9a680e1155281d6a272b701290e930a0ee22ba15daceb466d"
+  },
+  {
+    "path": "code/_map.cpp",
+    "sha256": "787f865966c2195bf9ad50269f332aaf6558bd1677458ef2176b58e86ad6fab2"
+  },
+  {
+    "path": "code/_map.h",
+    "sha256": "a59aa3e289faeba42724f9098176a35d74ee76292b74912a21a8290db0dc6549"
+  },
+  {
+    "path": "code/_milsectmr.cpp",
+    "sha256": "6009223221153ed04e5d25157f1cd457723d3b9398cfba37823508599c3bb7a8"
+  },
+  {
+    "path": "code/_milsectmr.h",
+    "sha256": "4490de1c0322db4caeaeab841689b4d453c94d90a1408d8837012b4493888cdd"
+  },
+  {
+    "path": "code/_mission.cpp",
+    "sha256": "6c2465f7d8dbe86bf3c5046d0857cf646e09915a7c73e72bb97ebc448fea4fb0"
+  },
+  {
+    "path": "code/_mission.h",
+    "sha256": "b47dfcb53532a0022f1556b486ec4e06d942b6aecc42b3c494de2a2933e196ea"
+  },
+  {
+    "path": "code/_mixfile.cpp",
+    "sha256": "d19eca97786150ef8d154d2057bb51fadb44c9dfd35cfee01e46f402935a8548"
+  },
+  {
+    "path": "code/_mixfile.h",
+    "sha256": "7b6c9ace74634307d6ea91bcbab3019f2e0968439a9c21e12756c4a47f4c259f"
+  },
+  {
+    "path": "code/_mono.cpp",
+    "sha256": "9743985c9294ddb1787414b5001ef6d77bc40148b6042381655d6d8ef2cf687d"
+  },
+  {
+    "path": "code/_mono.h",
+    "sha256": "226894fcf9aeb09b87b1497f8666bbf809435327fe36f4105238bbab321b64a6"
+  },
+  {
+    "path": "code/_palette.cpp",
+    "sha256": "877e5023a8a7d1e66d64ffea49d89226b47879fa113807eda8637067c40a2bbe"
+  },
+  {
+    "path": "code/_palette.h",
+    "sha256": "3dc0031792cc9a0f0c0ff755a506cc57781d87ca3bd18bcbe52cbff6f28ad12a"
+  },
+  {
+    "path": "code/_pk.cpp",
+    "sha256": "0be2f54c09986f5bf031cc33aec6bf87aa22ad881831bb1b33240576e0c30411"
+  },
+  {
+    "path": "code/_pk.h",
+    "sha256": "7f884ed018e9202c324e410470152294dee43aa8226456bd3da27bdab18c8ba6"
+  },
+  {
+    "path": "code/_rand.cpp",
+    "sha256": "23847613009e88be7843019ee9c13cbe0eaad28a95285dfacce2414a9ed7bfff"
+  },
+  {
+    "path": "code/_rand.h",
+    "sha256": "13789f1c3bc6d4a46db9dcbbac026d4dde9a46a9066a1d5decfec791356d6199"
+  },
+  {
+    "path": "code/_rect.cpp",
+    "sha256": "0738edc6f36271c63040879987a4feb12e134d9f297fbfb326bf126296bc8525"
+  },
+  {
+    "path": "code/_rect.h",
+    "sha256": "83ca6332d4b564747598b3d7e2cb8f143daf194d88a2b0e5d84fc4a180e7cee6"
+  },
+  {
+    "path": "code/_rtti.cpp",
+    "sha256": "6e99a98a830fe5070528410c98e270af58434fbc9c4da9148db69626122c6183"
+  },
+  {
+    "path": "code/_rtti.h",
+    "sha256": "bb7c23a4c4c870b52ca507d0af3a3d0257f6d02e41b54575d46135cd59973da4"
+  },
+  {
+    "path": "code/_rules.cpp",
+    "sha256": "5a888cab9a426c72df9803fdcdab6b5be8eb243a34e0acc79d4b2ec861f3dfb8"
+  },
+  {
+    "path": "code/_rules.h",
+    "sha256": "d0b2bc7383015aa555cce9faa48f89ada1ae4167f14938bc01e36fc32354d77d"
+  },
+  {
+    "path": "code/_savemgr.cpp",
+    "sha256": "069654108fbf37a033d90f2607995067fca1bba070aa72de4a464803527d54a2"
+  },
+  {
+    "path": "code/_script.cpp",
+    "sha256": "b3ae5eab09fdaeb7a4f4a9db85e7c0959e3252f35431c75f69b068d814eb52ee"
+  },
+  {
+    "path": "code/_script.h",
+    "sha256": "2875e9ce47ef22fa7fad2b2dffa719caccc5786fee209748319211f4c3424cc4"
+  },
+  {
+    "path": "code/_source.cpp",
+    "sha256": "1dbaa0389d0ff1509d0038a1eb2ce99868e6e9d93652d56831f62330f8cc39d4"
+  },
+  {
+    "path": "code/_source.h",
+    "sha256": "4738335430a388f5a8df756ab8bc0bfbbffb22e54c6a38051e442e6c55b105a2"
+  },
+  {
+    "path": "code/_surface.cpp",
+    "sha256": "3a7bcecc5081b0e84d674fca02a55166f58f74ec83f9ff60dcaaf8e8cdd8d3d6"
+  },
+  {
+    "path": "code/_surface.h",
+    "sha256": "dbad43f062794e848bc5d6872e608657454843e0d398bc641400adb42325f928"
+  },
+  {
+    "path": "code/_syncrec.cpp",
+    "sha256": "1c6cc7d5c2a5a115691feaa5b1c12302d691e337fd080188c51e4bb3dd003fe8"
+  },
+  {
+    "path": "code/_tactica.cpp",
+    "sha256": "9795363f3aee087c8fc8b54fa3fb2360e552f2a68d2d786ff17b0a12089f5a68"
+  },
+  {
+    "path": "code/_tactica.h",
+    "sha256": "bcde41edc5677c72a35c6aed987facf7399adde0e74e25e5061e7ccb7c0f2238"
+  },
+  {
+    "path": "code/_theater.cpp",
+    "sha256": "76e4c41dc8d4f71c30cea15d4520e2a62f61c3005b6af2ebe0e2a11ba7a06511"
+  },
+  {
+    "path": "code/_theater.h",
+    "sha256": "ef98a5455f38fa59396cc6e89eaedb6aa390bcefbdac0574fcbdf2a1eb0fe18b"
+  },
+  {
+    "path": "code/_timer.cpp",
+    "sha256": "1b6c9b6fb16699bda45f56fbe0deb9e3bfec0e49a443348a39e7da86443ffd6a"
+  },
+  {
+    "path": "code/_timer.h",
+    "sha256": "0afd82d889293c1be37a89f8cbc707dd30318276b084232389b79323501e5140"
+  },
+  {
+    "path": "code/_tooltip.cpp",
+    "sha256": "eb744133ed61deef4bb80d3051c777f4d3c574809b606c7bf6fa6ce0c5ea7f1a"
+  },
+  {
+    "path": "code/_tooltip.h",
+    "sha256": "defca7836c646c9aeb9121c0301d57bd2def0eae53ca00c4a3ae0f657c5b908f"
+  },
+  {
+    "path": "code/_uicontrol.cpp",
+    "sha256": "4b2d191e2bd387774a8c6bccabcbab09318756e6a833ae50e7fc5cf6e63007bb"
+  },
+  {
+    "path": "code/_uicontrol.h",
+    "sha256": "3315a156379163c0615e47e22f6372a6107a8f4f7a53349d861b7d9f2045d958"
+  },
+  {
+    "path": "code/_vanim.cpp",
+    "sha256": "f36ea13f9a2f918e921d9cb449463fcd54ffd4854918f6ac70b3368a0ab2d062"
+  },
+  {
+    "path": "code/_vanim.h",
+    "sha256": "09ec9428670254824c45c1c9c2d8b9a9837491e6d14f54c5bfad736968dda3bd"
+  },
+  {
+    "path": "code/_voxel.cpp",
+    "sha256": "3354f5e3410e4670b6bd86e4fc9333aba6523d5132eb1c06991dcf4633b1b91a"
+  },
+  {
+    "path": "code/_voxel.h",
+    "sha256": "dcc684cc0441d48f8f6eb53dc598737afc80ba726f7b7f4cfcca1ae2e79bfc25"
+  },
+  {
+    "path": "code/_vqa.h",
+    "sha256": "5ad8226ada82b93a6259d249374318b4bcb943c9b0c8ed064085dcc1fdeba339"
+  },
+  {
+    "path": "code/_warhead.cpp",
+    "sha256": "fa23dfa143374d326f5dda966a12eb658d3a7672ef9bf65ae116cb7096468e3c"
+  },
+  {
+    "path": "code/_warhead.h",
+    "sha256": "bf8b556aa0d965450b9dba358effac82ee39349a7965fae713c5d3628cd53765"
+  },
+  {
+    "path": "code/_weapon.cpp",
+    "sha256": "041c7d68b0e0eff7d176298c18825bbe91ddde8f07d432d9a388d476c3ee9bbc"
+  },
+  {
+    "path": "code/_weapon.h",
+    "sha256": "1b0a637c766985c944dd6868c787fc84755bee8e18fd9b04a3526059cfacfe9f"
+  },
+  {
+    "path": "code/_wsproto.cpp",
+    "sha256": "1106d833fc3cdc1f4d83ff6b73379d8a3825768b7b1369be9be54dec20e4daf8"
+  },
+  {
+    "path": "code/_wsproto.h",
+    "sha256": "a56702f5ddc963bf9f2d1df87401ce474bd5321be57084ba765dab5777c4e565"
+  },
+  {
+    "path": "code/_xmouse.cpp",
+    "sha256": "b75602a78c6b4853527f5fb5316a431daef8a48e14dd975a3ac117b1e5fd13b9"
+  },
+  {
+    "path": "code/_xmouse.h",
+    "sha256": "dab0736f6a7d7ec1a917104bc10319cafd6acf7ff7837a11a20ef3edeabf028f"
+  },
+  {
+    "path": "code/_zbuffer.cpp",
+    "sha256": "56d203695fb1a6a8f474b7bd1398123de93a9a73943c8a06d2fa3d25cc295f11"
+  },
+  {
+    "path": "code/_zbuffer.h",
+    "sha256": "6a925eaef5b0ad54bffb23f4e23f7651defa4c883ecf4ec2d0fb7f6f4703207a"
+  },
+  {
+    "path": "code/ability.hh",
+    "sha256": "a9a21456a5032fc33368576f3270971bed69c898e282c07d7ae886fca1ec396e"
+  },
+  {
+    "path": "code/abstract.cpp",
+    "sha256": "168de260fe4b4629ada5d923785f67fab756c4db8f78c2ed0942f135ad49a4ab"
+  },
+  {
+    "path": "code/abstract.h",
+    "sha256": "8a3439cbf7d0da8185115388a5b7c425f4f395922cfc2040f6bc9cf645d597c6"
+  },
+  {
+    "path": "code/abstype.cpp",
+    "sha256": "f1f2da67db1c48bcfa0ff78a22c29644c7a022b8eb6f93bcd4803fd3528076b1"
+  },
+  {
+    "path": "code/abstype.h",
+    "sha256": "5288a806bede1935b8ec2db724d42012d8cf754fe54f7b8a558caeb550dff0e0"
+  },
+  {
+    "path": "code/abuffer.cpp",
+    "sha256": "3adbcf977fba1be42c4940e2a319f650588f854e89ef8f6c995e45a8dd09743c"
+  },
+  {
+    "path": "code/abuffer.h",
+    "sha256": "63f2826d281f6328127fb2308063d462c3a06199bda80366cf71c38b0634c5c2"
+  },
+  {
+    "path": "code/action.hh",
+    "sha256": "c211836fdf36c318d3cd9d1fdc5ca6cb217fad20edec550f6887a0ff2ccca38a"
+  },
+  {
+    "path": "code/actionline.cpp",
+    "sha256": "f24c23d7b5d03722a2ce9c1e422fa7d5fc1804e0a165c3e0dd74ad7bffb5e1ce"
+  },
+  {
+    "path": "code/actionline.h",
+    "sha256": "311eff9bad97d467caff29970a0a6d0125d174f3b0cdca3a398c00b581b967d8"
+  },
+  {
+    "path": "code/addon.cpp",
+    "sha256": "809c02db1aec73944c9134bb50603e912b0cf7d46b3fa336a69533af664b763c"
+  },
+  {
+    "path": "code/addon.h",
+    "sha256": "d2314329f42b9bdb015072eedb1d68bc961e3f3c9146d2a61ccb7c01dfac0c61"
+  },
+  {
+    "path": "code/ahtoi.cpp",
+    "sha256": "8df5eff6431b94aff9ed8cebb7edb0e67b4ef98d7901f0e7130919045e9a7013"
+  },
+  {
+    "path": "code/ahtoi.h",
+    "sha256": "14067dfd8a3cc5ba3b0c58d3e2600aec9496a38d2133caef36f429e73cc56bff"
+  },
+  {
+    "path": "code/aircraft.cpp",
+    "sha256": "57169820e9bfe01ca66f2de8d4e27548ea7b7558483abb937d167d6fcd9ca9e0"
+  },
+  {
+    "path": "code/aircraft.h",
+    "sha256": "59789b6176c6c1f55d5a1749f317c6fcfc20f6b3714c04b04c78a4aa12e26030"
+  },
+  {
+    "path": "code/aircraft.hh",
+    "sha256": "de04ab69b347a8d3a8577782cc3dd06b988c89ac4077f581ce10493ba453e431"
+  },
+  {
+    "path": "code/airctype.cpp",
+    "sha256": "2aa5f156aac6e5dcaa3b619e73ff3717da6b7c47cf1c3a24fd7969e05bf55bdc"
+  },
+  {
+    "path": "code/airctype.h",
+    "sha256": "ed348d3d06221b93ec2a704fc88a29d5f23ddbe3898684bef7ad7b801e3a521c"
+  },
+  {
+    "path": "code/aitrig.cpp",
+    "sha256": "85beda5125cf0501b40ae10cf78f7a90a598e8d98f17c9d11211121d46d7032a"
+  },
+  {
+    "path": "code/aitrig.h",
+    "sha256": "181c8f265329337458b92926c393d4fa9712b53ec640d601ef90dae27a6d45c0"
+  },
+  {
+    "path": "code/alphalighting.cpp",
+    "sha256": "af687af3bfba7cdcc78ee7ef97d74d3c9fd4b966baf90c28286b51bade559f9a"
+  },
+  {
+    "path": "code/alphalighting.h",
+    "sha256": "867fdd63d460093404e6a8017a7c2dc07c99eb70137ad0cc9541e62380e1caed"
+  },
+  {
+    "path": "code/alphashp.cpp",
+    "sha256": "708faa050ea22c15a56988925affba30bc9c356ee29cdb58c9b68015d0364674"
+  },
+  {
+    "path": "code/alphashp.h",
+    "sha256": "630026e3a0bf12d25d134f6f60577a7460ccdda72032fb306a21a04190a0c41e"
+  },
+  {
+    "path": "code/always.h",
+    "sha256": "7fdcdd62d01fb112aa753e4c6e3c9c9a8b174fe62ed7bc8303c1d22ded390583"
+  },
+  {
+    "path": "code/ambient.cpp",
+    "sha256": "1d13d37f0ea6791e005e6050244a23076257d834e8d756a000fdfd28a9145a8a"
+  },
+  {
+    "path": "code/ambient.h",
+    "sha256": "a707b4e78eeda9e48dce6afaf75974581e1bf09e11b28564adf98a5b2677ddc3"
+  },
+  {
+    "path": "code/android_compat.h",
+    "sha256": "6d35e23085a564146cc7efef015ba8b099961b41bf872f54149fa1a74e51e566"
+  },
+  {
+    "path": "code/android_controls.cpp",
+    "sha256": "e6a6da856cb930aa3813604a37c4f624e044508d9f4553d18dd81b7096ff49a1"
+  },
+  {
+    "path": "code/android_controls.h",
+    "sha256": "19cabded422557484ae8f7fd2e21ddb7888e16c771d2cb708eefd1aadf44720e"
+  },
+  {
+    "path": "code/android_lan.cpp",
+    "sha256": "0ab1b48ce63b641229af20f1226763f20339bbb48b396c6a901708a50b8f6c2f"
+  },
+  {
+    "path": "code/android_lan.h",
+    "sha256": "89f02d6710ec4ef2d9c10f815e159f03f47e6273113328aa5687a29abbaf7b84"
+  },
+  {
+    "path": "code/android_lan_game.cpp",
+    "sha256": "91a4679bda235737d2993b9729c298947a3f857da3346f86ff63a52c1a6964a6"
+  },
+  {
+    "path": "code/android_lan_game.h",
+    "sha256": "e89acadfe57ff11c4ef4fa346a1278da7e5bca8502d4f6b337c4bd4f81ad2512"
+  },
+  {
+    "path": "code/android_language.cpp",
+    "sha256": "a352e689e99b79e56191be422affbad8e60dc6feb9969e9e564b87b4ed239b36"
+  },
+  {
+    "path": "code/android_link_stubs.cpp",
+    "sha256": "e0401d7d2d6cc4da62c3ebb6ae04cd650dccd054ed4d5ed17215aeeaabd7bedf"
+  },
+  {
+    "path": "code/android_main.cpp",
+    "sha256": "b5d3f14dd919dd8f23d55aedecc50a424dc8fbd528adad1356535e153354421f"
+  },
+  {
+    "path": "code/android_network_clock.cpp",
+    "sha256": "ea07071cf7daed9165ad6710f3a477d6493a3c01767c6445242bfe4877f5dac6"
+  },
+  {
+    "path": "code/android_options.cpp",
+    "sha256": "51c87430900a357789afe614258f7e36145ea8a72ad002cd4c587822f1b68d06"
+  },
+  {
+    "path": "code/android_options.h",
+    "sha256": "869e260df714e606bf18168b79b1526d8d287a2bdf4fc36463c591f72bb86c15"
+  },
+  {
+    "path": "code/android_ownerdraw.cpp",
+    "sha256": "ba8bec44aba12b9d70f70edfbbb0f14557df3b3a63fbd9d93c3d2b9980bd06e7"
+  },
+  {
+    "path": "code/android_stubs.cpp",
+    "sha256": "4fbd854e7d8a53c849f1741826414f908ea1829d92b3652a829567b208a39bf7"
+  },
+  {
+    "path": "code/android_support.h",
+    "sha256": "abbd9f74afbe566db89e821c1f564b296f1392eaa2f81f227a0b4c557cdbaba1"
+  },
+  {
+    "path": "code/android_title_screen.cpp",
+    "sha256": "4cc7ef76f3ea3bf7bb6f6b01603448f274ba10704ffc853c9c7628c727af1ed8"
+  },
+  {
+    "path": "code/android_video.cpp",
+    "sha256": "72ecd2afbc78e629b4a060a78ffbf381b665012bb02dc84c4df0891d7276be6c"
+  },
+  {
+    "path": "code/android_video.h",
+    "sha256": "e5da7bf9c7cd90661e7fcb9676ee92987e0a148ee882fab653617f465606ec65"
+  },
+  {
+    "path": "code/anim.cpp",
+    "sha256": "c2067d8db9de4a041df15096f9c2b0bbd674f799efa9d40446440971416f05e6"
+  },
+  {
+    "path": "code/anim.h",
+    "sha256": "4e9695b327572ba04370f3e18274f6e939413caba2085e52959022f55e404bb6"
+  },
+  {
+    "path": "code/anim.hh",
+    "sha256": "8b0eb1ba53a9dabad0fa79f5599f0cf3cecd4d88a70434d224af73386fdd152b"
+  },
+  {
+    "path": "code/animate.h",
+    "sha256": "b140369096594be1febf40fdd9d1ab6951bdbbc912d24e8e61ed5285515e10b9"
+  },
+  {
+    "path": "code/animfile.cpp",
+    "sha256": "b1b3db13993004a158ebf12db436685a8d5b0545e55541a772e6283e756a839f"
+  },
+  {
+    "path": "code/animfile.h",
+    "sha256": "5676d33005dacc2854c64f9defb032be3260895dcf77a5a792d5d575925b5699"
+  },
+  {
+    "path": "code/animtype.cpp",
+    "sha256": "a1830ad541c6794cdaddda0c8015f1fe1471457ef0b9921a5e76fad1f96f069d"
+  },
+  {
+    "path": "code/animtype.h",
+    "sha256": "a7aa016ea9fe2c959d191b95306dd37898362e27a2868cb778e5e56677ddaeb0"
+  },
+  {
+    "path": "code/armor.hh",
+    "sha256": "57ffeaf840d750c6efd0f2929c9e439ad6acb448036741417f1d734dc5db22a0"
+  },
+  {
+    "path": "code/arraylist.h",
+    "sha256": "eaee6bf20cc8a8402f372e6742c42da62e51305f8e4394bfc4332ee57c5f7308"
+  },
+  {
+    "path": "code/astar.cpp",
+    "sha256": "58d5cc4183432f6efa91863932b38e2043a028f8afb91ea8dc976df4c02d486b"
+  },
+  {
+    "path": "code/astar.h",
+    "sha256": "e192209cbf605d04f467b1ed5d70e7489094477e8cf8aaa066edd8eaf5466257"
+  },
+  {
+    "path": "code/attach.hh",
+    "sha256": "244e2d18a8f79109abcf35513def74b9a39946e20167351bef00eff70f6dad7e"
+  },
+  {
+    "path": "code/audio/audiodecode.cpp",
+    "sha256": "e168cdcbeb501089144b9f4ae8df87cf415c2d02579755220f2ffcaa9c0b3587"
+  },
+  {
+    "path": "code/audio/audiodecode.h",
+    "sha256": "b5f0fc4f77af066fcc1ade2ea3080947921491ed57e6b4499be602338dee9e0d"
+  },
+  {
+    "path": "code/audio/audiodefs.hh",
+    "sha256": "2212390586158eb742d5edf456fc6dfffb493868a810a258d96c44426b734518"
+  },
+  {
+    "path": "code/audio/audiodevice.h",
+    "sha256": "e31fbb4b5cb656cf902fe5e1538fdb95ca10c7a624c947117412266d15f81a1e"
+  },
+  {
+    "path": "code/audio/audiodevice_ma.cpp",
+    "sha256": "2baa9ed7975df35768e4f69179603102fbe66e13fac6c04a3f54777a296fc8fc"
+  },
+  {
+    "path": "code/audio/audiodevice_null.cpp",
+    "sha256": "89c887c83c043daa8c663a5686aa87b5cbc23df050d326a0ab044e32883aeb54"
+  },
+  {
+    "path": "code/audio/audioengine.cpp",
+    "sha256": "30450d92032c0a4ea9ed9e2b40b8a562ac548306d7278971ae2306d927f0a2f8"
+  },
+  {
+    "path": "code/audio/audioengine.h",
+    "sha256": "d7a1ec0dfebc76a39a88c174fc58c1e7de48a59d49c69e439162a90189be5732"
+  },
+  {
+    "path": "code/audio/audioevent.cpp",
+    "sha256": "3ac0daf236e3508d990dd9a3109d1096c928a262fc92594874a02fffa0be6914"
+  },
+  {
+    "path": "code/audio/audioevent.h",
+    "sha256": "39266559ad9b7075776c3e719d5d239d166bbb6f4e2d368e1731eeb97e267fbf"
+  },
+  {
+    "path": "code/audio/audiohandle.h",
+    "sha256": "f28a29e42545677f1e053e9b4ab55f729adec82b6703572c22684087607a555d"
+  },
+  {
+    "path": "code/audio/audiolevel.cpp",
+    "sha256": "b73ed90b3f30c4d5a426005e9aab4ee0b5a2bcb36b6fcdc92021e9bdbc0f79e9"
+  },
+  {
+    "path": "code/audio/audiolevel.h",
+    "sha256": "d5b41107858346a3d5b202c27c1397fe1521ed8bf68813211c6c16d63134b2c1"
+  },
+  {
+    "path": "code/audio/audiomixer.cpp",
+    "sha256": "e3253dde600c7051fe4cf21fd77160d2d47bb61260d03da2c0c71e28851e8886"
+  },
+  {
+    "path": "code/audio/audiomixer.h",
+    "sha256": "489904d163a479b8cba285b39da2289a8810f45df57138220b5734447d25ba28"
+  },
+  {
+    "path": "code/audio/audiomovie.cpp",
+    "sha256": "56e6127ea7c6089554ec1367b680c39275a2f64daf63f8109bd28e3fef5b2580"
+  },
+  {
+    "path": "code/audio/audiomovie.h",
+    "sha256": "0f847b565b1253d494a88dee3293c54e1b12ff47dab29dcb7f2d5f64fc8662a0"
+  },
+  {
+    "path": "code/audio/audiomovieclock.h",
+    "sha256": "5c4225b1773dab1a44a64e5d42400f6181044328e3fd7830364f59d2a9e22b36"
+  },
+  {
+    "path": "code/audio/audioring.h",
+    "sha256": "90f17bfb5f8302517c396ff962c15e72fc35a9017fc6fcc194b56eea3f0044d5"
+  },
+  {
+    "path": "code/audio/audiosample.cpp",
+    "sha256": "ca8746f96d5d4d4a3ac9a5c47a15bf9a004acfe5251a6796f1e6cb1ee1ba9dab"
+  },
+  {
+    "path": "code/audio/audiosample.h",
+    "sha256": "ab2ed915e2bdd65ab3848b75b1995522722d25f51dfeb202df5f8d692259ea0f"
+  },
+  {
+    "path": "code/audio/audiostream.cpp",
+    "sha256": "ab4f23cc84d3672874099080ffbd5194500c3e5df9ab7defa6bdb7955a103a97"
+  },
+  {
+    "path": "code/audio/audiostream.h",
+    "sha256": "49deb6c777c271a2aabe503c8087be4257a7a0382d19e2c6301a6c078bebc1f2"
+  },
+  {
+    "path": "code/audio/audiovoice.h",
+    "sha256": "43e1df2afb7373578ca7e457fe4c87fe39c955844f7c6f5c53048547a1ebd764"
+  },
+  {
+    "path": "code/autosave.cpp",
+    "sha256": "6c67f97810d05c7406e9b9d3ccf3b4a78fafaf78c710097004dcc4db656e66c8"
+  },
+  {
+    "path": "code/autosave.h",
+    "sha256": "4e30ce87d191f0c0bfc09437ee9a3a82e06ffb1881ae1337ac13bf50e1f6ed66"
+  },
+  {
+    "path": "code/b64pipe.cpp",
+    "sha256": "d446ae677e5a75030854d44522e8681cbf27b6b0172ed88339f27bb8615d1804"
+  },
+  {
+    "path": "code/b64pipe.h",
+    "sha256": "ebdab8bcfbd9dbb6fa0486ae0ea5f0216fc3b65c421f1845f6a8ef0d098c3257"
+  },
+  {
+    "path": "code/b64straw.cpp",
+    "sha256": "1ee6f1911993ffffd9a9918aa732d4bbdbc82386c148c68e2065ae78e9a207b9"
+  },
+  {
+    "path": "code/b64straw.h",
+    "sha256": "a7edb2d1f860edfdadda5b6eea5a429210f96867901b72434c710e93b8021bb9"
+  },
+  {
+    "path": "code/banim.hh",
+    "sha256": "3ddfe20cf38ede84c35404e1318d2a4212cd80830468dd02a8ec58325c05f5e7"
+  },
+  {
+    "path": "code/bar.cpp",
+    "sha256": "97384179d5e53236c11bd446cfbcbb0cb4b3ce7ff4c375cf46d6de8c9fc0443f"
+  },
+  {
+    "path": "code/bar.h",
+    "sha256": "b4a0b9352e68dfba606489f32b02eaf072e53fada4a4e976cacb78d2ec8857d7"
+  },
+  {
+    "path": "code/base.cpp",
+    "sha256": "7b826fae17a20b713ce73a9ea9b84094a2757db75adbacb1b12ca938e8007155"
+  },
+  {
+    "path": "code/base.h",
+    "sha256": "a905fee2583f2bc46f98552dfbd666ee07d059d77e36f72bbcec543374821685"
+  },
+  {
+    "path": "code/base64.cpp",
+    "sha256": "d5f22c4d448440ca585e36f500300e35dfcf5842fe0575d232d1d212eb3e677f"
+  },
+  {
+    "path": "code/base64.h",
+    "sha256": "5d2db1194aae3101075d5671ed419d0b0d7cbd4d3695a8bac3409240603ec0df"
+  },
+  {
+    "path": "code/bench.cpp",
+    "sha256": "9dda22076bdb94822eb16298d5b11cfa7a7dff8576a74964fca98cc6e78c7929"
+  },
+  {
+    "path": "code/bench.h",
+    "sha256": "441e0fddd23ae46d1b86bc9eaf0e62dddf4eb591fa3a41e5c2f889907e9ed6dd"
+  },
+  {
+    "path": "code/bench.hh",
+    "sha256": "6e25926953c77cda63b2ca5e0a3bbe1438c7ed5a8050db0e01cc2a051a115bae"
+  },
+  {
+    "path": "code/bfiofile.cpp",
+    "sha256": "e4828995fdae34d3a4cd48c87df516b6c7e9b377871ac9e988c6df091bbf6d37"
+  },
+  {
+    "path": "code/bfiofile.h",
+    "sha256": "b0cfdcf9af2a9aac1f0e75ed0f39128bf072ace76daaef3bcaefe771b7d579e5"
+  },
+  {
+    "path": "code/bgfxbackend.cpp",
+    "sha256": "4b931dc317b3939510a1d67b427dd585da11b2d5be6425f802d0c0da3428e509"
+  },
+  {
+    "path": "code/bgfxbackend.h",
+    "sha256": "19eb3d8c07d864b07d30ed0dabe8969b70ac1668c6cf9a011bf594ea8df8ea68"
+  },
+  {
+    "path": "code/blight.cpp",
+    "sha256": "2611a9b2ceae96798ef56793de51e815be3a0ccbc74f149b0e5f2dc5fb1aa5b9"
+  },
+  {
+    "path": "code/blight.h",
+    "sha256": "18e275c56010526ee9deb48a10740eb2424b59e224832453df529bbd68aed746"
+  },
+  {
+    "path": "code/blight.hh",
+    "sha256": "83c5915f2a7132fafb23294feae8304c9ba9951164c170572b18fa701d038987"
+  },
+  {
+    "path": "code/blit.cpp",
+    "sha256": "12304d812df222189b8df0a7e72c8f89680dd1bdcb9aaea1269057b60ea13a1d"
+  },
+  {
+    "path": "code/blit.h",
+    "sha256": "dcae639c458899859cb90789e6848d648158217e699430ab4aba33658bd6ea2e"
+  },
+  {
+    "path": "code/blitblit.h",
+    "sha256": "c42c40db244725327dce5c3198bcc35aa573dc39c08f3cc9cb4597b8fa070254"
+  },
+  {
+    "path": "code/blitter.h",
+    "sha256": "5b5417b36b42dab403cf1d65e5144f47dd267ab4febc66ecb48be6ee2ba19531"
+  },
+  {
+    "path": "code/blowfish.cpp",
+    "sha256": "3ca40ac1a12159bf0c50d2245ba7a87236e466ded845978b6475797a950022e2"
+  },
+  {
+    "path": "code/blowfish.h",
+    "sha256": "30355236503d06b0da01bd35024d6baa25d555519eeb2fc06e8486b0a260a22d"
+  },
+  {
+    "path": "code/blowpipe.cpp",
+    "sha256": "2ecb3ca3c552cc5dd9e5fdf6e574e8155306d2d244498a150c402471955c2e55"
+  },
+  {
+    "path": "code/blowpipe.h",
+    "sha256": "60579f9ecf979020b0774c85e7ea41bb4f2e4b9021a19621095efca5689e3efa"
+  },
+  {
+    "path": "code/blwstraw.cpp",
+    "sha256": "f7b5e0f4e819ec0df2c09169d5e81e5d8078a70b89e6f59ba5226df68c6cff0a"
+  },
+  {
+    "path": "code/blwstraw.h",
+    "sha256": "d3a1e3defe0f15cdeae9363b04ec3c0b4d0affe9b332e8ba4ac5002a69649b5c"
+  },
+  {
+    "path": "code/bounce.cpp",
+    "sha256": "343eaccac3434520bd34d0b6e1808968fc7e2f102b91bc7857db2d36aa60e839"
+  },
+  {
+    "path": "code/bounce.h",
+    "sha256": "5be9b8fa78871504f4899e75a189b8e6fd51bfbae7f5a3b85d79c6ddf39d0479"
+  },
+  {
+    "path": "code/brain.cpp",
+    "sha256": "0c202be507c993de0233556e4b0c846a3e88549e2cd483fd87bf79c79fc36aa0"
+  },
+  {
+    "path": "code/brain.h",
+    "sha256": "0826218b4254a5275d4800e9f7303d65b8994f2b2bc5b1bccb217dea3ceaff6d"
+  },
+  {
+    "path": "code/bsearch.h",
+    "sha256": "a70cec5225b604ea1e24f49bbaef3cf03820f37c7af956d88e23383b05d9c8a1"
+  },
+  {
+    "path": "code/bsize.hh",
+    "sha256": "02acd97b35e76bfa3df25dd5c30e64eb1054ff0934db3a8f52f042a54ded5cea"
+  },
+  {
+    "path": "code/bstate.hh",
+    "sha256": "5948bda811c178c15867ac1650c825136aeb5cced4b9d679150993427614b300"
+  },
+  {
+    "path": "code/bsurface.h",
+    "sha256": "7765873b63c99f4054ccf52a97cda95c348b9f5102ef47df39145bbc19c7310d"
+  },
+  {
+    "path": "code/buff.cpp",
+    "sha256": "970d8ff5588391f95baaf7827ff5411d30035cb7a026fc3d26497032e0e86c38"
+  },
+  {
+    "path": "code/buff.h",
+    "sha256": "008c22f5c227ce3e3ffac3b5ddfbbe60debde3f3fc1830b6d83d29d1af235fea"
+  },
+  {
+    "path": "code/buffer.cpp",
+    "sha256": "5f337efb05d56c5d05e7b7d32779f2d0dad0b470cdabf5dfec217f6cca244979"
+  },
+  {
+    "path": "code/buffer.h",
+    "sha256": "024c66bd167b0edb190b2d99a20150f7879328281168243fb94316eca675b8a8"
+  },
+  {
+    "path": "code/building.cpp",
+    "sha256": "59db1b2b36721fbe5a585d4e50ec4f43a6506117ceebf640a1b6cbd211deb40d"
+  },
+  {
+    "path": "code/building.h",
+    "sha256": "64b4e128af528d013ba1788614ab173589345a4f07c86f45829ad8c7f532f857"
+  },
+  {
+    "path": "code/builtype.cpp",
+    "sha256": "b88385436890153a42c0e232a4e8b3420ebf41ee15559a0ac050359d4ffa1921"
+  },
+  {
+    "path": "code/builtype.h",
+    "sha256": "4e023c6c4116d81fd8acd63f80cf0c6e91faf4a90af9ab137a56f5237fa693dc"
+  },
+  {
+    "path": "code/bullet.cpp",
+    "sha256": "f94aee9a8a33e5144fef98968552d236b54576e374f46665d83319bfa6592618"
+  },
+  {
+    "path": "code/bullet.h",
+    "sha256": "79f4663c3dcd7fc2f142c606fc747bfe3b13e61e6560813171a0b09bde8cee17"
+  },
+  {
+    "path": "code/bullet.hh",
+    "sha256": "4560af3f8a5b4f64f687e9212fd3081456ecb53f46cf9b14ddf8e09edf96dcc1"
+  },
+  {
+    "path": "code/bullettype.cpp",
+    "sha256": "00366a936dfaed9671cf2b289ff7ff44fe1162e8fd946933493a83d76035727a"
+  },
+  {
+    "path": "code/bullettype.h",
+    "sha256": "661eaaca7716b6be69b4c0301c719e7b75384a46a0217d8b7b32cbcb3e090a66"
+  },
+  {
+    "path": "code/campaign.cpp",
+    "sha256": "20efabf03ac149a462dccad6d5418a5a7f5f734fbf82a8a9ea91762a2c8c8352"
+  },
+  {
+    "path": "code/campaign.h",
+    "sha256": "996b17431a1725ef77cc377d0619c3a5d849ad6639da40c156426d7d3419d490"
+  },
+  {
+    "path": "code/campaign.hh",
+    "sha256": "dc01d6adad82d86d13027e69ca0a483d70c5090ead530e06e684da4fff3e6d26"
+  },
+  {
+    "path": "code/cargo.cpp",
+    "sha256": "96132506dcb880f24d104b909acaf4562af086860e035326b2893135a3cab73a"
+  },
+  {
+    "path": "code/cargo.h",
+    "sha256": "37b63bc2f3f62a0d135502eeb0635f2a7cb493dcb9d4ac3a048d5d8317da9f81"
+  },
+  {
+    "path": "code/carry.cpp",
+    "sha256": "9edc8deee87538ed5fc1f9d24508ad8ba869e0c1bd3e9964195a35126a283ad6"
+  },
+  {
+    "path": "code/carry.h",
+    "sha256": "b8d119c7d4f00806cbb66efdea147760d9dd005dc82fac2c39458b5ddc0ce7e0"
+  },
+  {
+    "path": "code/category.cpp",
+    "sha256": "50de45adc37cfb40f5788ec7584bb78ed6b4e9a6acf103ad52b249ff67c7fda6"
+  },
+  {
+    "path": "code/category.h",
+    "sha256": "65366ac31b933077d0ae5ea2ed5364f9dde6243a13661879de6b8d38fa4a4de7"
+  },
+  {
+    "path": "code/category.hh",
+    "sha256": "594609071f445d9dcf4d382723ed869b8d8cede2bd81b9224a3688de790b0775"
+  },
+  {
+    "path": "code/ccfile.cpp",
+    "sha256": "c6587dd828b390c8a585a6b63358c22d1bb0404d9a308409fbac6a7c19aec32a"
+  },
+  {
+    "path": "code/ccfile.h",
+    "sha256": "ceb390ef56809bc0e47966e9af51275293fd495136659d765e604e51d30d0f23"
+  },
+  {
+    "path": "code/ccini.cpp",
+    "sha256": "b7504a640eff83e8953e2bd0e79bf543524e143f6e80ca6e0407a2028ab151e9"
+  },
+  {
+    "path": "code/ccini.h",
+    "sha256": "94f8db4a3dc6e61b948f4a474f58706d8b2a61f78c430565727ddf37f9d798e6"
+  },
+  {
+    "path": "code/ccrand.h",
+    "sha256": "94aa8a8e2b97dfc452a029f8a104cc22557a69748160b8d93db2e8a208f78582"
+  },
+  {
+    "path": "code/cctooltip.cpp",
+    "sha256": "4b7c3334ad82914afd973a9e4de5d878d3415076d30b1b9d423c125ad302c464"
+  },
+  {
+    "path": "code/cctooltip.h",
+    "sha256": "043d4eb5ae814f0bdbbf8c23477756800e06d0d78462773117945b72aa3e0591"
+  },
+  {
+    "path": "code/cdfile.cpp",
+    "sha256": "be59d245294530bee8d0d55f01d608fd4f06f115d36c952b8d36fe5d516bd230"
+  },
+  {
+    "path": "code/cdfile.h",
+    "sha256": "8ea9ebf2171cf4b30e542f9a198a30c70a83bd14fe9592feb9ae24aaf98831c0"
+  },
+  {
+    "path": "code/cell.cpp",
+    "sha256": "9d29744ae15ecdca1762e887ef20d043d2422d5582f95e6c410702dacab6ab25"
+  },
+  {
+    "path": "code/cell.h",
+    "sha256": "049730fe906ba7dc319e376625082494f7381725301a2e754f46edd72cf5c549"
+  },
+  {
+    "path": "code/chat.cpp",
+    "sha256": "babc760911f554c3be6d3183e2d812441aed70a6e7dd98a8048b6657b31deabd"
+  },
+  {
+    "path": "code/chat.h",
+    "sha256": "90642195cb6078cfd0f54e598aa5957f4eb19f61a3019220fac549e22e748e40"
+  },
+  {
+    "path": "code/chat.hh",
+    "sha256": "c5edbce1b4543a83d8e83edcb5300d5df96061aafeaf56aff2694696e7217252"
+  },
+  {
+    "path": "code/check.hh",
+    "sha256": "e65755f57312eca1e8a1a4e1d0bb29af2cbd209a7e24666a51d13aa804733596"
+  },
+  {
+    "path": "code/checkbox.cpp",
+    "sha256": "f32faa2fe10d27cd412a3022e28fb3c42c89d0db485ad6d4df8a0ac2e31d03e0"
+  },
+  {
+    "path": "code/checkbox.h",
+    "sha256": "fe5d462228272a503bd905e69d707144787b5113083ad1d6958c6c6f7ca72187"
+  },
+  {
+    "path": "code/cheklist.cpp",
+    "sha256": "20aca92f657a9f9ca8e441f6fe735cebb8f2b12bb91213b2e6d953ebb63d7ad5"
+  },
+  {
+    "path": "code/cheklist.h",
+    "sha256": "b29cc964006deafce6ba91fbfb695cfcb73578fe8c5f1f0563cc14d97d8f97a3"
+  },
+  {
+    "path": "code/classfactory.cpp",
+    "sha256": "398ad138649d62597da4db36d1e793cb38b2f5ed4e963bc9573f2d4776386b90"
+  },
+  {
+    "path": "code/classfactory.h",
+    "sha256": "93dcec4509a3bfa17e046233830003b0f4229acec84d41b62478ec432118eac4"
+  },
+  {
+    "path": "code/classid.h",
+    "sha256": "41c11c6490bacbcdbc505e281d9398219dfb7af66acedb9e19fee944d584450c"
+  },
+  {
+    "path": "code/classids.cpp",
+    "sha256": "cd40be0ed729f0b49519be89dfc520bfa71f8b063b8e80364fa637580566fc28"
+  },
+  {
+    "path": "code/classids.h",
+    "sha256": "567555b824aa812dd0ef21ef9d807dd4ed209e1312ae8d0f59e1e3310536ea86"
+  },
+  {
+    "path": "code/cloak.hh",
+    "sha256": "f197455d225fd6d51396bccd95b05216cac9ca00de18644bb71c3151d8ff776c"
+  },
+  {
+    "path": "code/CMakeLists.txt",
+    "sha256": "8d41f30223a1d326dc01ac2e8b40c32831b0823ac86ad822a0c80fed9be7a3b5"
+  },
+  {
+    "path": "code/CMakeLists_android_lib.txt",
+    "sha256": "272762fe9d7da04b529ede81fbb474ae495729b24d81ea17ce114ebd42aa6e0e"
+  },
+  {
+    "path": "code/color.hh",
+    "sha256": "77614f2a61c5d8b8fdce7a39a4f8935338c16de13ef6ed2a083210d7174420cc"
+  },
+  {
+    "path": "code/colorops.cpp",
+    "sha256": "46d9c9bfdf8e5f1b0a9b675055ba424e5edc342a5ceee652142656b988903bfe"
+  },
+  {
+    "path": "code/colrlist.cpp",
+    "sha256": "4d7e277bb8a9d7bde0d566e1ed938d1943372501cfa4af2c9b4d2a324237350e"
+  },
+  {
+    "path": "code/colrlist.h",
+    "sha256": "17e33b4f748e8e4f27497a751883d7d7954db52b1a7682d4b185f2815cc2e987"
+  },
+  {
+    "path": "code/combat.cpp",
+    "sha256": "561f1633113a171a04d6c6dd97350db957c70b562ac11a74ef4da76a4ac6fa58"
+  },
+  {
+    "path": "code/combat.h",
+    "sha256": "326395ebb58996d32c2d03b4101b96b96f56eed482891b0535fc35413b94536e"
+  },
+  {
+    "path": "code/combuf.cpp",
+    "sha256": "0226c3fe578dbe3c24f22fcfdd39fd62d4dee2c3437e26253e86ee33f9b83b2a"
+  },
+  {
+    "path": "code/combuf.h",
+    "sha256": "04694baa63c0ae390646ba5b321302a91d25748de2f286c10616c00b9171f9c8"
+  },
+  {
+    "path": "code/command.h",
+    "sha256": "5b1f8caec462b11d494fdba9b215bb46ce2cad26fd34d19dddbd979932fa6da2"
+  },
+  {
+    "path": "code/commctrl.h",
+    "sha256": "8774cd13363c78c556021770f08c6c5fa166cfcc8b97d9e2c11c0995bb12e7f0"
+  },
+  {
+    "path": "code/conio.h",
+    "sha256": "e3d7a04ec629550159d14f186209578322c662f656837c87c134acf50b3b9ab5"
+  },
+  {
+    "path": "code/connect.cpp",
+    "sha256": "3579c88a47afce98a0d07982f39d0e92495ad2afe265497485ba176c5b1cb090"
+  },
+  {
+    "path": "code/connect.h",
+    "sha256": "407aa8b509a53b09fc70740bc5d3e60178ee646223e1730365f193409556b7af"
+  },
+  {
+    "path": "code/connmgr.h",
+    "sha256": "596fe66dd97edce784184c80b72d5292520ecfb3581c0278c0d25b5a50348406"
+  },
+  {
+    "path": "code/conquer.cpp",
+    "sha256": "7f63a68b5f70b428350a36a0f6ca5833bccdfc543d22b6bb31972107083458c5"
+  },
+  {
+    "path": "code/conquer.h",
+    "sha256": "745ab52f5dd410c3915013a275bb62ab3930de577287b660943f7b010146e89d"
+  },
+  {
+    "path": "code/const.cpp",
+    "sha256": "a068bfd5bb62009cdff5e70be0e43887e3c3c1d605a13c4d49bb3a259cf9fb21"
+  },
+  {
+    "path": "code/control.cpp",
+    "sha256": "5ec1a7d31859871d8ad3be3c9a5bf8a2010d7619510e7c3577086ddf76d04122"
+  },
+  {
+    "path": "code/control.h",
+    "sha256": "ba29f0261955e79af32f299dfb3c56ece62c4570cb39d35168052a3705e78c28"
+  },
+  {
+    "path": "code/convert.cpp",
+    "sha256": "2aecff322903978926f23c3c1500338ab509ebcf07b6b73f4d647afb7da30e1b"
+  },
+  {
+    "path": "code/convert.h",
+    "sha256": "7417f2cf27160eb0dd12d9e91df76acc67d9cb1c3f049e3aadffc90f4789310d"
+  },
+  {
+    "path": "code/coord.cpp",
+    "sha256": "cc2504556e4af5d25452b2b9d4a63c5a4b89f997b3d7272660f1c16c770e74fc"
+  },
+  {
+    "path": "code/coord.h",
+    "sha256": "eb725c9863e75a804314820950364a526b8240272d5227099c1f344878132af6"
+  },
+  {
+    "path": "code/counter.cpp",
+    "sha256": "0a8ef0cfad11fcbb3ec85e89607896317139f5451e06634030ce2e64a176dbf4"
+  },
+  {
+    "path": "code/counter.h",
+    "sha256": "30da781e4721c566e5b3c05ad50e361fdb1c09f88e679333fc1cb8790a82f515"
+  },
+  {
+    "path": "code/crate.cpp",
+    "sha256": "6c86f67676d5d3d972162e1e143220f5a6f760e287e6e34898f1d2e259eecc8e"
+  },
+  {
+    "path": "code/crate.h",
+    "sha256": "ce5041c813b1ef3e47e6c2424a756caa60e8486442f0f71e02b7c25a16d6c7c4"
+  },
+  {
+    "path": "code/crate.hh",
+    "sha256": "a7f94537d76b5c083e0bfcdff1206bdd0d117a75182fcce19afc757727fb6993"
+  },
+  {
+    "path": "code/crc.cpp",
+    "sha256": "c041832942282d630b7fabf7ccd4841fc0f6261d8a2ad760459b98c8686b4586"
+  },
+  {
+    "path": "code/crc.h",
+    "sha256": "68c6bf6d89349caec8b60d65eb6d90275e6e87c0cd4e6dbd841f585ac319ca58"
+  },
+  {
+    "path": "code/crcpipe.cpp",
+    "sha256": "d4de68f41e75adbdc6da5c85e19936be459e42133b8ea6bf8b6d2bb0b85dadf6"
+  },
+  {
+    "path": "code/crcpipe.h",
+    "sha256": "7faa4771d4b91c637fc8229a1ab83a8a57f654cbf0492daf3ebf12d5368525d3"
+  },
+  {
+    "path": "code/crcstraw.cpp",
+    "sha256": "745fab0431208d29ab834ea088686ccbf25a49a4515ddabba5a095245572db50"
+  },
+  {
+    "path": "code/crcstraw.h",
+    "sha256": "c89de042f331079e897bd851a08e3751105d069c6de1c16325d4f154015f66d3"
+  },
+  {
+    "path": "code/credits.cpp",
+    "sha256": "3891123e5fc476d982952bb3d7b8341ada67ebebcf1bd8e0d5f97fa91e91b762"
+  },
+  {
+    "path": "code/credits.h",
+    "sha256": "28b76d2938e6e201a7f9bc492ea5e96a2bc0c8a8eb32dd7ed6a728a168359526"
+  },
+  {
+    "path": "code/cstraw.cpp",
+    "sha256": "77fcbba3764c17ff6e3ad57a8998e9448924ed3e673082398c9b16e16e8ec942"
+  },
+  {
+    "path": "code/cstraw.h",
+    "sha256": "1176f90fed01e1cfa4d7e977605b83e2356725d0e3954c3d68b293c7daffb843"
+  },
+  {
+    "path": "code/data.cpp",
+    "sha256": "005a198aee15b7268a385a656da6d8f3e0e1327fe8c8aed8ec413b9a50a22043"
+  },
+  {
+    "path": "code/data.h",
+    "sha256": "8c2c2aa6f3786acbb51a66f6a72409b3d5f049ae7f30100f8c7c5a459f684312"
+  },
+  {
+    "path": "code/dbgprint.cpp",
+    "sha256": "fcde238e69e7cc7b54e3e74328c0364f8aee93ab8f2fcb5764f38d762c580337"
+  },
+  {
+    "path": "code/dbgprint.h",
+    "sha256": "127a552e6ec5c03f99564e642a5a7ea05db7207f89bb246356a8ee46a4738f68"
+  },
+  {
+    "path": "code/ddist.h",
+    "sha256": "59c4fd7c9c99991063a585b26902c8e95d17bfb8bccbddabf8c4420047e50690"
+  },
+  {
+    "path": "code/debug.cpp",
+    "sha256": "71aaf07c8e6ff7b8e6eb9ea5afa6cc8fec73ccba7919c35b7bead872a8a70f31"
+  },
+  {
+    "path": "code/debug.h",
+    "sha256": "7529e57a52f67ed5e3c5ddbb6373308613f22c2411a443dea9d2c7898e3075df"
+  },
+  {
+    "path": "code/delay.cpp",
+    "sha256": "b1d857c90767e958bd60692237d397bb9509176ae00044ee7675f972ed73ab5b"
+  },
+  {
+    "path": "code/delay.h",
+    "sha256": "b8acce06499d7637d4b32a9eaed0cc08353203e18a279bb7b407dba2d969c042"
+  },
+  {
+    "path": "code/deploymentconfig.cpp",
+    "sha256": "674c47ec1528a55ed00820eb21e16f7d998c9d35664f215cf6ffeee022d68f16"
+  },
+  {
+    "path": "code/deploymentconfig.h",
+    "sha256": "5fb778808e5ca769b908495128fdb86f68bda7acb79baf7f2eb4d647b045cd02"
+  },
+  {
+    "path": "code/desync.cpp",
+    "sha256": "a9a20d0bb07414b2a9191506b696700f3c598df2e4b6ceed7f49093f0c7bf6ce"
+  },
+  {
+    "path": "code/desync.h",
+    "sha256": "686fcd06a982773aafdea509a2249e8b54017b2b4760119d7ad8657823ccfdbe"
+  },
+  {
+    "path": "code/desyncdlg.cpp",
+    "sha256": "6956a73915cbefcb0b575c53fbea9690f3225b9725d8a60147b71785f77af6fd"
+  },
+  {
+    "path": "code/desyncdlg.h",
+    "sha256": "22a0a0ec966ad5abb7e87b7bb9e5b85226cb63f9d1ac61e05811054306950162"
+  },
+  {
+    "path": "code/detected.hh",
+    "sha256": "672ec030ef86d560f231bffb7d9887f06aa10266349fc920843f8b287f4c554d"
+  },
+  {
+    "path": "code/dial8.cpp",
+    "sha256": "de2a05daaa186c9787fb276cecba2c2a6673eab9374921bc901fcaed809e4b0f"
+  },
+  {
+    "path": "code/dial8.h",
+    "sha256": "6d51f2da36f515aad9aa8b19aaeee271b56c8250cbdf9bfea26be0c8b0e1a0f2"
+  },
+  {
+    "path": "code/dialog.cpp",
+    "sha256": "680db9225faeef9e82ce6db07137fcf6fab63548936ab80ad0de73e593122a27"
+  },
+  {
+    "path": "code/dialog.h",
+    "sha256": "5a981a95859256da6067162dcd79a39e7e445551616b7da56bb333f7cc7f8efb"
+  },
+  {
+    "path": "code/dialog.hh",
+    "sha256": "8c3a78541b1f8d31434b3236f86acc5ad96d56c21a52756837145073c45edc8a"
+  },
+  {
+    "path": "code/dict.h",
+    "sha256": "e7d7506b4f41b453c67b4ce72906d3909f557c6e6970100545d7889bcdb616ff"
+  },
+  {
+    "path": "code/diff.hh",
+    "sha256": "1f5ad7b28457f2611d299e3ce3bcd6519210beef1941c6bd587c5a11458b48a6"
+  },
+  {
+    "path": "code/direct.h",
+    "sha256": "654d157a2f4da807d9f03ddfce42c727147a5b875ec9a0500b112e78b719901f"
+  },
+  {
+    "path": "code/display.cpp",
+    "sha256": "eaaca1b54d01a444099409f623b8e706aefc945149d65deeebbcf2138c6af2cd"
+  },
+  {
+    "path": "code/display.h",
+    "sha256": "bda4af0abbee984804de34caf6a58596983ab1a66025c433981b84f3bdacc3c5"
+  },
+  {
+    "path": "code/do.hh",
+    "sha256": "3bb36f549c7b0b32702a306d1d38c822af79684217ca220c8977e9ce8b03089e"
+  },
+  {
+    "path": "code/door.h",
+    "sha256": "18e1734b4dadcbd47d5117abd53a9c366d7f7c5ed7f6e7f215b8ba9ca437f176"
+  },
+  {
+    "path": "code/dos.h",
+    "sha256": "654d157a2f4da807d9f03ddfce42c727147a5b875ec9a0500b112e78b719901f"
+  },
+  {
+    "path": "code/draw.cpp",
+    "sha256": "b11ba59a71da54ba0bac585a3b1b122216ce741c37f7a83ec27ff65a85426116"
+  },
+  {
+    "path": "code/draw.h",
+    "sha256": "5f064d4a993410a4f7b03723a0dc9796868caf291d5153353022938b09c9f202"
+  },
+  {
+    "path": "code/draw.hh",
+    "sha256": "babd665f38d2f816c117fd6089fb38c1e6fb0cb9289a7ac3d5bb1e9fc1518dc6"
+  },
+  {
+    "path": "code/drive.cpp",
+    "sha256": "edf739651d2f4958232c7b2a906629453f4e106a6108ef2abbbd263f9b7ef3e2"
+  },
+  {
+    "path": "code/drive.h",
+    "sha256": "2c48f484d1b35c6606ba8a77b3e982b51fde66ee8a5189792ee1b12f3ceea683"
+  },
+  {
+    "path": "code/drop.cpp",
+    "sha256": "a4d4a9886c2fc1ee48d2a2df7ab71275b37fd2735f4a5d679235960f4baebcc7"
+  },
+  {
+    "path": "code/drop.h",
+    "sha256": "4ef30cee1e932c34aa1d2351e72cd86b3097c7b498f4e69d8a4a29fc61c0929a"
+  },
+  {
+    "path": "code/droppod.cpp",
+    "sha256": "28bd068ca4d58e86f9cefbf288d2723632e635de998733062c21ec017d8bffc8"
+  },
+  {
+    "path": "code/droppod.h",
+    "sha256": "4f8151705d1ae8e7465775744f35a534f5bc5d1cf2faf9e027a7dd616b5e4367"
+  },
+  {
+    "path": "code/dropship.cpp",
+    "sha256": "f11ff363c1126e21c5b1f7542be42927556ece84d386392b78833ba3a970d934"
+  },
+  {
+    "path": "code/dropship.h",
+    "sha256": "807375fca661a1318a4e3febe1463444bbdb722b2cdfce83a435638f264ea91d"
+  },
+  {
+    "path": "code/dsurface.cpp",
+    "sha256": "0d3e275d1f1952d3c11393a3fd167138b707b30e561447beb42fc7162d676e5d"
+  },
+  {
+    "path": "code/dsurface.h",
+    "sha256": "3049f254987ca6b926ebda839dfff5025c6fce03819a3233f6ec8b54a250a01a"
+  },
+  {
+    "path": "code/edit.cpp",
+    "sha256": "031c04b3b54380363a9646ef20c02b4aa0a1b752afa7f06669ebe8c336cfdafd"
+  },
+  {
+    "path": "code/edit.h",
+    "sha256": "2cc015d9cc3c99508289b6055752f30a3d858d7b0f713ac46e8014334d683a54"
+  },
+  {
+    "path": "code/effects.cpp",
+    "sha256": "1bc07b219de1216ba634be2d63fa46fa393650abf8610702110c351360761980"
+  },
+  {
+    "path": "code/effects.h",
+    "sha256": "c993b7be0e085d7a3ea2c1ed564d11fa0bac0c02d614087935d704950db5af10"
+  },
+  {
+    "path": "code/egos.cpp",
+    "sha256": "27469cf9735458ac17d15a62c50901de9f4ed62288d0e9d7e6ebb97883df5241"
+  },
+  {
+    "path": "code/egos.h",
+    "sha256": "8c958a7409d6d7da342ed22fd91123efac9928ed84b02a25f0840ef87cee88cd"
+  },
+  {
+    "path": "code/emember.cpp",
+    "sha256": "01bee2631758ba71ed9b1903f7eaa26771487a26675a03eedb32da5e4cf66281"
+  },
+  {
+    "path": "code/emember.h",
+    "sha256": "40e97ca1c28c69d281747bb6325a1aa7b34d6d6428bc5385e16eed99a1ee6a57"
+  },
+  {
+    "path": "code/empulse.cpp",
+    "sha256": "c7a9218999c9e6bafee928659d4097431f7c9ad8d4b436aa51f6794bbcdad5f3"
+  },
+  {
+    "path": "code/empulse.h",
+    "sha256": "dd3de1a133ba3cd3e3adc688ac1877779b2241e618308f81de581190d0b2ae1b"
+  },
+  {
+    "path": "code/ending.cpp",
+    "sha256": "593f22cb70ff1aaea6bf2c4e220a69b76d8b5d640e9ce7aee3c00bae72ac454c"
+  },
+  {
+    "path": "code/ending.h",
+    "sha256": "dca509885d0fafe7b65522cf11d96ace7f6ee4f8ab6e1ce4709992610ba5fff2"
+  },
+  {
+    "path": "code/enviro.cpp",
+    "sha256": "2113c6c5cf276a7097a52ed140aafa78ce0933a1620c8c99e623cd1af53601bb"
+  },
+  {
+    "path": "code/enviro.h",
+    "sha256": "c9a64ba4a53a788bd22de80103b3fe233f1ca9d571893345000d846ab4a3fdf4"
+  },
+  {
+    "path": "code/event.cpp",
+    "sha256": "c5efdc9292d910365df7cdbf48d0c31053a29bc0caa5b3386ba27ce064dac04d"
+  },
+  {
+    "path": "code/event.h",
+    "sha256": "4a34c630a31d00d98cb2e136ce6788f1429bd39257ec2c186d06ac5705e8dd8c"
+  },
+  {
+    "path": "code/except.cpp",
+    "sha256": "63445961176b2c0a7c82783d8e4127b56eeac24b9d48e4caac8cd33a1947a49e"
+  },
+  {
+    "path": "code/except.h",
+    "sha256": "02bcef0af16b8a874032b43ade2c8d74f71c6749399d9067f8a95c7498646131"
+  },
+  {
+    "path": "code/expand.cpp",
+    "sha256": "86a7d4d1ad69114f486e670e359659b6ee03bb82c948ce7dfe0f269aa9d835dc"
+  },
+  {
+    "path": "code/expand.h",
+    "sha256": "5b7a0112b19a3f3d2a0a4c86704728aa260d443f306ea1a8648b67a433dd9bcc"
+  },
+  {
+    "path": "code/face.h",
+    "sha256": "04f4409233c86846d203a8912a2951ce5374d2d1635d7709fe4e8a817c327546"
+  },
+  {
+    "path": "code/facing.cpp",
+    "sha256": "2c08aace4e9cadeef17c560c77614133420a997e6440f740f9015dd5e31362d4"
+  },
+  {
+    "path": "code/facing.h",
+    "sha256": "ea8023b683c3c8fc482a06672e0911754fa179118090f61b60ced5c236ec3941"
+  },
+  {
+    "path": "code/facing.hh",
+    "sha256": "a5fc4df398082ca87dd73bcc25058cc732864c941d0d8bd44f77570625d1e8fe"
+  },
+  {
+    "path": "code/factory.cpp",
+    "sha256": "1c28bc9c806c49b2313acc667f43be33c083700689a49432d1e3134d9abf3df7"
+  },
+  {
+    "path": "code/factory.h",
+    "sha256": "bba914633c195fa7e35087bf6dcfefcdd917850efaaa72228b5a1ed67d36b0f9"
+  },
+  {
+    "path": "code/fear.hh",
+    "sha256": "3ead07b57a59fe50debd15fc9f1b75314ce6e0af39c0fa1d77eb5699dffb4895"
+  },
+  {
+    "path": "code/field.cpp",
+    "sha256": "f55cbb23fc80838a03f07ec808382366a81f0c3eafdf23306a827b10f4810d81"
+  },
+  {
+    "path": "code/field.h",
+    "sha256": "9785eef72602c50bbb704ed3e6293a02e06d7e93f4999dcea422c9ef0f048532"
+  },
+  {
+    "path": "code/findmake.h",
+    "sha256": "32429eff62d8263c020088b87db1d7ffaa7095b06aae011013558df28a56dc84"
+  },
+  {
+    "path": "code/findpath.cpp",
+    "sha256": "9cd38d4408d317185112be46eecae40388ee38b979a26dfa7e917bca46b93db1"
+  },
+  {
+    "path": "code/fire.hh",
+    "sha256": "e5f90aca9e700a35f42976b7876420fa17386634f195b2d2d94ebcd8af4c4a60"
+  },
+  {
+    "path": "code/flasher.cpp",
+    "sha256": "541f17a30470c0c77d9f236fa01f5165390a72f68dab27dc3530977ebf768db9"
+  },
+  {
+    "path": "code/flasher.h",
+    "sha256": "9298d51f7e22ddff1cd983e2a82a08dfac45c6fa2d70cacecf1247ec681dd4e4"
+  },
+  {
+    "path": "code/fly.cpp",
+    "sha256": "acd3e46a9f3bace0395faeea819ff82c3cf11f95a3828e538d90ff8d6ce27235"
+  },
+  {
+    "path": "code/fly.h",
+    "sha256": "a312e197b0c7946db8c73ab21b6497dffda1eb25a8578b83ff54fe3dae49730c"
+  },
+  {
+    "path": "code/fog.cpp",
+    "sha256": "b4cac7c867f2f23be727d3ed2fe4b214792d33b1d73219b9c6bf83a6d380efe2"
+  },
+  {
+    "path": "code/fog.h",
+    "sha256": "89391a7d2c760810f1cf40bea4204c62445c025600c33aae8027aec564be970d"
+  },
+  {
+    "path": "code/font.h",
+    "sha256": "5722d5a3217a07989ce7da9dce7d711b7da0003c8c69e501789cafdb1e20111e"
+  },
+  {
+    "path": "code/foot.cpp",
+    "sha256": "c49c05f7a3e356f662110144f323abdba72b655379f941c9455c59ef10eecba5"
+  },
+  {
+    "path": "code/foot.h",
+    "sha256": "6749d245e1d601d53384730310dab04f8ab9ff803d6ec7be4ce9366ca0088ca6"
+  },
+  {
+    "path": "code/ftimer.h",
+    "sha256": "84bd155642540b05793d589661bbed582a36adab4ca4d0788bbeab3027f48261"
+  },
+  {
+    "path": "code/fuse.cpp",
+    "sha256": "5d06b98ecc6518267836b8d1c325dd38e9a9de11d92f612e538911dc2aaca774"
+  },
+  {
+    "path": "code/fuse.h",
+    "sha256": "8b6e52d0f21a63c0be2a686698c73b6218e3441ce676bdd3f20fc483933211a2"
+  },
+  {
+    "path": "code/gadget.cpp",
+    "sha256": "a6409bf5a2ffe2e3d7961d66b09c50748e72334bcaca09cdeca37eeac995b414"
+  },
+  {
+    "path": "code/gadget.h",
+    "sha256": "d6356777db92a4ae1d37cd66db4752d27748ddaff356722c0130437b78b9a8c7"
+  },
+  {
+    "path": "code/gamedirs.cpp",
+    "sha256": "ae5b865149d13dbc8474fc5cd57ff6b9f0c6b018787c8c3e1001ad2160e94dd8"
+  },
+  {
+    "path": "code/gamedirs.h",
+    "sha256": "0f9823954ff33a678e7a97f657bc8831f47814864c853fd405515eacbc486e74"
+  },
+  {
+    "path": "code/gamedlg.cpp",
+    "sha256": "00fd5db93153bc73986442e414d00873b1c83fbe7a3bfe5de72b464830c65f2f"
+  },
+  {
+    "path": "code/gamedlg.h",
+    "sha256": "348f5a6d1207ae9ec8b1cafcfa7baf023ba404f43bfc06af04441021eb451661"
+  },
+  {
+    "path": "code/gametime.cpp",
+    "sha256": "ddac9c161ce23b2eaf17ae31cd2b884b4ceb0fb5331fb9d2947b86dc3df0dac1"
+  },
+  {
+    "path": "code/gametime.h",
+    "sha256": "5bd9ec197501ea4397ae8f23986a03f1bbcb9d69521d91604f8cbe120767ae74"
+  },
+  {
+    "path": "code/gamewindow.cpp",
+    "sha256": "d760f7fe3054b19a27430210e8f3c370550e2025e518cee71af3d44c496118c8"
+  },
+  {
+    "path": "code/gamewindow.h",
+    "sha256": "fb9192222de049bd1e3e87085ba85ff36684cf9425ffda6f9fd18b347b9e1fb4"
+  },
+  {
+    "path": "code/gauge.cpp",
+    "sha256": "15cf843595711d5d57786c08ff4232ecf57ba79274e0b3d8e4f34434b3ed4b41"
+  },
+  {
+    "path": "code/gauge.h",
+    "sha256": "17f4e709aba9b2aeff41629735f7698116fd380d290c1898b5500dfad6f34025"
+  },
+  {
+    "path": "code/getcpu.cpp",
+    "sha256": "5bf7a9fafdb1e6020f567ef91620d3f5445b688e41296b8c9b36ff370f7517e1"
+  },
+  {
+    "path": "code/getcpu.h",
+    "sha256": "603fe5b160eeaac3c8ed00f6bbd5b9cae9540d5b3e356f1756d4a4747f893101"
+  },
+  {
+    "path": "code/globals.cpp",
+    "sha256": "472cf56b6a10637047fbf7cc58b48474e334c5146dbf72aef3875317810cba2a"
+  },
+  {
+    "path": "code/globals.h",
+    "sha256": "75a117bb8e080d1c33b5b55482d01fea2a5b07c92d9ad6cb9a50c612b7b6ac1a"
+  },
+  {
+    "path": "code/goptions.cpp",
+    "sha256": "4696d8a8726fd3d960f4d776ae999420bf2098e8fd61c16bf297a0113aedf688"
+  },
+  {
+    "path": "code/goptions.h",
+    "sha256": "006601e6aa512ec1ea530f90935c15b8d16f079c03c1922c119e8e76633ccca2"
+  },
+  {
+    "path": "code/ground.hh",
+    "sha256": "bf3c00609d13cf17d22154ede64d97688a846f3ff0499e0aad69b75c541efd26"
+  },
+  {
+    "path": "code/grphmenu.cpp",
+    "sha256": "e4490ca02906c692425acd9d395942565acb3e1da9fd575c9d776a7cc5018a84"
+  },
+  {
+    "path": "code/grphmenu.h",
+    "sha256": "c8a91d3efd14dfde83ec73292289dcd6b9b5f50304a7cf6f9e370265c7c5fdc9"
+  },
+  {
+    "path": "code/grphmimg.cpp",
+    "sha256": "fccc1cdc5fa57da91d29cedaf6e630b29222b1a6f650b0b48d1389f68a542fe3"
+  },
+  {
+    "path": "code/grphmimg.h",
+    "sha256": "e325136b778d2b96731bccf7ab34eeb60da4b63081ee9580ee99f0e844086a4d"
+  },
+  {
+    "path": "code/grphmitm.cpp",
+    "sha256": "fd79ed58f71302946b3346192e98678f9cb18743fff1a39cc00cd6d03ab43f53"
+  },
+  {
+    "path": "code/grphmitm.h",
+    "sha256": "28dcb45b4b38ad2d91f0122a78d2764beb8ca72422ef957fc215662d5f8cabe0"
+  },
+  {
+    "path": "code/grphmsct.cpp",
+    "sha256": "c6335ffc68581ac8fb758b6c247b33031df4413de9595ffad2527fd3be47cc54"
+  },
+  {
+    "path": "code/grphmsct.h",
+    "sha256": "4ffd79b56b3cb611bb41e7bfdce819b3dd08a63be807c07074b90fe93ecb85b3"
+  },
+  {
+    "path": "code/grphmver.cpp",
+    "sha256": "76e2b20f974e994901a7d3c926f6a86875bb3c8827b08c4dd823107aa31b0b26"
+  },
+  {
+    "path": "code/grphmver.h",
+    "sha256": "cdba3acc6ab3d2116ed9f07dbd4902e2852700b3d3269e38df2ebcc2eee41286"
+  },
+  {
+    "path": "code/gscreen.cpp",
+    "sha256": "b4f9df5cb45b5b100139e89d61bbad942bb3ccabb638f16530f981207ff70310"
+  },
+  {
+    "path": "code/gscreen.h",
+    "sha256": "20d68b6567ddc2c9b4067f4166841793cec879dca1181b4998eeef0888c3111c"
+  },
+  {
+    "path": "code/hicolor.cpp",
+    "sha256": "04ac4fdf34f9325be82861caa060a3a0a756da1dbc9efb54c3bf6ea3819fb144"
+  },
+  {
+    "path": "code/house.cpp",
+    "sha256": "11fd56d677c600d0e354e58c86aa2b58a6c2c0994f32808eadabb94aed561fea"
+  },
+  {
+    "path": "code/house.h",
+    "sha256": "137072e95fcbc26cf6294a3b0b8e6e0404d5214bcb82ea73f53f01f82c10f5dc"
+  },
+  {
+    "path": "code/house.hh",
+    "sha256": "1299156c52e2273c469c81460ee11efda2c2906edc5fe61b13b0f86de6a3a87a"
+  },
+  {
+    "path": "code/houstype.cpp",
+    "sha256": "70d3fa04b49d9d95aa5eb01e1a8f539d2d75e176060f22254e276a4a834db803"
+  },
+  {
+    "path": "code/houstype.h",
+    "sha256": "45ab6842f7ad10619acfb8816b8357b9b008fbb4c47637831c98d592f2610810"
+  },
+  {
+    "path": "code/hover.cpp",
+    "sha256": "837e7a80c3ccf13b7307280702274be93a6a6ae812f5f6b9c085aa9c3e510336"
+  },
+  {
+    "path": "code/hover.h",
+    "sha256": "d0740f12cbeee23260b34ffcf3e171949d8cde1c164619dad497b8402136660c"
+  },
+  {
+    "path": "code/hsv.cpp",
+    "sha256": "075cbba76b511a74e1d8966b11604aa4a6fb683138e9a491f3c235c001ac6a30"
+  },
+  {
+    "path": "code/hsv.h",
+    "sha256": "caaa4e5d56ab5d07e26d0ce6e5bd8f21879628c4a23b6d29573240f8787d7de1"
+  },
+  {
+    "path": "code/iff.h",
+    "sha256": "b321b0b6cdca38bc3d5f5731e59c6aa7a4228e6c1ab42ee03fe5ce831305e33a"
+  },
+  {
+    "path": "code/iflyctrl.h",
+    "sha256": "64f99989ff95dfcb424e2bfad15c83f36af281bd3dc5ee6dfdba4bf51513e67b"
+  },
+  {
+    "path": "code/iloco.h",
+    "sha256": "912d7d926d8c36e6e0a210ca84b7fba9931fc05aa9cf412c8bc3c4393955c39d"
+  },
+  {
+    "path": "code/incdec.h",
+    "sha256": "6242a2dad5cf827d98f139c53ee3823964e5a053e9816b9e514c81d2d7e9f34f"
+  },
+  {
+    "path": "code/index.h",
+    "sha256": "d889f956973eb293ead5b5db11b1aa59c7a999d13ee16ca549ab27c26035be9c"
+  },
+  {
+    "path": "code/infantry.cpp",
+    "sha256": "8e5f25f4bb8942695c1b2c02ca3b3f9479e62c31a219605f6c54f46dce86bd17"
+  },
+  {
+    "path": "code/infantry.h",
+    "sha256": "79623cd1c4261f4f5cd11f7645da91b7655f66e2118490351391a60a581904c6"
+  },
+  {
+    "path": "code/infantry.hh",
+    "sha256": "9ce6d2370926feaad67683c9e6c8ab8f08e1d260b56c6756f5a364b12c46f71a"
+  },
+  {
+    "path": "code/infatype.cpp",
+    "sha256": "1b8d8c9f991a6e1ebc5adc3de1d36374c9ca8e51a78c94c8414cbf4ed5522c61"
+  },
+  {
+    "path": "code/infatype.h",
+    "sha256": "064fd8062ab92063f1fd3a37dea56e4cec9db13cad7cc167560f360a7bf570df"
+  },
+  {
+    "path": "code/ini.cpp",
+    "sha256": "0bda68d6896a3b2ba1a4b371c00e7e4f925b7642d2ad9602f21e094837869c09"
+  },
+  {
+    "path": "code/ini.h",
+    "sha256": "3c21cc6b69cfc16509dc0b62f9d35c634d3e75ca20a784fd3ccf83fc0e2ef0d0"
+  },
+  {
+    "path": "code/init.cpp",
+    "sha256": "5784c680d8ef586da4aa841f04fd6128e1875060eaa98a767c7d909d47b5a4fb"
+  },
+  {
+    "path": "code/init.h",
+    "sha256": "6e23c327f42ea9a44916336b32805e4715f31852a1a793c5295dfc34bcdc021f"
+  },
+  {
+    "path": "code/inline.h",
+    "sha256": "830122bd87f77532fe61834306669580ab9022ee43df47ef60d6acba1d9d37af"
+  },
+  {
+    "path": "code/int.cpp",
+    "sha256": "99dac21bc3f804f1a3315696e79c74a664633700906f0bc527d97dc91fed66e7"
+  },
+  {
+    "path": "code/int.h",
+    "sha256": "82cfc504dcd1989c2607476ff29a19f716ac27526b02e06bcc13c305c3cac3ae"
+  },
+  {
+    "path": "code/intrin.h",
+    "sha256": "623688e9c8bc9b08ec4bd0116071d705e55e052c09737f30ec079e3ec4ba578f"
+  },
+  {
+    "path": "code/intro.cpp",
+    "sha256": "099171930878c08e018d3fe227d462ff628742d5f9d60b2b03c8450e2b548352"
+  },
+  {
+    "path": "code/intro.h",
+    "sha256": "da320383b5982044a4518cda9eea1eff1687b1fd55e920d24e30b4bafbf981ae"
+  },
+  {
+    "path": "code/io.h",
+    "sha256": "654d157a2f4da807d9f03ddfce42c727147a5b875ec9a0500b112e78b719901f"
+  },
+  {
+    "path": "code/ion.cpp",
+    "sha256": "c7f269990d321b69731636fc2bcfd28d7e22100f366534224c95aeb243fe265e"
+  },
+  {
+    "path": "code/ion.h",
+    "sha256": "38f564fbb4b8cc6e648ad695744878777ff5dfaf46a5868018a225984f25446f"
+  },
+  {
+    "path": "code/ionblast.cpp",
+    "sha256": "807c7b8b0895841b7d4326e6453a589c0877aa58d975be575ef1eea211ecc455"
+  },
+  {
+    "path": "code/ionblast.h",
+    "sha256": "379a116b74b251b397d579af3e2f8ccac036926d02912161d36fc1c71754c58c"
+  },
+  {
+    "path": "code/ipiggy.h",
+    "sha256": "925f48eb33a4bacd1411caa47187ffa81e88c3a9b65da6b27e0ce3f64537da98"
+  },
+  {
+    "path": "code/ipxaddr.cpp",
+    "sha256": "e7f4a82e5ddfba0ea03f720eb3a3dc7d955986d527720e586c28fdd66de32f40"
+  },
+  {
+    "path": "code/ipxaddr.h",
+    "sha256": "cbea001505d5457bb2c5857c35f88fdc6d817fdfd9514d7cb05515a85eb60deb"
+  },
+  {
+    "path": "code/ipxconn.cpp",
+    "sha256": "73b3b816712a062a8cabb705b8d2e90a22175dadf4a07c74cf9b7b6938b6a5f0"
+  },
+  {
+    "path": "code/ipxconn.h",
+    "sha256": "6fa63f4d7a53fb45aca58ca122fcd4bd24fc31f35bc6689885973d1178a063cf"
+  },
+  {
+    "path": "code/ipxgconn.cpp",
+    "sha256": "28672331e0f0cb7d05b1e910be6be745a1fc44c633779fc74f24ea714a839ab0"
+  },
+  {
+    "path": "code/ipxgconn.h",
+    "sha256": "58a3b27dea643d404670679e760db59d193fcb522ecb470505af010c3caeff6c"
+  },
+  {
+    "path": "code/ipxmgr.cpp",
+    "sha256": "4a78023781508ae69a1f7f20dd63a3d44224a54e22e0904b336316d6862a79bd"
+  },
+  {
+    "path": "code/ipxmgr.h",
+    "sha256": "acd7c2eaaf64c653b52f83bd787ca505bee90d0a28e6e9b118d95b003e05492f"
+  },
+  {
+    "path": "code/isotile.cpp",
+    "sha256": "9b0a6659ba4c7b99795a0416e30374db5d753cffef7e68c3e157ca537c5aecb8"
+  },
+  {
+    "path": "code/isotile.h",
+    "sha256": "18f52adee85bbbd1c4fd796ed23ba1744818abe7e08b7ae862c80ba5f182cd4a"
+  },
+  {
+    "path": "code/isotype.cpp",
+    "sha256": "ef3c6024c6d8bcbdf8e8f647424b27e3034329ece1fa37c33d5e61dbe6fb3cc6"
+  },
+  {
+    "path": "code/isotype.h",
+    "sha256": "7d6dc34172f6a006cc69f8bae42ac3cafddd611f0e96350fae0b81f12229d2f9"
+  },
+  {
+    "path": "code/isotype.hh",
+    "sha256": "415a1c3063c7fc4715b421651299e92684ff7e1fdb4e948d68c1b77b76df44a1"
+  },
+  {
+    "path": "code/jshell.cpp",
+    "sha256": "e933c769d0b94b562d097de1795a890b501af3eea173aa99ac1fdd41302b6cf1"
+  },
+  {
+    "path": "code/jumpjet.cpp",
+    "sha256": "212468fee465c1fd9acc0d2dfc9ccdcd8d0c1d547ed07794cb79c6bda20d28f1"
+  },
+  {
+    "path": "code/jumpjet.h",
+    "sha256": "e0231b6bf4d150eafe9f55fe095647955c6958b132f71e56f6483cee353337df"
+  },
+  {
+    "path": "code/keyboard.cpp",
+    "sha256": "7fb3db8ef283588e48ceefc3efee4ed5b810a8888bdac78969544edc32e5e1ca"
+  },
+  {
+    "path": "code/keyboard.h",
+    "sha256": "f5762f94bf71e7a484274d9864f79cdce436327dd1f01f1113dd751f0a0c2412"
+  },
+  {
+    "path": "code/land.hh",
+    "sha256": "47e976d2eb47ceecbe3924a90150ca2850ad225f1ef2429a7fcd082739530210"
+  },
+  {
+    "path": "code/language/CMakeLists.txt",
+    "sha256": "28091dce59cb182d0a3a3e2cdb5a7181ebe08889aef29d2bf40492d46d740264"
+  },
+  {
+    "path": "code/language/language.cpp",
+    "sha256": "5e156277ac7b9705fd50fc8bd8b80d65b5330f15c0653466f2fa8d8fae65a7b2"
+  },
+  {
+    "path": "code/language/language.h",
+    "sha256": "437ded55b23671e687ef5b5d778c5b45bc4b01d83c53ba74b2a6266356b351f9"
+  },
+  {
+    "path": "code/laser.cpp",
+    "sha256": "b3e164e25035989bfcaff6585cb99cd709a982b1497acdaf44fe2d98d49f360b"
+  },
+  {
+    "path": "code/laser.h",
+    "sha256": "fd8bf79d542318fa724a3627455903a3a6c93297ebf7d8ba775f9789927bf8c4"
+  },
+  {
+    "path": "code/layer.cpp",
+    "sha256": "578a99f3958691ba4191b8c97764da297a462913f1a9e2d187ec5d60cb5e511c"
+  },
+  {
+    "path": "code/layer.h",
+    "sha256": "798ba3575a90b72e7be7e5168f44ee033e91dc49026015732e0ed263beebbe36"
+  },
+  {
+    "path": "code/layer.hh",
+    "sha256": "5fe253dd902ea9bae645c7fb365c74fb9b42df0d61865dbfad8cb6cbc506ea6e"
+  },
+  {
+    "path": "code/lcw.cpp",
+    "sha256": "f79f1037c0f71d2f91b853fcc31c3844f426ec67119e3307fc02e095c6f0614e"
+  },
+  {
+    "path": "code/lcw.h",
+    "sha256": "cc91e1830231e2038729c07cc6a7d7ba16e4ab8810c29924f21ebcb006bd5435"
+  },
+  {
+    "path": "code/lcwpipe.cpp",
+    "sha256": "53bbbb9bd0cae96fa9cb5d4a1136b38de17d235dba624ffd56cbecc186c4aef1"
+  },
+  {
+    "path": "code/lcwpipe.h",
+    "sha256": "08d4dcc8c7941b17edeb6309a57822dd027272243060daad0bb1248b336dbe33"
+  },
+  {
+    "path": "code/lcwstraw.cpp",
+    "sha256": "8455634c2164f22d77904435aedd6c3c20cc919a8035301889a7a41fa7ca0a72"
+  },
+  {
+    "path": "code/lcwstraw.h",
+    "sha256": "b88da96450c6208021d388240c522d96fca447d3dddfb0975490f37758e4b832"
+  },
+  {
+    "path": "code/levitate.cpp",
+    "sha256": "772dc1f6fcbace7f4e957d6cf8c27b70f7c9d5436905f7182052d4265c10ef81"
+  },
+  {
+    "path": "code/levitate.h",
+    "sha256": "d7554fa0d22c96683cd2a03e523a90d16cef6689c3e5839b245704cd85a05328"
+  },
+  {
+    "path": "code/light.cpp",
+    "sha256": "732203d9f9199a0b4dfa78a543d2e17fda5998b5b0e380aaae87469a57996e29"
+  },
+  {
+    "path": "code/light.h",
+    "sha256": "c5536d08c1ff46481d1364c304b201d249b838217f55966c19a9de8387b2fd4b"
+  },
+  {
+    "path": "code/lightcalc.cpp",
+    "sha256": "34a851cfa7e039df91df9730d613446e2d344ce011b58362ecfa02981d69bfef"
+  },
+  {
+    "path": "code/lightcalc.h",
+    "sha256": "ba7e2a1237de7da2d1f7cb61635241ec56357edc9f74ce681b04cdd849249954"
+  },
+  {
+    "path": "code/lightcon.cpp",
+    "sha256": "6783d9689384474dab5da2690f3dc4bd0605b5f492782e2c682cb5422f8d29e4"
+  },
+  {
+    "path": "code/lightcon.h",
+    "sha256": "a746aec3865fb53b3abc8d5f2a2df2c571746d22c8546459cfef425a40a287e1"
+  },
+  {
+    "path": "code/link.cpp",
+    "sha256": "ff404f66fed034f29bac33697cb47b70c328201065f89a63ae73752e78f17f7e"
+  },
+  {
+    "path": "code/link.h",
+    "sha256": "9d0ae22a26214927eb8a8052f785cd16d4260e6a5bf97671ff366b1300d01069"
+  },
+  {
+    "path": "code/lint.h",
+    "sha256": "e2182b46a3466f12482d11af29bf686acbdce0aa2a69cd5638e1aa6cc11ab0a6"
+  },
+  {
+    "path": "code/list.cpp",
+    "sha256": "37cca4aff0a104b61ff1ab3a260c3c367f94062c61a90bf5e58eb656a7220ab3"
+  },
+  {
+    "path": "code/list.h",
+    "sha256": "8f16e91a9b646d7d4b06a72912357389deba1f817eb4bee0429c95995a5bd56c"
+  },
+  {
+    "path": "code/listnode.h",
+    "sha256": "1b44d23582018c6baf900b89ff88cf14056f22eb5a9d4e5c444ac2ad8f25a6c2"
+  },
+  {
+    "path": "code/load.cpp",
+    "sha256": "ff3141d18c1f0534c1e2cc4e9bcf9486430d7e9f2bb6404705243ae6ec588ea6"
+  },
+  {
+    "path": "code/loaddlg.cpp",
+    "sha256": "cc26de110f739bc93f78c9715a7789855fae6954a3fbd22c22d7f7aa22cc3be7"
+  },
+  {
+    "path": "code/loaddlg.h",
+    "sha256": "426d689d0aa6d2cee07394564f34d00eef3f26d32b633018d04c6afec7844260"
+  },
+  {
+    "path": "code/loco.cpp",
+    "sha256": "c1fc0b0df19882c4df6d75304baf978c78096457338a7b1d70eedffb4ebd6a85"
+  },
+  {
+    "path": "code/loco.h",
+    "sha256": "de91c1d50e2be03bbd7722323dee93036784a40479304d044195fabbfffdedf2"
+  },
+  {
+    "path": "code/logic.cpp",
+    "sha256": "04a6db65943ee19c8116509b21830dc09f93272cabf3c2d0914c747a05bc81b5"
+  },
+  {
+    "path": "code/logic.h",
+    "sha256": "d14875fa753e0ea314c15e48110ee9da2a3c07a5d3a85960466ed79cf4f2915d"
+  },
+  {
+    "path": "code/lzopipe.cpp",
+    "sha256": "1cba37e9f437f34a3ee0c6f9f43562e75ec26622d3a02fb1e69aed5ab37487a8"
+  },
+  {
+    "path": "code/lzopipe.h",
+    "sha256": "1d36b8a44b7c5d9c0e608c386169f69563a3fe37c317842b7ce5a4463a0a97e0"
+  },
+  {
+    "path": "code/lzostraw.cpp",
+    "sha256": "6b9e876e4aa1a3d79957c7db5dfd69935505dbbef2ef25b0fe410e7ed24513fb"
+  },
+  {
+    "path": "code/lzostraw.h",
+    "sha256": "7427eab6be09bafea0f9dfb7bea2d79cf834bc4efd8668544ad6b74bdca23b41"
+  },
+  {
+    "path": "code/mainloop.cpp",
+    "sha256": "b9a5d1169cf73214a37de66773c029e6b4b239408730dc6556c6e5e07fb93829"
+  },
+  {
+    "path": "code/mainloop.h",
+    "sha256": "43ecbdcf9f5dccf2ffd6363de318e1332d1d7d88fea1ae1447ed831d87a43b2d"
+  },
+  {
+    "path": "code/mainopt.cpp",
+    "sha256": "5f9ca2662dc7b914720492fb728805726251c9ab6de2951b27a66d2434b02589"
+  },
+  {
+    "path": "code/mainopt.h",
+    "sha256": "c8d8f813cd9772e36c6e49aa4effc7e5ab4de0dc99c8d4e670a171811a2a0bc0"
+  },
+  {
+    "path": "code/map.cpp",
+    "sha256": "9472d2d0f69d47f2a3fdc8c89cf11be4d0bcb1209dd488c667471065c2d57787"
+  },
+  {
+    "path": "code/map.h",
+    "sha256": "08ba1e9a8ea44397ec00639c29a081aa91091da6de3c88e32ad323dad730ef40"
+  },
+  {
+    "path": "code/mapedit.cpp",
+    "sha256": "94868fb3a867ea23350056dea6ea09a223a59a66a1a743c00e568b3a9b8fddde"
+  },
+  {
+    "path": "code/mapedit.h",
+    "sha256": "425a576674a347f6217e854349aecbd6f1a61e2e332a41ecba05805193f07889"
+  },
+  {
+    "path": "code/mapgen.cpp",
+    "sha256": "e370be115d259ec0de521667152a1636aea5b46bb6def1f9ca0e0804b67c8853"
+  },
+  {
+    "path": "code/mapgen.h",
+    "sha256": "f4eb68fc530abbecda58566a21cdcde68166f3e758bd61870d2ea114b92abfb2"
+  },
+  {
+    "path": "code/mapsel.cpp",
+    "sha256": "d246f03c78eaa3eae15d80e636b2db2778d2da4d1994b1eba7e509cdbf6726f1"
+  },
+  {
+    "path": "code/mapsel.h",
+    "sha256": "4426e9abd458e589eeb070fc8344a326aa1537dd719f811ff1b14e92d72e425c"
+  },
+  {
+    "path": "code/mark.hh",
+    "sha256": "bb3b1bebda23d9a33f2dd02d7e0b188e65bcf74fbc560ced9aa8a6e6859c4bce"
+  },
+  {
+    "path": "code/matrix3d.cpp",
+    "sha256": "9a37d2e3105946d938233926afeb312c41fc3b2ee87649b6749d4c05778357ba"
+  },
+  {
+    "path": "code/matrix3d.h",
+    "sha256": "72d5c127a63a6834424763e9553fed59ccef1080b8d473d9730b952d2da796f9"
+  },
+  {
+    "path": "code/mech.cpp",
+    "sha256": "517789dad4ba4e332b25697da59a4268519e96f4f4e865c217510ec4620a37ca"
+  },
+  {
+    "path": "code/mech.h",
+    "sha256": "191091c3f72b5940cca9719c1d32a978f0dd858577f155b63782c959e6d66a08"
+  },
+  {
+    "path": "code/meteor.hh",
+    "sha256": "d944254e682b13f00866dcb9baab2d37dc025273b0ffcb925f58d4b899d08695"
+  },
+  {
+    "path": "code/milsectmr.cpp",
+    "sha256": "94db23a016cb0c56c7252571e0258c5cb2bd952c4c0418666b33fbc43aaa8526"
+  },
+  {
+    "path": "code/milsectmr.h",
+    "sha256": "f6d6402c52d68dc25309509f7dbfe6058f3e0bf7d5e116d0e8f502ddda355e42"
+  },
+  {
+    "path": "code/misc.h",
+    "sha256": "a4ce8ebb1e30a4f81e3362150acc8ef46ca272633fe1fee6d7455ff270ba3fdf"
+  },
+  {
+    "path": "code/missile.cpp",
+    "sha256": "df431a22189f6b1a145bd5462afe950ae56ddcb2d8d689e8f35cdbf35a2c0905"
+  },
+  {
+    "path": "code/missile.h",
+    "sha256": "6d4b59bf5baa625c210790e241ea45774d3b42324625d5108808599f88fe9b6f"
+  },
+  {
+    "path": "code/mission.cpp",
+    "sha256": "d5de57e38c1ef4ec3cfbca17016f4adbca23768728e9e3bf7526f832857e4911"
+  },
+  {
+    "path": "code/mission.h",
+    "sha256": "957384a40c96f60d14449d8c271fe80f40087993648705c544bdd817e9b5d3f6"
+  },
+  {
+    "path": "code/mission.hh",
+    "sha256": "e6bc16073a2557d554df3130fe2c28afcbcafa55805faefa6660558a7d18afdf"
+  },
+  {
+    "path": "code/mixfile.cpp",
+    "sha256": "c2f5b7a0476962e2d7e182c14f98946ef4830857df5abc1dfcf8f2b69de4da3a"
+  },
+  {
+    "path": "code/mixfile.h",
+    "sha256": "7cdcbe4377bb8c7f5af13cf7f1d9071a44b7be4d878314a85d285ca1b38efbc1"
+  },
+  {
+    "path": "code/mmsys.h",
+    "sha256": "f00d9f6ebe5dc9332623caef2d3cc00c11ac2da5e3a6b26faa927118e663b360"
+  },
+  {
+    "path": "code/mono.cpp",
+    "sha256": "f89e2863b2e56ecf6ae4a687a13291d79196ac9a518c5f8b75ca268d6eaa295e"
+  },
+  {
+    "path": "code/mono.h",
+    "sha256": "624b5d0a9f426fb8c570c82907abaeb14a4472b6ec6b530360d32ae233a08a4f"
+  },
+  {
+    "path": "code/monodrvr.h",
+    "sha256": "0f4e443f4aa4d61d8b2b1cd4ed7e699da7634c69565d40770735e43c5e9c08b4"
+  },
+  {
+    "path": "code/motlib.cpp",
+    "sha256": "fcab8a8658cc65aa2972cf687976979b4b5b0455ae9d983d27599c5d68f72188"
+  },
+  {
+    "path": "code/motlib.h",
+    "sha256": "2ffde276cdcc382ecd9fd6a095f2c1a60bf258f4357a33623f53fc8eac4a22cb"
+  },
+  {
+    "path": "code/mouse.cpp",
+    "sha256": "fe9f025071e9d98b47db7fc717bfe23fd9c7ea1134a961fe74f10e1a0c2637be"
+  },
+  {
+    "path": "code/mouse.h",
+    "sha256": "347f37124170ff01430984078e370f72dc6eb0a2dc6bbe21cdc4baf3b2701a77"
+  },
+  {
+    "path": "code/mouse.hh",
+    "sha256": "8254996deed60b98668bb5c01be44a9a779fadc78598c8b32970f3575f536862"
+  },
+  {
+    "path": "code/move.hh",
+    "sha256": "1b33b58f5a47c36c4ddba64ed48e5ccb5907f73065881fa80fcfee4ea4873eb2"
+  },
+  {
+    "path": "code/movie.cpp",
+    "sha256": "7ca41378304720f9363889f50f5a3176be1c4f63f1adf31190a672e8ddade434"
+  },
+  {
+    "path": "code/movie.h",
+    "sha256": "07c7b9803e3e97d28dccc7ee1e5dc1f11cc6d855edcfdd03cb44ac3cb7b1a161"
+  },
+  {
+    "path": "code/movies.cpp",
+    "sha256": "e44f134a0be8147b8eeb606a0ecebd704c138eef1dde2cad4179d10c21df96eb"
+  },
+  {
+    "path": "code/movies.h",
+    "sha256": "e1390ad066914cad4eb844ca6a3d0604bac5359c2d07486077ec2dc7f567d754"
+  },
+  {
+    "path": "code/movieskip.cpp",
+    "sha256": "88ea8284f917445fcfd798e3099d64521d8ff8a4de27567c514ee7e7480d495d"
+  },
+  {
+    "path": "code/movieskip.h",
+    "sha256": "c85faa09867722ed72c720bd64038cdb14e4c39b6c437f614c8acbd67343be02"
+  },
+  {
+    "path": "code/mph.hh",
+    "sha256": "404613d63d16d4c9f5aa5d77ed0aec36629a59b123fd4928a940917a2d59eb33"
+  },
+  {
+    "path": "code/mplayer.cpp",
+    "sha256": "1b8ddf9aafe6a6cfaba9feaaa6b273854df3271bf61dc4b30ebf21e27c899cae"
+  },
+  {
+    "path": "code/mplayer.h",
+    "sha256": "6598e77f1c84da3c252e470dba4d3ed150a13c815c727bded8b0601bd58b19e0"
+  },
+  {
+    "path": "code/mpload.cpp",
+    "sha256": "c2ed84045029659f6b4e6449a5b12df972d3feec0240fb78ce6105b8d3323bae"
+  },
+  {
+    "path": "code/mpload.h",
+    "sha256": "ba39ac0c1c0b3028cffaf4bc1a4f9225a840ed677ebe4539756588b98c6d76c6"
+  },
+  {
+    "path": "code/mpmath.cpp",
+    "sha256": "bbbd01b0778000af6a660dfb684575d3a57737573db3a540c45f9af6513ca040"
+  },
+  {
+    "path": "code/mpmath.h",
+    "sha256": "90de6524f467e99c13afe11089807d3d1f45785437c788fbfb9e8f49e0fd8127"
+  },
+  {
+    "path": "code/mpscore.cpp",
+    "sha256": "b5a51aff4fed587680404d544633ea990ca9bf8911080fe22e66cec69e14272f"
+  },
+  {
+    "path": "code/mpscore.h",
+    "sha256": "9ec49916c8543485012939ce627ff360f82316aaea59b09b9c1311e55ed8cf53"
+  },
+  {
+    "path": "code/mpu.cpp",
+    "sha256": "8aca66773756fbed525a1ad1388310f1a4f0e240d9bdd0da4085ae142222e2e7"
+  },
+  {
+    "path": "code/mpu.h",
+    "sha256": "4b89cb5c8c928a537b24068288a0005fa9a1f62f30d26bcd88d47c47ec18a41f"
+  },
+  {
+    "path": "code/msanim.cpp",
+    "sha256": "c12a1052708569fb5535f197a3f64f0782ad15ed117fc97b2048216dca0d48f5"
+  },
+  {
+    "path": "code/msanim.h",
+    "sha256": "f048f458ba88119d36b0f0fd040194db5499d6fc5f692adeed8989f90ca480ca"
+  },
+  {
+    "path": "code/mschoice.cpp",
+    "sha256": "fe78acdecae8b615067bfe1009116872f57c4ca4b877f7def9e92dc20775bffe"
+  },
+  {
+    "path": "code/mschoice.h",
+    "sha256": "df6024ceccecbf4ce5c8e792187b8e5eebae87fafc9cf6c160ab2a59168525d2"
+  },
+  {
+    "path": "code/msengine.cpp",
+    "sha256": "b4e423b030e7726ce702bf81b5e2092ca9257d47280c125ae99cfa678b55fa0d"
+  },
+  {
+    "path": "code/msengine.h",
+    "sha256": "812b6fec4ede98e586de3343d223dc7bbba77913eb840c6fa0f427464b4cac80"
+  },
+  {
+    "path": "code/msfont.cpp",
+    "sha256": "73ea2f2afea5f958746f351221c24ce844237a7fc7a83ee810fa8e28bf48d56b"
+  },
+  {
+    "path": "code/msfont.h",
+    "sha256": "1c5dd06166727cbf7828824d57c362c950708146677bff8256ba80a44455897d"
+  },
+  {
+    "path": "code/msgbox.cpp",
+    "sha256": "65748cd15adacd4eef343e937f6e85f5fc8fded22fac8474bb56977f2f036a35"
+  },
+  {
+    "path": "code/msgbox.h",
+    "sha256": "12d9ebcf9ec91eecb264dac79f6e048c9c3d673cc0c3214d5ffdd31bca88abb1"
+  },
+  {
+    "path": "code/msglist.cpp",
+    "sha256": "d2af19385a0575a6134fb9adf9544f0376ab27306d335c3886aef5e5e5a7119f"
+  },
+  {
+    "path": "code/msglist.h",
+    "sha256": "b07b8d276f8dd0a6fe865058e73a601cdac868073b9b41ede5b9a920ad23ccb6"
+  },
+  {
+    "path": "code/msgloop.cpp",
+    "sha256": "a1507276404dcae0b9884d611f405666fd24beb1737f8161aa13338836f1bd4b"
+  },
+  {
+    "path": "code/msgloop.h",
+    "sha256": "d25d7e76d8e113c08d57206ecd0498d8730059ed98b876e4db43d1d855e50ec2"
+  },
+  {
+    "path": "code/msgroute.cpp",
+    "sha256": "0a1960b00f52dd9b3caf4d40c6a88281b0371e15b78abd2f0966d786be16233c"
+  },
+  {
+    "path": "code/msgroute.h",
+    "sha256": "551095c1ecfb91e89c06796f69eeab5b854fb721842188df783a450a6972a69d"
+  },
+  {
+    "path": "code/mssfx.cpp",
+    "sha256": "84fdbe256411621aba3ba2d34a9490b6e6cfd72c5a3f67f68023c3b2ce379191"
+  },
+  {
+    "path": "code/mssfx.h",
+    "sha256": "03425f56adbcccc5835a3ac6d64752cfa91513c3843d3a8c3287aa2734d1f3b3"
+  },
+  {
+    "path": "code/mstimer.cpp",
+    "sha256": "e22af15f62f30c1e539149ee5677e3d089f51d1385db72e139567255d05c23e5"
+  },
+  {
+    "path": "code/mstimer.h",
+    "sha256": "c0bc40eb2475c8677b6e58c0353a2face69655b6797cad4e9fda174240a11b8f"
+  },
+  {
+    "path": "code/mzone.hh",
+    "sha256": "839c70c6d9564262c6e11c34a81bd8d549fd7ae75aa15c5e00c78416350325ba"
+  },
+  {
+    "path": "code/nativewindow.hh",
+    "sha256": "f51444959568290ce5d90e27a5b3b7945ca16f07a81cd4d3a4a744866acdb8e7"
+  },
+  {
+    "path": "code/need.hh",
+    "sha256": "3774bc53a2045285f88d12858e42d316177cd44b308439e8cc1a2a01b2a3e78e"
+  },
+  {
+    "path": "code/netadmit.cpp",
+    "sha256": "527f0d20f54dec8733a381953c74abae72b2730d64c656c29535359e4aa6c110"
+  },
+  {
+    "path": "code/netadmit.h",
+    "sha256": "16e9cb5c9cd82433bd3db502421beb202b9fe8b63d66250beed68ab23ce97d4e"
+  },
+  {
+    "path": "code/netdlg.cpp",
+    "sha256": "a2a0c77b69407d2ccd4b1e4c86bdede5012cda5a3cc37a124c7d8a9ecdcadbc2"
+  },
+  {
+    "path": "code/netdlg.h",
+    "sha256": "22d22c8447d40aa35003d070bd7a5e29fa7e98ae243b3c0554d4b5ba0f4ace63"
+  },
+  {
+    "path": "code/netdlg2.cpp",
+    "sha256": "b2cf8a50bdef86a363390b99f932c02795be070b0e6a34db10635b3186d4e987"
+  },
+  {
+    "path": "code/netdlg2.h",
+    "sha256": "4d411c78861f64566fb6b4cfab6c4ee0e3de79719ae35b49127eec7d31f3c61d"
+  },
+  {
+    "path": "code/netglobal.cpp",
+    "sha256": "28d2a3f63a328a84967e1c30bd2c30015beef2367bf0907563365adc3a9dea34"
+  },
+  {
+    "path": "code/netglobal.h",
+    "sha256": "966d2705b42da5679f7d5d47888914a16394baa246118268f605e417d8e484ee"
+  },
+  {
+    "path": "code/netpacket.cpp",
+    "sha256": "55ef71faa6acde55f4b5cfe08c1036655cd18317ec13da46046d2ae9ecf8f9e9"
+  },
+  {
+    "path": "code/netpacket.h",
+    "sha256": "eada3703308c768c336e7ce0f4c6998839ef5d75a202c43694c22b68319a0603"
+  },
+  {
+    "path": "code/netreader.cpp",
+    "sha256": "d240aa866471b1f20536532f79465a4cd0ab634be8142e270ce94e5d5f35d856"
+  },
+  {
+    "path": "code/netreader.h",
+    "sha256": "7c5bd09d8f13b9a47ce542ee2f3888340e1de949ea3edefcadd6e4a5888178cc"
+  },
+  {
+    "path": "code/netsemantic.cpp",
+    "sha256": "62616a500b23354902eadba005486ab3ca8c8c18b366037a0f4f9a312aaa0c0f"
+  },
+  {
+    "path": "code/netsemantic.h",
+    "sha256": "3a88dd96bbbff763a1f5027189db5c96e54fd195f5a79c4fc3284c38b1bbdbab"
+  },
+  {
+    "path": "code/netshare.cpp",
+    "sha256": "2f0b0b949a4e19da5febf32763880aa1a6d7f4755c672855685102eb5aa055c8"
+  },
+  {
+    "path": "code/netshare.h",
+    "sha256": "25aadfed9df2e5d0af933d5203fb6018c22039b9d56737071a97a33883aa9fee"
+  },
+  {
+    "path": "code/netsocket.h",
+    "sha256": "1d12a0e02e1a97e980d16c669d2d5b0fb6572e824d175eac5021ffc5ab192d77"
+  },
+  {
+    "path": "code/netsocket_null.cpp",
+    "sha256": "44bff59a0b1ab1d132a19b994e500eb679662cfa558c0e3d54bfcffdc8e84bde"
+  },
+  {
+    "path": "code/netsocket_posix.cpp",
+    "sha256": "aa38893101bb85cd43cf5013480075a78d17a60ddc3e0751769d4258fab857e2"
+  },
+  {
+    "path": "code/netsocket_win32.cpp",
+    "sha256": "627b997d9330938f6efb6a53f61b6c58db548b685ee661c4018516baba635f08"
+  },
+  {
+    "path": "code/nettime.cpp",
+    "sha256": "93dbec1310ce0273d0058374ac87e6b489c99824f4f1a6425efb5f50e8ae11a1"
+  },
+  {
+    "path": "code/nettime.h",
+    "sha256": "cbcc20b2e20386244738cf7fd759af47c41b6bb594d7aab500cb4bd110180bf3"
+  },
+  {
+    "path": "code/nettiming.cpp",
+    "sha256": "c90d1314b0e2129a197bcbe35496a35958a83271e9264ca7f780a6f27e2ef03d"
+  },
+  {
+    "path": "code/nettiming.h",
+    "sha256": "003673e72f9ffbb3fbfe3951e84ceddf9d588218f2727aca2a05d47a7d50d62b"
+  },
+  {
+    "path": "code/network_lifecycle.cpp",
+    "sha256": "e3bc3de3ec553fbb85073401f5c60a5d0cc564ddd392120c645ed182d68561b6"
+  },
+  {
+    "path": "code/new.h",
+    "sha256": "ed5cebe2de51e35f6b2d893fdff0b081ee191b3223daf510e5bac74d496fe2f6"
+  },
+  {
+    "path": "code/newmenu.cpp",
+    "sha256": "2de96d7aa1333499b44480771e24620188242a3b93ea847086da968eaf8e8e29"
+  },
+  {
+    "path": "code/newmenu.h",
+    "sha256": "046a8a3dccba9e97618223ce96508d0e985a972dd78bd9f90d832ae9910472ac"
+  },
+  {
+    "path": "code/nodes.h",
+    "sha256": "4eab141513819ffb1fa8bff5ebfd9a8956efa827010e44e21e7335089891ba8a"
+  },
+  {
+    "path": "code/object.cpp",
+    "sha256": "89df31a57c920b989c9242bece1baca2799c926c172ce36b8eb55504071337c9"
+  },
+  {
+    "path": "code/object.h",
+    "sha256": "a011e9503a91054d71c58ae3ef042c718ab273763c3696b265bee0887d8df766"
+  },
+  {
+    "path": "code/objheaps.hh",
+    "sha256": "5edab54319598b87a4cf2e91c7163fc539b5fef7eac20db322fc53992900ca03"
+  },
+  {
+    "path": "code/objtype.cpp",
+    "sha256": "a31d111686332dc5790b799e3751297f94490ba5b8f33bba366f8c8e069778ad"
+  },
+  {
+    "path": "code/objtype.h",
+    "sha256": "70178073b37d8f3ab82c4c7d12b07cd02d7bdf02b7660051f10593f120abf37a"
+  },
+  {
+    "path": "code/obscure.cpp",
+    "sha256": "ce7d1cc8e927dbb99d3c12871c8c3739b9bcb97b3b530fc983f058c6de5b9b0b"
+  },
+  {
+    "path": "code/obscure.h",
+    "sha256": "320b00e2103a1417e12800a8f1e56ac7017cd241eda1aac0a4b9e66ad8418029"
+  },
+  {
+    "path": "code/options.cpp",
+    "sha256": "a86c3a8730ffbb23a023c01fa276200352ae0d3606d0d0338bb4279028f46cb6"
+  },
+  {
+    "path": "code/options.h",
+    "sha256": "92c065637338a3ebc732f311ad71fee65b48ebb0b407561170708c32ad3b5ae3"
+  },
+  {
+    "path": "code/overlay.cpp",
+    "sha256": "c1bf6658113a0249bc03361032945e0e103342149a62eec44260cc1f6ef1ebad"
+  },
+  {
+    "path": "code/overlay.h",
+    "sha256": "913f4e33997fb3c3faf5de99576e45a30d1e5fee600f8bbf97a327bdb84ef809"
+  },
+  {
+    "path": "code/overlay.hh",
+    "sha256": "795be8e7f1d6e72fa1885d5c7dfd40cb7e11bb6fdceffc33e0043541e7761ab2"
+  },
+  {
+    "path": "code/overtype.cpp",
+    "sha256": "982c7db3746bdcf30c74879c6fb83b7042a6d6b0f92383057780e6977583db77"
+  },
+  {
+    "path": "code/overtype.h",
+    "sha256": "3c454de40255323b9799f5aa9f10da7a30ee9f29f36f14635a978cacbf177748"
+  },
+  {
+    "path": "code/ovrlight.cpp",
+    "sha256": "0f115739c56e8af31da13e3aebd11fd1a3dfd03470670b7ac41dfcc04576a69f"
+  },
+  {
+    "path": "code/ovrlight.h",
+    "sha256": "ec9a8eeef776847e809cc50d8bb60e30f59cc0675f8faa41f9ec97bc8b0dd54f"
+  },
+  {
+    "path": "code/ownrdraw.cpp",
+    "sha256": "24217789b8dc02c44bbcdddf6957e98e5e5ac45acc4cf2cca24666855f9e6a1e"
+  },
+  {
+    "path": "code/ownrdraw.h",
+    "sha256": "f01168c1050ceab9bfe4546401a23a9bd02280eecab43970683e8c97349fa3d4"
+  },
+  {
+    "path": "code/packet.cpp",
+    "sha256": "f237b05bb20f74171b25fc0c678866b773a888f2d352f803588ab1190f610199"
+  },
+  {
+    "path": "code/packet.h",
+    "sha256": "58ed772414cb63cb7910b46ff0bdeb80dbed4869fc5850402dc876c2bdace04d"
+  },
+  {
+    "path": "code/palette.cpp",
+    "sha256": "d0a48c4d3a1e6422e62c14b986126d8d41e5663eb6a5b42c7dcfc7d5a450ad45"
+  },
+  {
+    "path": "code/palette.h",
+    "sha256": "0a9506954b275478929deb585b1b347d73c9ab94f44172ecf5bc69fa60d0b377"
+  },
+  {
+    "path": "code/particle.cpp",
+    "sha256": "26caab645444278a68ec00d25febe50b829f6e17829d88c5a096d3086c53911f"
+  },
+  {
+    "path": "code/particle.h",
+    "sha256": "b6d1844f9565be3b45ebcd3fb7084b11c6a2caf0bd7ba7f6116cbcf3409d363c"
+  },
+  {
+    "path": "code/particle.hh",
+    "sha256": "06b3585bbd46b66ff2b6b0d45857a15189064bd4e96fbe872d0944358bdcfce2"
+  },
+  {
+    "path": "code/partsys.cpp",
+    "sha256": "024c1dba415368b3508f27f32e2ed65a65ffb861fa3c0a9431b55dcd50547c78"
+  },
+  {
+    "path": "code/partsys.h",
+    "sha256": "097a1cc55faee3232fbed889a258b1d1b60ed3ae0fd2a296febb8a47cc743a4d"
+  },
+  {
+    "path": "code/partsys.hh",
+    "sha256": "187123c3ce6755ab3915d048cac784b248ccc64efb47c28cd21fab74c91baa64"
+  },
+  {
+    "path": "code/passblty.hh",
+    "sha256": "83ffa20eba8f415499913e430bd76ab3ce681b2dc889901803f416493440b4f4"
+  },
+  {
+    "path": "code/path.hh",
+    "sha256": "ba3f5f0b214b3a2c6b8f545e8e204efa895c2d05cbc5af71e47e21eabe3f2a5e"
+  },
+  {
+    "path": "code/pcp.hh",
+    "sha256": "d2b3a475888481338cfb8802caa8d30f2815dc1569e6fd12352f49f3bf4d96b0"
+  },
+  {
+    "path": "code/pcx.cpp",
+    "sha256": "19a62e0423401fb710e96485868827b6a30898cd291afed4f4cb1be511b88ff5"
+  },
+  {
+    "path": "code/pcx.h",
+    "sha256": "38f5f19d54623a277f6829a08315860c4efc3a362527fb9be63019e5dddbabef"
+  },
+  {
+    "path": "code/persist.h",
+    "sha256": "10b7ac3a56fd1794e934a186fe27ffa119ef2bb722d49cddddf815e2a26be8df"
+  },
+  {
+    "path": "code/persist.hh",
+    "sha256": "3a5984425f9440bbd478f17cedbaad15630753e391af488cdd360a1ea6ac45d4"
+  },
+  {
+    "path": "code/pip.hh",
+    "sha256": "78018a8b95d42f3d365d8f5c59cdf0f3af0bb6c60324c8f605339ee35278f964"
+  },
+  {
+    "path": "code/pipe.cpp",
+    "sha256": "f7cae1e072f34d02bf63b1c3e1097d745e783ba1478c0d1acddfaaefebeac87e"
+  },
+  {
+    "path": "code/pipe.h",
+    "sha256": "99b4ca5dbf3d25e870f8679a190e7b0cee2fa9d40fa28e5f4c470d5de865ffaf"
+  },
+  {
+    "path": "code/pk.cpp",
+    "sha256": "885bb93ca20fe93d44a63e3754ede7cf12feba5f1f767864b709292f5e7b8b86"
+  },
+  {
+    "path": "code/pk.h",
+    "sha256": "493de90acf0b7d36d5c008177e57d058512af01083a91bf3b24c69e6149b7ebf"
+  },
+  {
+    "path": "code/pkpipe.cpp",
+    "sha256": "0dcc86e8775a2823356a8fd5143375db16d411011b3be1a7fd513a4b77c2bb6c"
+  },
+  {
+    "path": "code/pkpipe.h",
+    "sha256": "97a58781ea20c3a2ff505f3fc33d5a536dc9793a3b323dd7ebcd27f30e35e3d5"
+  },
+  {
+    "path": "code/pkstraw.cpp",
+    "sha256": "7227d44ea508b4cea2643612b10b400b23097425a74a50c9eea11cf77cb6a536"
+  },
+  {
+    "path": "code/pkstraw.h",
+    "sha256": "b146f22842b2dfbfbd68da15627e4b6953ec722698144cd3bdbe2401dccdf6fb"
+  },
+  {
+    "path": "code/point.h",
+    "sha256": "9b8187d5282dd03faf5d395c14a1a712cb5e0d47efcf1c4a50cee1d24ea6119d"
+  },
+  {
+    "path": "code/polygon.cpp",
+    "sha256": "7712ab80696aadd095ca04e25106088bcc5a0346e00dcf8d394ef770639fc862"
+  },
+  {
+    "path": "code/polygon.h",
+    "sha256": "75c0ef398e8c57775e61e1211999fdfb5d001ccd706f8c950d8c59da74b3bc66"
+  },
+  {
+    "path": "code/portmaster_display.cpp",
+    "sha256": "6bd1d1cf6f9c822ae22e3c60f0c165ff309453a0b1c4d0cb9a20eef34e96b60f"
+  },
+  {
+    "path": "code/portmaster_display.h",
+    "sha256": "2bddbfe0de4f51cfde35b0753f1409babffcceaae1e8c9b69572e46473fd3989"
+  },
+  {
+    "path": "code/portmaster_input.cpp",
+    "sha256": "3735bac621b3eabb964c45b8cc1147f67973f4719f0ddec073c27b7ff512c19a"
+  },
+  {
+    "path": "code/portmaster_input.h",
+    "sha256": "4c3a4c41f0848f8cf2876052badc96de8b197497954766ad53b736c0fc2e9ac5"
+  },
+  {
+    "path": "code/portmaster_legacy.cpp",
+    "sha256": "89888e071441763f8ae4a4c6823a4c35c50d39cffce62accc70db74556773a82"
+  },
+  {
+    "path": "code/portmaster_main.cpp",
+    "sha256": "6986dad528de5f010c13c0a55aed6c6f3507459a49edefb9cc36ed9e4b2d062f"
+  },
+  {
+    "path": "code/portmaster_menu.h",
+    "sha256": "e41b366a644029319a1900d8f4073c99c2418328e4b5d42c217aacc8ba7eeb2f"
+  },
+  {
+    "path": "code/portmaster_presentation.h",
+    "sha256": "a7e3b2af023199e5763433329d608617bfdaeb9afae8a5289cd9a9b7b851b3f3"
+  },
+  {
+    "path": "code/portmaster_video.cpp",
+    "sha256": "a2f2d86e9d561449c51cad0be7dbd1308f35f1d0f1a1eb221ee9621d94d3777d"
+  },
+  {
+    "path": "code/power.cpp",
+    "sha256": "c9632b59e3be26b91fb1162d8d3fa6d27457bcf60c37904ccde21fb43384eb11"
+  },
+  {
+    "path": "code/power.h",
+    "sha256": "8c2ed56c08f82eb5cfeda1fe61809acb5a5fa4a6e50b039e261d9fc1d59f6da4"
+  },
+  {
+    "path": "code/preview.cpp",
+    "sha256": "69bc92d5836a981455526e68d747ef7ddaae08225d9ae7d618b83d2a6f1cd39e"
+  },
+  {
+    "path": "code/preview.h",
+    "sha256": "601e1413b046395829552bbd300b4bec04aa404a6372133c19f7482f116cc0c4"
+  },
+  {
+    "path": "code/priority.h",
+    "sha256": "f401a476400eb67de37add6b087020f2055a83b90220b542dcbe95251414c8ae"
+  },
+  {
+    "path": "code/process.h",
+    "sha256": "654d157a2f4da807d9f03ddfce42c727147a5b875ec9a0500b112e78b719901f"
+  },
+  {
+    "path": "code/prodfail.hh",
+    "sha256": "e1750cb2111cea07dade284d88ff939b25881b1e9e448b6e74e95104f1e5de85"
+  },
+  {
+    "path": "code/progress.cpp",
+    "sha256": "843a1af9e348e98daa68ac2c3710cc9ff26e6ee1eff2bd7d4320e615b26af7ad"
+  },
+  {
+    "path": "code/progress.h",
+    "sha256": "6a88009d6efc72ddec12f6f432c1c4a3d12e12dd6dbc1ce75d371e71785988cc"
+  },
+  {
+    "path": "code/psystype.cpp",
+    "sha256": "0b71c19ff985e7d125bcc35f03834fc4c044471ee39f310ab10755f82f1ea6c7"
+  },
+  {
+    "path": "code/psystype.h",
+    "sha256": "72fe5d2fd101f7a9d9803a1fc7d35649a356af07873ed52ebb55678fb0259fc1"
+  },
+  {
+    "path": "code/ptype.cpp",
+    "sha256": "974d0c967964346984983d4fe083873bfa17b4e456d36709a17bda5943b2b97d"
+  },
+  {
+    "path": "code/ptype.h",
+    "sha256": "8a558e8ab187e9dcde05b33a28f17b175714cda5f43950bab72e987ca8232b13"
+  },
+  {
+    "path": "code/quarry.cpp",
+    "sha256": "f45660dabde962b6daa19f93a83d03e046d62cc7d740af165d1f7486ebbcd131"
+  },
+  {
+    "path": "code/quarry.h",
+    "sha256": "9f7061954740b7d2b18af8b822da2accd9b70a0766bd865839714f1210336ccf"
+  },
+  {
+    "path": "code/quarry.hh",
+    "sha256": "584fd03f5c8f45e2e46d6a0a112b97a9e1a99a7f2520403b4eaec989f531faf7"
+  },
+  {
+    "path": "code/quat.cpp",
+    "sha256": "2992e0f61bf9c458f1440d6b8f87d0b7ff5120796c6e00e6580f70f5d25f90b1"
+  },
+  {
+    "path": "code/quat.h",
+    "sha256": "bfb58757b3736740f81226ba603c443068bca44858b6a2bda02dadd144b4a247"
+  },
+  {
+    "path": "code/queue.cpp",
+    "sha256": "a34f314089ecc5f65f5a99030430244b9609132032f9999b703578f34993aeb0"
+  },
+  {
+    "path": "code/queue.h",
+    "sha256": "583ea1bd2107a76f0a6361b1263ea5b162b18ed20b9c6aebb62951add749e4d1"
+  },
+  {
+    "path": "code/radar.cpp",
+    "sha256": "f984e6508ec2873289a5682ec068e16ca3ce9f8d9cbe296bb47b408f82e0bb48"
+  },
+  {
+    "path": "code/radar.h",
+    "sha256": "8c98f96a981fb34d3b5ce855bc6574d69eaa6d505ff0a4d82ba7888d4dd433c2"
+  },
+  {
+    "path": "code/radio.cpp",
+    "sha256": "3fff7edff6783f70f1378ff46c6cbf2afd1c437aa13740d0da6ee0832867e94a"
+  },
+  {
+    "path": "code/radio.h",
+    "sha256": "1b9aa57de5416f14f18f04b699daf05acc64acb67899e69a6c1e0a612fbedc63"
+  },
+  {
+    "path": "code/radio.hh",
+    "sha256": "9985065c3c029b924f9140434511369e71b21c3fb20f987822c9951c5685d60c"
+  },
+  {
+    "path": "code/ramfile.cpp",
+    "sha256": "5a31106ec799c5066b2dffcc2c83b2045e24a7be310ac4d99bf5617cdfe4830c"
+  },
+  {
+    "path": "code/ramfile.h",
+    "sha256": "822330f230f81a49744d94faee5e53ec1a0febc3e75cafba423bdf16eee7c874"
+  },
+  {
+    "path": "code/ramp.hh",
+    "sha256": "fdf44bb68c40fe2762b1f64be52f0859d08a8f12b52ae35d88a10294b4243c22"
+  },
+  {
+    "path": "code/random.cpp",
+    "sha256": "61a00c24dc5bde0820c024a0e4976f0f4ea705dca99c9acfaddcd727ae23c04c"
+  },
+  {
+    "path": "code/random.h",
+    "sha256": "10c234c2133ba08fababb82abd5bca4a869482f2bd54b43d55861fa88414a85e"
+  },
+  {
+    "path": "code/rawfile.cpp",
+    "sha256": "07d96d4fde8edc9ea4cc17e10761e4e1fa5cc84e1c7f48349cd9d6d3d1aed8af"
+  },
+  {
+    "path": "code/rawfile.h",
+    "sha256": "9ec685194a986f1bb54358239b5c6e7c84eeb4858e738543538482b98cd37d29"
+  },
+  {
+    "path": "code/rect.h",
+    "sha256": "cdc5bd7685ee7fbf1ecced0f5548f7cf0aee327fcd7457bd849652968c36e616"
+  },
+  {
+    "path": "code/region.h",
+    "sha256": "f7308e2b8df36d199185a80e4fc38e74e1cab6427f27b35b25c147213559d91e"
+  },
+  {
+    "path": "code/reinf.cpp",
+    "sha256": "a0778a97738b5241deb7dd75aba53cdc092ad6bbbc74d905fdbc1e80f2b2f8b5"
+  },
+  {
+    "path": "code/reinf.h",
+    "sha256": "162c9f54268847d69b8f2d788b5af6e502685038ee644d1a6ebbe39be9592e09"
+  },
+  {
+    "path": "code/resource.h",
+    "sha256": "c54abb89036a263557e4ee46a3691426ba16994ef974c518fe79268774bddf21"
+  },
+  {
+    "path": "code/resources/app-icon/build-ico.sh",
+    "sha256": "d78b3d6a74af56c3c12b531607a01f3155bd096559d98d776c6bfcf13456cb70"
+  },
+  {
+    "path": "code/restate.cpp",
+    "sha256": "48253a3e5ea95433e0e9e6afd5f12ca3389e97a725e6ae019b1dcb80b619a964"
+  },
+  {
+    "path": "code/restate.h",
+    "sha256": "e1556ac5d305cadd50128ba6c71b2fddef77255c87158ca1a72d93ae2007069e"
+  },
+  {
+    "path": "code/result.hh",
+    "sha256": "fa754269932507b04000cc85770a076a4d0e6b82e9199d7a37deb4de3e0a59e9"
+  },
+  {
+    "path": "code/revent.cpp",
+    "sha256": "bc54ddf8801de29f15f16c8e510fe45847fc33c4bb120569937b22c72462366e"
+  },
+  {
+    "path": "code/revent.h",
+    "sha256": "9842d99c7d645944d2cfd88e683b9697fa3c4ffb1e471758110cc2b81fd3688d"
+  },
+  {
+    "path": "code/revent.hh",
+    "sha256": "8a061d5ff937abe20eeb60e96d6630b727a89efae507cf145bce559d453e16ee"
+  },
+  {
+    "path": "code/rgb.cpp",
+    "sha256": "6f9133b0ee2d6dde86019482eaff4d0978c4ac0f41a8a4db445fd25047cfdb8b"
+  },
+  {
+    "path": "code/rgb.h",
+    "sha256": "f6555087363ec06e446ffee0290aefdfc5e951074f1c0725cdf436d9b9d33277"
+  },
+  {
+    "path": "code/rle.cpp",
+    "sha256": "f0fedc607c0474870ef109392b31034ea4ca63ebf7bbb5adb4bbb4e7c7035d63"
+  },
+  {
+    "path": "code/rle.h",
+    "sha256": "adbdd1fd6612b771e46a1f1b0e2f641d4a2462e8f3e5bcddb5633291b66d32ca"
+  },
+  {
+    "path": "code/rlerle.h",
+    "sha256": "c46c60755015fd869945b3d6c85e7ec9e22b6637416558a5b7c8087eef644412"
+  },
+  {
+    "path": "code/rndstraw.cpp",
+    "sha256": "6676a97d928f185ddd6e6e652fd202a4f66ec426af323a69574cd93ab6e2caad"
+  },
+  {
+    "path": "code/rndstraw.h",
+    "sha256": "96721dbfad8b90140bab872f35ac1edd9632dc0b620a04758a42022aa34984a5"
+  },
+  {
+    "path": "code/rtti.h",
+    "sha256": "bb7c23a4c4c870b52ca507d0af3a3d0257f6d02e41b54575d46135cd59973da4"
+  },
+  {
+    "path": "code/rtti.hh",
+    "sha256": "189b16d8a832d35fdf0da14f60981542d09224c86f0475cd2a1ef01aaf061ae7"
+  },
+  {
+    "path": "code/rules.cpp",
+    "sha256": "5d9b8afec03d6624e9242d93bfcbac51db728e5fdf7cc5e340327848430990a4"
+  },
+  {
+    "path": "code/rules.h",
+    "sha256": "ea9804b278cf6d94a312e9ae4db6c94c24e464d9a87f5f6bd9123faa677a84ca"
+  },
+  {
+    "path": "code/savefile.cpp",
+    "sha256": "797f29620a11aed645bef27cf8618d23655c270adfd7d1e463fd1d282d4cc2cb"
+  },
+  {
+    "path": "code/savefile.h",
+    "sha256": "bfb4800cb3a7ac1b4c842c303e82b04f41cedf620a82d4e0a5e6cc552cbbbcc2"
+  },
+  {
+    "path": "code/saveload.cpp",
+    "sha256": "22b3ca51ba9ff474de6cad3eee5493efb1dd07a581a72bbf27cce51d47344b69"
+  },
+  {
+    "path": "code/saveload.h",
+    "sha256": "d79a96e3122c330a0d1476ca1507208c51ef2a7db569a92f992166f78e5b86dd"
+  },
+  {
+    "path": "code/savemgr.cpp",
+    "sha256": "5e5e2a6f8f238377972e4515005d8e56cbc09dbbfe87fcae2a0a814131889a68"
+  },
+  {
+    "path": "code/savemgr.h",
+    "sha256": "8b7f06deca212f8a09c058675dcb5e8000a96ff63e2c8c9bf8044ea0495d6ba7"
+  },
+  {
+    "path": "code/savestream.cpp",
+    "sha256": "2f0f0ac8deae530da01c3c3db5ee08eee15f65cdc30b2c8c2751594563ed9da7"
+  },
+  {
+    "path": "code/savestream.h",
+    "sha256": "c5bab07fe9fad3dc7e086cde8282c826e39a100e3c806a93f69e489d1f3969d9"
+  },
+  {
+    "path": "code/savever.cpp",
+    "sha256": "e1799d76c05fd8f3aa84de86b005d9c0e5309c9fa2e30f3698e759430a9255a7"
+  },
+  {
+    "path": "code/savever.h",
+    "sha256": "9feb7a9cf1127555b3f3c54ec605d63627bfcc134fe5165e04ad5efd8391e366"
+  },
+  {
+    "path": "code/scenario.cpp",
+    "sha256": "dfb21f18ae572182ba7675b9b82a39f9f2bb71b29a6a3d9786b569a4d668b3ee"
+  },
+  {
+    "path": "code/scenario.h",
+    "sha256": "78a54c4d26a0fea230ed88bd5174f60b755cb974580c6ac80073ecf4fccf444c"
+  },
+  {
+    "path": "code/scenfile.cpp",
+    "sha256": "09386adbf8357364ef85f50d608966b9972b4c0d8fa91167dc32f34f2a54edab"
+  },
+  {
+    "path": "code/scenfile.h",
+    "sha256": "6455f1dd9c41e3a258c33a65017867efc3200814d53d1b0edf9018cfb20639e0"
+  },
+  {
+    "path": "code/scheme.cpp",
+    "sha256": "0f2cac25310ea8124de5c96204ec4ff8345479a7c0b62be2072bec0b85779efc"
+  },
+  {
+    "path": "code/scheme.h",
+    "sha256": "f26653f961eb0e8da679774bf654b4f8a3265e60a8f67c911d970472ac3a44d6"
+  },
+  {
+    "path": "code/scheme.hh",
+    "sha256": "389b1c0af48621099e921548f5ad1030eda3e20d5cea2aaf18ba7dedc2e10dae"
+  },
+  {
+    "path": "code/score.cpp",
+    "sha256": "96da7a1bf5ff8d04dffe89a85ec1d95aaf533ba2b0a53bb003dc54601ca075b1"
+  },
+  {
+    "path": "code/score.h",
+    "sha256": "6b026b9ebbbc276cd5cde6cda263b7a13b6aa24a4d20be71070c0cb0d7eb5af2"
+  },
+  {
+    "path": "code/script.cpp",
+    "sha256": "d1d18c0286154559b702781983441ff80c250316d3b37949acbe1e0a94cdb45a"
+  },
+  {
+    "path": "code/script.h",
+    "sha256": "e5360501421e2cdb331aea97d0b12af883cbda543d9fcaab54fbe199b910264b"
+  },
+  {
+    "path": "code/scrnsel.hh",
+    "sha256": "ab9fbf18b2d13491f595bbca1847d634d3968a128db885c84370bc6bca2d610d"
+  },
+  {
+    "path": "code/scroll.cpp",
+    "sha256": "59c402246c2abd7eb9431b0f7697414dc1f70c841223a3209177b7a2a511c237"
+  },
+  {
+    "path": "code/scroll.h",
+    "sha256": "6e413f54affbd419bbcd1f292d8ab3b9c45bcd53f66a9a3238c64f0ccb25d8a5"
+  },
+  {
+    "path": "code/scrspeed.hh",
+    "sha256": "2c57897f1ae739a06d70384e92bceb03a0c224b7eefbad3b211dd4a090af4e98"
+  },
+  {
+    "path": "code/select.hh",
+    "sha256": "43a957fd077d861494470114a06811af4f90ccd39af456c7570eef963d05fd37"
+  },
+  {
+    "path": "code/sendfile.cpp",
+    "sha256": "12357b6b28f1b74d4df3e33cb02125f9f7ef004e1d9cde40526bfbfea1332055"
+  },
+  {
+    "path": "code/sendfile.h",
+    "sha256": "ff77fa94be3d63a6bc92a8f1acdbc2263cca2dc5058a628f9af68e77e710c8b1"
+  },
+  {
+    "path": "code/session.cpp",
+    "sha256": "26683b1d28ed070f4bce09ad4b550f86ad101c5ee051ab90c11bee79ea02d134"
+  },
+  {
+    "path": "code/session.h",
+    "sha256": "83597a07572fe167664f2322477071e32dce77f9982662e9b9a13fe34e5dd829"
+  },
+  {
+    "path": "code/sha.cpp",
+    "sha256": "1d70e2dfec5151859ff6fc5f216d00991867e2f53c4e2a66ecfc2351e566fbae"
+  },
+  {
+    "path": "code/sha.h",
+    "sha256": "45d2de1f17188ecb5d89fb19d911695d913e5ca0a41e069dbabee89cad73ba52"
+  },
+  {
+    "path": "code/shapebtn.cpp",
+    "sha256": "8edd57953e0b6619a4e221613df36c8935a84dcbf8fd8405b7bc3eb6022efa2f"
+  },
+  {
+    "path": "code/shapebtn.h",
+    "sha256": "c7a90b12054c9ab9837fd3f9da705e31299b11b6d32d25ab732cfe36e7464143"
+  },
+  {
+    "path": "code/shapeset.h",
+    "sha256": "288233a3ac2f0c4adc2c8f5294fd75e7dba4522dc996ff58271888f76c76e04a"
+  },
+  {
+    "path": "code/shapipe.cpp",
+    "sha256": "ecac550a21dba5f6a654e73c98f5fab5de563b36b066d2f646a259108c2de231"
+  },
+  {
+    "path": "code/shapipe.h",
+    "sha256": "817e2329b368a8c7e8955d7623c38b7ef9dc794d901a0114ee9925bdaaae5556"
+  },
+  {
+    "path": "code/share.h",
+    "sha256": "654d157a2f4da807d9f03ddfce42c727147a5b875ec9a0500b112e78b719901f"
+  },
+  {
+    "path": "code/shastraw.cpp",
+    "sha256": "215686f32fe39dd92f821c90636319907e574b44a9283018ce6f445dbe37affd"
+  },
+  {
+    "path": "code/shastraw.h",
+    "sha256": "5ddc88b5853db724c13cad1ab8fdd4eeb3d5e884fabd4016a0c6534c71b0d149"
+  },
+  {
+    "path": "code/shellapi.h",
+    "sha256": "654d157a2f4da807d9f03ddfce42c727147a5b875ec9a0500b112e78b719901f"
+  },
+  {
+    "path": "code/side.cpp",
+    "sha256": "835f2c94e979013a2b4801d238f14b21bc72c2da58c4f5669c269cb142b58ed2"
+  },
+  {
+    "path": "code/side.h",
+    "sha256": "45a6d768605c3419f188aed7b615560c642bcd20900602a9ee087d30b26ced53"
+  },
+  {
+    "path": "code/side.hh",
+    "sha256": "c9706f6dc9edbc1966cf205bc51bc74450079b56cf8aecd285c61ffe86f9a5ea"
+  },
+  {
+    "path": "code/sidebar.cpp",
+    "sha256": "9ce83ffd21600c7dc604348a6f54d42aed70233e52a6647136c7d88d97f9a10b"
+  },
+  {
+    "path": "code/sidebar.h",
+    "sha256": "ddb781e0f2284c1084b0a4f13cb94af243ed509fbe8e5bffb25411927a2da439"
+  },
+  {
+    "path": "code/skirmish.cpp",
+    "sha256": "07521e3a76195199a77256df75ceeefd65acaffc44e6001d732d716f8f14b49d"
+  },
+  {
+    "path": "code/skirmish.h",
+    "sha256": "c8f975c8250082f12ad88a1f8a3bda09ac3db1dbfcf3a790d5937a2a16afd9cd"
+  },
+  {
+    "path": "code/slider.cpp",
+    "sha256": "feb5dad377e1a9ae412eac3e99525c2417dc2fed7102872c6b0c35bfcd3c86a9"
+  },
+  {
+    "path": "code/slider.h",
+    "sha256": "899d751cfb79ef4d21f24a1b0dfcbcdfa50041115ba260a2c326ae015f08df1e"
+  },
+  {
+    "path": "code/smartdeform.cpp",
+    "sha256": "9ae5e36d89dd963e1a440cd5184e511c948825293b1d3f9f02c31da8d1867ba9"
+  },
+  {
+    "path": "code/smartdeform.h",
+    "sha256": "5e2ba4b14b266063592220ea99329228ec672375c2a80bd90ab16f7a9e2bd02d"
+  },
+  {
+    "path": "code/smudge.cpp",
+    "sha256": "ebcad2f7adf4035319288e8ee24b0ebb39809fb3c869521d2d1e7c37928f9131"
+  },
+  {
+    "path": "code/smudge.h",
+    "sha256": "25c3dd89d6e3b2d38915d0813d6d52e4a0a5f661457f20837b752eaada458405"
+  },
+  {
+    "path": "code/smudge.hh",
+    "sha256": "ee014c061d862afd4aabfd0cfbc41c6746ee0e8ad6d8bd6670ccbe3a8c9d3e12"
+  },
+  {
+    "path": "code/smudtype.cpp",
+    "sha256": "d071a95dd45263c68c0e4696742a17b8445dab76fcc12df3da46c5c0f32624d3"
+  },
+  {
+    "path": "code/smudtype.h",
+    "sha256": "4638979401d99eb5517786edcab6fc59471558f7a9dd386a2d9a7286e04cdb13"
+  },
+  {
+    "path": "code/sos.h",
+    "sha256": "2dbeec40111d1341e793bfe8e8b7b909207da82c51c60e21e006006212df73cb"
+  },
+  {
+    "path": "code/soscodec.cpp",
+    "sha256": "a6ea2fa358729a435a3d61f60b1501a49e189541490ed18c9fde2ecbcd2fafee"
+  },
+  {
+    "path": "code/soscomp.h",
+    "sha256": "3c931e4be520ae08a70d7054c822fa963c7c470e6acd5e103fc9c5a05da8ab9e"
+  },
+  {
+    "path": "code/sosdata.h",
+    "sha256": "ecb6d4c5b324de239512679b3a14ee8ebd23591690d1c0fca3293da6f886f0d8"
+  },
+  {
+    "path": "code/sosdefs.h",
+    "sha256": "cf3da1971068e5830025d75433f3eb1fcec8f45c009a9fdbedb5d1f84410fe1b"
+  },
+  {
+    "path": "code/sosfnct.h",
+    "sha256": "92e151c143730434f1e5200f28215b16d91948ec326eb2414c2f8375e8f05376"
+  },
+  {
+    "path": "code/sosres.h",
+    "sha256": "118b814720920088c4c893cf1f2436ff299c9ce43c6b279a7b302be2b8624cdb"
+  },
+  {
+    "path": "code/sounddlg.cpp",
+    "sha256": "8073e6eeca14af0aef2a810aaafec80203908db7b66cb1667b57c04c55177846"
+  },
+  {
+    "path": "code/sounddlg.h",
+    "sha256": "a364501cf8734f0d2c2ab76f3aedda916f99848966bdda1363a386678c5a1646"
+  },
+  {
+    "path": "code/source.hh",
+    "sha256": "9d8fe5fdaa677e17196a10c7c455e20a9e64e1cae1fe2348d29eeb5cc27d92ba"
+  },
+  {
+    "path": "code/spawner.cpp",
+    "sha256": "15d7b8b133f9115d9d876744b293df4a1181d84223215a1ee20514e186c85a50"
+  },
+  {
+    "path": "code/spawner.h",
+    "sha256": "cb72f6af528e578e4530c75d4877bac38be5e4a05755deaf2b0799dded088331"
+  },
+  {
+    "path": "code/spawnerconfig.cpp",
+    "sha256": "6cc0a74a6eb15d8a7dc371109b575a8a188fdcc83e0bfceea1dab939e036265e"
+  },
+  {
+    "path": "code/spawnerconfig.h",
+    "sha256": "07233b3961b61d3f23629944a4233cd19a6b2066cc6b0a263e996efe32456893"
+  },
+  {
+    "path": "code/spawnhouse.cpp",
+    "sha256": "e538f435199101cd201fc01ec756d9dafb99fa4393fc0ebdcd833bf3c57dceec"
+  },
+  {
+    "path": "code/spawnhouse.h",
+    "sha256": "879187f7f9d6eb4e6a1ee02698e2210e1f52d314a5972ab263e0c3d6e85e456e"
+  },
+  {
+    "path": "code/special.cpp",
+    "sha256": "7679c15d310fb93678d42c4f6f488b30930dbe77effe894ac68d48a6970d9164"
+  },
+  {
+    "path": "code/special.h",
+    "sha256": "3f0d8fb88b6618c2566d071b6a6610bbd4c9b07291c502e67e3c7679e53b8751"
+  },
+  {
+    "path": "code/special.hh",
+    "sha256": "ceec0cc08392ee4432c24ce4bb68a696dca777bb8a100e64369db17732dc87c6"
+  },
+  {
+    "path": "code/speed.hh",
+    "sha256": "33149c62ebe8f779a33d2d375e7f931252b03b10d396886660fbfbbee73623f1"
+  },
+  {
+    "path": "code/sprite.cpp",
+    "sha256": "ba093fbf24ce41d446787b50b6b04cffbfed4c9ccff0a195a352a5851ddda511"
+  },
+  {
+    "path": "code/srfcache.cpp",
+    "sha256": "98573348b542d26e27fa8c96f7b3829d35d4c4fa3920d3568b40d2b0c9522210"
+  },
+  {
+    "path": "code/srfcache.h",
+    "sha256": "e19ca9ddc28e0e1aa5e2733fe3850a7a6e878126c6427170ea534f6f6b7527c7"
+  },
+  {
+    "path": "code/stage.h",
+    "sha256": "942f396409c2c347e5f97e0788be60c6fcf540a8d6d6fd78a6edb926c8331c56"
+  },
+  {
+    "path": "code/startup.cpp",
+    "sha256": "afd05988c2bd9983b41d674ed17d62499bd20234cb9e1e6327b2c851989240ed"
+  },
+  {
+    "path": "code/statbtn.cpp",
+    "sha256": "6b0f7c50e2ef9ecc1587d7bb8d66d1250cbadb833371a81fcd3ec0d816eb52b9"
+  },
+  {
+    "path": "code/statbtn.h",
+    "sha256": "32cc4af5b7f51668f85d64d7c02ef81dbf8988023c4f4098c9ab8f4fae2dd558"
+  },
+  {
+    "path": "code/state.hh",
+    "sha256": "39604ac7c54e3da3527d46498a3e6e0f53de9227be73ddddbcf8ca01cc5243fd"
+  },
+  {
+    "path": "code/stats.cpp",
+    "sha256": "c16f37a03ac565d1cef34e0c1199a6873111841e0ed84f5e90a38b32ae34efa3"
+  },
+  {
+    "path": "code/stats.h",
+    "sha256": "562f7967cc546a0af8d9dcb702b0d84b1c5e4aa868114bbf193e622166768b9f"
+  },
+  {
+    "path": "code/stbuffer.cpp",
+    "sha256": "ba0e83a572034caddd2cc74833f7379b3cbfd2a368582656fbe4e8e7e382050e"
+  },
+  {
+    "path": "code/stbuffer.h",
+    "sha256": "ddb861560a9676ab48e733dc522a49aef280a461dceaf7a905c9a00de642cee4"
+  },
+  {
+    "path": "code/stimer.cpp",
+    "sha256": "c5c7b6c78c96b31a62dacf8e507df321065eab671740646930dc7caccba65b73"
+  },
+  {
+    "path": "code/stimer.h",
+    "sha256": "f0f48a550aca24b5915eecb9893f7c3b89d882c0d8edc2f9b004df9dbbdb6711"
+  },
+  {
+    "path": "code/storage.cpp",
+    "sha256": "1c90c4dc00029f726ff839c1b3c38dbf885b58e732e377e7a0a69874bdc130cf"
+  },
+  {
+    "path": "code/storage.h",
+    "sha256": "9d37196234aadac54bf1367cf72eb5d54713afed5392d29448a5b9190ee5726b"
+  },
+  {
+    "path": "code/strategy.hh",
+    "sha256": "5b90fae9f79aea319d442beb5fb8b44586cedba8e0b0c3c6b7ba0586ca79e76b"
+  },
+  {
+    "path": "code/straw.cpp",
+    "sha256": "59f82d8f97a6d38569b86b4184f11530bcfc7fb0cea682223409fcd0a219e400"
+  },
+  {
+    "path": "code/straw.h",
+    "sha256": "ee6336f034723b3bb6c7e7154ba62b3c2fe4073d805f575fe9ffc710c6ffc679"
+  },
+  {
+    "path": "code/stringid.h",
+    "sha256": "f59ebdd56185569bcc03053b18574cd01faf3db34c0f8c17eaf7fd57e22312e0"
+  },
+  {
+    "path": "code/struct.hh",
+    "sha256": "68d6a6881a1af006ea8702af2619886642c5cf46a0b79c2185255c220b965415"
+  },
+  {
+    "path": "code/style.h",
+    "sha256": "17843fe1c2f2018a07e40876d1c4e327308dd0da6ec2030ca461f08ed8d6ebaf"
+  },
+  {
+    "path": "code/sun.h",
+    "sha256": "3ac29a2d338024892d6d6bbecf33b81adadde8fbd740dee861761de341d66e5e"
+  },
+  {
+    "path": "code/super.cpp",
+    "sha256": "333a348c97bfd01d0f22f658e4db67c3521641e3ec35601736f5d3c36c47f0b8"
+  },
+  {
+    "path": "code/super.h",
+    "sha256": "245572d42c448e702e6e18ee9dd8c393d724f69fa352c67ed0a07cd0bb77dbbc"
+  },
+  {
+    "path": "code/super.hh",
+    "sha256": "b4d5d2b04219c2a884e3dbf76d857cd509ea541189640ccb4c6b73979e0c302c"
+  },
+  {
+    "path": "code/suprtype.cpp",
+    "sha256": "82eb7c5a857890303aa134dc4dc39763f92bee95bf8d2d7a6eca1347417242e3"
+  },
+  {
+    "path": "code/suprtype.h",
+    "sha256": "99a0967453b8eb8cc57f32f5f7ab2a8d2dfeb64ebeba823c321f46646775a3b5"
+  },
+  {
+    "path": "code/surface.h",
+    "sha256": "fa7745618d2d01ec5f337d045c8fb2b0f79eed30b647c13f1c198316002d5807"
+  },
+  {
+    "path": "code/swizzle.cpp",
+    "sha256": "58caffcffd6e964f61aeacc7d901c8150d458375399d24ea813d820d6abbf5dd"
+  },
+  {
+    "path": "code/swizzle.h",
+    "sha256": "17f9c60c7230d4b2995fd3d59ea509f6178042465dccd59547c6748a863a0c9c"
+  },
+  {
+    "path": "code/syncrec.cpp",
+    "sha256": "a6faff8a25757d7e66688c769091ad9ccb85ded287f1b19e3117d5d5cd5c9d71"
+  },
+  {
+    "path": "code/syncrec.h",
+    "sha256": "0fc133ee4127c33f611612673975261f5dd2b4fe0876d781c19d3467cabf253b"
+  },
+  {
+    "path": "code/syncrec.hh",
+    "sha256": "989f355b118288829436e4c88c2c75258533a9f48f042851a51028681abca8d8"
+  },
+  {
+    "path": "code/syncrechook.cpp",
+    "sha256": "7d96cdcc133292f98ed0049f59fa3739958960bd9cd0fd417376978e609d4a69"
+  },
+  {
+    "path": "code/syncrechook.h",
+    "sha256": "f279337bbb74ba8ea506634c3a6e5bfd89da3208336b651acba68980452d5f4f"
+  },
+  {
+    "path": "code/syncreport.cpp",
+    "sha256": "53a331431644410ad12dfc364f9a6f843c2cd203612c20368df8fcc585c4a31c"
+  },
+  {
+    "path": "code/syncreport.h",
+    "sha256": "b9d5624242c96a49f363d38b9ea58a9de08c59a876ddcfb6ad2571e3a763769d"
+  },
+  {
+    "path": "code/sys/timeb.h",
+    "sha256": "90c7d37c021f7477dc341a3326bd635054103e7fdee0e88683c583956c99310d"
+  },
+  {
+    "path": "code/sys_timeb.h",
+    "sha256": "90c7d37c021f7477dc341a3326bd635054103e7fdee0e88683c583956c99310d"
+  },
+  {
+    "path": "code/tab.cpp",
+    "sha256": "654c3acb61b37258da28637b3d07913d8928a70309f91f30802f6ef60036155f"
+  },
+  {
+    "path": "code/tab.h",
+    "sha256": "2cc1d61e500297b916f05e132adf7356e8e3cd9a7f3c424ee8feb178dfc27dc0"
+  },
+  {
+    "path": "code/tactical.cpp",
+    "sha256": "ed1de18b48c9116a8700d64582d4844300d4aa34570ae47cb41fbba416d59713"
+  },
+  {
+    "path": "code/tactical.h",
+    "sha256": "b429b52e4e4f49f615a27868c06ac4c3e9cbcdaca434eb6d604556929f3b9574"
+  },
+  {
+    "path": "code/taction.cpp",
+    "sha256": "ce52e4ad6601023d5c9ca6b0039826f4a1db1ce171fb2a4a4897e180efb58e25"
+  },
+  {
+    "path": "code/taction.h",
+    "sha256": "5c64f02f9387a0cabde27137b77df5e575102c766a8333c05e694186c6bab878"
+  },
+  {
+    "path": "code/taction.hh",
+    "sha256": "c086669afa78c188319c3c156b842d468635075483b5692128a2f802a899107f"
+  },
+  {
+    "path": "code/tag.cpp",
+    "sha256": "258bffc2ea9b9a63f997738acf79fc7d1fdacac4f48831b0d61165ea6ca1ae29"
+  },
+  {
+    "path": "code/tag.h",
+    "sha256": "00cfcd9867de860e536a8535ec367748c62c3b9c56260592024745d642846b3f"
+  },
+  {
+    "path": "code/tagtype.cpp",
+    "sha256": "cd205b83d82c47d61710f10b92a60ff8559ff45a9b6b39ac0a2e7f9e0aa9914c"
+  },
+  {
+    "path": "code/tagtype.h",
+    "sha256": "8ec7d8c67a0cc01e03916aa7008b7a8461505d785a9577b991d74ac70449e647"
+  },
+  {
+    "path": "code/talk.hh",
+    "sha256": "efb2741f21d1220e237557cd427a6455f725f9ec7308fc672d369da7866c3366"
+  },
+  {
+    "path": "code/target.cpp",
+    "sha256": "a83e801fb4ef47a624413be89a024858347f3367a7b97a2e6f70578b94a1bf32"
+  },
+  {
+    "path": "code/target.h",
+    "sha256": "6990e2b9b1730f94cd36421caf4eafb2f7e8ace1a5b584157ba7ed39ca4c08c8"
+  },
+  {
+    "path": "code/target.hh",
+    "sha256": "3b6d8a4888997be437043403a0a24afe26be778b89a35b9c6be2b2c70b7ad278"
+  },
+  {
+    "path": "code/taskforc.cpp",
+    "sha256": "493533638ebbe3662e5225f4ad3040efc3b6d403088171a62448aff5d9ecca3f"
+  },
+  {
+    "path": "code/taskforc.h",
+    "sha256": "a436d542d1636db528e4e6e4c16c7cf251cbe22aec2a2db9d6e49eb09c6d160b"
+  },
+  {
+    "path": "code/team.cpp",
+    "sha256": "b48ca8ce4cae448a45f4e9227109c70a21719f129693e30c1a686473f1e6232f"
+  },
+  {
+    "path": "code/team.h",
+    "sha256": "f133b751d2eb7109e0045ab9829c66bff756fa0e4240c36cee123386e19cdaa5"
+  },
+  {
+    "path": "code/teamtype.cpp",
+    "sha256": "97af6fd08c918a45f5e4d812c845227d9fd9ebac679015186f4cca11903d36b9"
+  },
+  {
+    "path": "code/teamtype.h",
+    "sha256": "780587674008305fc8855735c964c7ee470ec638da269f4b5bceab56b64c2adb"
+  },
+  {
+    "path": "code/techno.cpp",
+    "sha256": "c063f27e7af2a6b31936eb2e74065b27f9c800bf1af31d9a48a7e6a8bf25155f"
+  },
+  {
+    "path": "code/techno.h",
+    "sha256": "6d8e87f00f6a604074bc3743863dbd224ecfb414394411ae6294778fb2d852bd"
+  },
+  {
+    "path": "code/techtype.cpp",
+    "sha256": "d344db1cde9d03329bdd3bbabc673338d475fe81a5e9d71b9cfd5cff5053afa6"
+  },
+  {
+    "path": "code/techtype.h",
+    "sha256": "f3d6a8674dcb9a06035f6a98b613eb22b39b34a436c40e0ba877153bed56884e"
+  },
+  {
+    "path": "code/teleport.cpp",
+    "sha256": "26441e9aa5b8fc4c6966d8fda22e2a82ef84ea0430be78594be9cedc8d49b0f9"
+  },
+  {
+    "path": "code/teleport.h",
+    "sha256": "b3b360e5f7181dab0a37def376b201c12426540db97c6a12e9dad9fe339318f0"
+  },
+  {
+    "path": "code/terrain.cpp",
+    "sha256": "51170e0ed7cdc9fcbbb7ef27fe180c266ca7239f4f49149a9d12193acc6434e5"
+  },
+  {
+    "path": "code/terrain.h",
+    "sha256": "77ee6340b539ebdc3b3ef2512e8c13ba2df3007c6beee9b606d1e245e2512b3d"
+  },
+  {
+    "path": "code/terrain.hh",
+    "sha256": "4d7fdbfa750ddfea34cb2a6a3f8384c78f4fda7d8561dcb2489b0a3d13dd1448"
+  },
+  {
+    "path": "code/terrtype.cpp",
+    "sha256": "98e15bd158e172644dc4d8ec12c3b23985f14a7208b62fa8b31db1d0aafe1f31"
+  },
+  {
+    "path": "code/terrtype.h",
+    "sha256": "53217e733ae80e41840add92efcc991c2b29db435e73e9e487f686ddcfe9290f"
+  },
+  {
+    "path": "code/tevent.cpp",
+    "sha256": "7cdb9b51acedd26afd5e49ccf659a3985b7392002a5bc106354c75fd8b9fc1e7"
+  },
+  {
+    "path": "code/tevent.h",
+    "sha256": "b58ae11b9562e1416e016be7c588b38d79d1da3f5ada6b9980649e8f0c8ccc04"
+  },
+  {
+    "path": "code/tevent.hh",
+    "sha256": "08ac8cf1e8ffe55d6bcd61924352a3b3f9b804585182b37f65a66da4f88b9ee4"
+  },
+  {
+    "path": "code/textbtn.cpp",
+    "sha256": "9ca6b3e5d6e033522c7d331f5a19e9f64ee69ce6c7da66940094caab35774245"
+  },
+  {
+    "path": "code/textbtn.h",
+    "sha256": "d03613b768b190905e897626da67d08d2863d37ed1772fa931681deabf993258"
+  },
+  {
+    "path": "code/theater.cpp",
+    "sha256": "484859ff84dd7d5de3a6ed4ab30a8ecb6bf61a8ab853ee9dc098344dc6a5f09d"
+  },
+  {
+    "path": "code/theater.h",
+    "sha256": "99d36b8a4976dc3fd110f3233e67b5d38e31bd278a58d364df02d8abdd0fa091"
+  },
+  {
+    "path": "code/theater.hh",
+    "sha256": "a367beaf38f9abfe05a6a989344c76642f845f47e6ee305659578817a2933bbd"
+  },
+  {
+    "path": "code/theme.cpp",
+    "sha256": "b7b592ca7248748e0e7305305562757da560dfd98be6a04e7c0f500dd633cd1c"
+  },
+  {
+    "path": "code/theme.h",
+    "sha256": "a99b8fecf826475ac083f345ca0deed8042216ba815ed83e0210265cd7509e4d"
+  },
+  {
+    "path": "code/theme.hh",
+    "sha256": "e67ec9be64d2f9c848db953421068a34eeb1792fe94e2dad88b32d5a1aa08418"
+  },
+  {
+    "path": "code/threat.hh",
+    "sha256": "548afb3a9350e22d1d8f5dea48583ff2f02c6befdab2ccb591d5f5deeda6d674"
+  },
+  {
+    "path": "code/tiberium.cpp",
+    "sha256": "705f0b48f6801a712a12152c73d7e2c2a8730673a9ba9a62411982b810f501aa"
+  },
+  {
+    "path": "code/tiberium.h",
+    "sha256": "5c58d5c8464a79b22ea66879088a7b5a9140a9d134c9030bd0103114163595bd"
+  },
+  {
+    "path": "code/tiberium.hh",
+    "sha256": "56b63e1f169c506f51e7e949d53cea6f3110811c5432d54527af65fabd39ecc6"
+  },
+  {
+    "path": "code/timer.h",
+    "sha256": "1a22dbc8862d934357cb89b06049ab7cdb333bc74dc0f621f39402305cde4c85"
+  },
+  {
+    "path": "code/tmission.cpp",
+    "sha256": "266ef40ed6706b82531cc6ba6b0c491ee0d66c213476017233a9e88457ba7f4b"
+  },
+  {
+    "path": "code/tmission.h",
+    "sha256": "c2f85956fbc0ff655501739db5a5c4ba47550b9d402d44e89be10a232cb7969e"
+  },
+  {
+    "path": "code/tmission.hh",
+    "sha256": "56b304117ab21c2f60aa18f5222142e58e48691c1fae97018ca2cd5e0e2e82ce"
+  },
+  {
+    "path": "code/toggle.cpp",
+    "sha256": "273ce695c3aa90b02bd52dd402703cd4540d99527108344f4ab381db0d091bdb"
+  },
+  {
+    "path": "code/toggle.h",
+    "sha256": "6313399b6d44734b75ba8f2c55ffd27393fa21aad5e04421fd518d2c201d0537"
+  },
+  {
+    "path": "code/tooltip.cpp",
+    "sha256": "8003ed6594119cb090ac2fa25b9deef4def3a619e54f0563901219ab4691cf9e"
+  },
+  {
+    "path": "code/tooltip.h",
+    "sha256": "ee9d821fe22ea5f3113ca59ee9b82b91e75bd0cb2678d1f4de7c16f5f7e7dca3"
+  },
+  {
+    "path": "code/tracker.cpp",
+    "sha256": "2f7285a5c2e3471c99698704848b442d664a620f3a7eb209353d940caa458c8a"
+  },
+  {
+    "path": "code/tracker.h",
+    "sha256": "aeffe90dcc10b4fc3821a45c7884193503559a63c018feb76223489b7cbdcae4"
+  },
+  {
+    "path": "code/trigger.cpp",
+    "sha256": "bef93f5ad9f535eb464e68d57688f19508743af02802db7cf7517bcfeeb506e2"
+  },
+  {
+    "path": "code/trigger.h",
+    "sha256": "5d47cb13fc0ac23181f06dd3b73eeeaa63adf910aa29c05a6289cea679b47af3"
+  },
+  {
+    "path": "code/trigtype.cpp",
+    "sha256": "17e05968de772856818293d2cbb118a6952a3da5bfeb7b8296833e68ceaf33d5"
+  },
+  {
+    "path": "code/trigtype.h",
+    "sha256": "3f7782a5eb9b5da6eaff554224e869d25435502f5dda6fab14b51620af3fd209"
+  },
+  {
+    "path": "code/trim.cpp",
+    "sha256": "5828bbcac1d5eebfd8050456f0de963cffd8fe99bd64ab3e57e9154e4a9bc5ae"
+  },
+  {
+    "path": "code/trim.h",
+    "sha256": "0c08282179040ff69a37fd13b1e2be9c452efebc402468ace64ade0a761fde99"
+  },
+  {
+    "path": "code/tube.cpp",
+    "sha256": "5b901692e140fd6b03a8cf1a6e5080754376de48f2981051434130e0f9ac2faf"
+  },
+  {
+    "path": "code/tube.h",
+    "sha256": "51ce6705d1352300e4affa1cbab65a43b5a6d0cd2a5c3887f26c14b7e4f03cfa"
+  },
+  {
+    "path": "code/tube.hh",
+    "sha256": "ab593510821a320f64787634d37b699d44a476eb8381737740bc8d542e923624"
+  },
+  {
+    "path": "code/tunnel.cpp",
+    "sha256": "7e7d4109c11a94f6d770522f0b2035bae4dedcca3b83eddbe22d6186c997abfa"
+  },
+  {
+    "path": "code/tunnel.h",
+    "sha256": "7a041901e4cc6695a6312225906d81cad0ee6124f1cd8d6d3f17809a5568d145"
+  },
+  {
+    "path": "code/tutorial.cpp",
+    "sha256": "007c3cbb8fb3eeb936f18b46daf28a0f8667e96385ae9aada362c74e373168cc"
+  },
+  {
+    "path": "code/tutorial.h",
+    "sha256": "c46a07aafedb56a148290c0706d96ff34c7922199e3b1098394d450e8d1ec42c"
+  },
+  {
+    "path": "code/txtlabel.cpp",
+    "sha256": "1d20ed40a0ef5c460958dabfa15513fcc9dcfc65c420c08c87eb22799a21f27f"
+  },
+  {
+    "path": "code/txtlabel.h",
+    "sha256": "82d00462d7c96b513140ce583c9c86ecf26b233723cdc61b660808751d292d81"
+  },
+  {
+    "path": "code/type.h",
+    "sha256": "e03910bb0ec4577b0c56ca05729399ed23391c553647d207bf26504500b3fc90"
+  },
+  {
+    "path": "code/typelist.h",
+    "sha256": "d8485cef8ef25b846dd7ebe51f60f3dc036aa5262246224a70187fd970479957"
+  },
+  {
+    "path": "code/types.h",
+    "sha256": "30414eeb89a83734d3dedaf2e9546745c9ccd8cc1b2215e60a0e5cfa66d8bf73"
+  },
+  {
+    "path": "code/uicontrol.cpp",
+    "sha256": "150ce949d6f860313b2b2bf0a1f96bc68e5c378b36610469334cae278ef16fd4"
+  },
+  {
+    "path": "code/uicontrol.h",
+    "sha256": "75785048985af18979fc094a64e7beb66c56e84f0c3193e0e7b1239bc2f850b2"
+  },
+  {
+    "path": "code/unit.cpp",
+    "sha256": "ed07c2f1401727df500c5defc44d6248857bdb905f0fe401c845958316a28be8"
+  },
+  {
+    "path": "code/unit.h",
+    "sha256": "99bc11cb4de2a80f1ccd9fd852230edf98bf16aa170858275e5b4e7ac846e8fc"
+  },
+  {
+    "path": "code/unit.hh",
+    "sha256": "88095db1cba4d5deb177050014203515dfe98e2fac3670a6f8961a80876e5564"
+  },
+  {
+    "path": "code/unittype.cpp",
+    "sha256": "c4cb14e8ff01b16f7389c2f07ab492505d1299f7224bb010f288709e3dc60b72"
+  },
+  {
+    "path": "code/unittype.h",
+    "sha256": "350ea668cc42e0fe4ae2127d88e3555b4680c298c7277fbaef1e6c0962d8d922"
+  },
+  {
+    "path": "code/unload.hh",
+    "sha256": "02b3c698be9e8025bcbb0c387c1ebfd0c0e4f158b2a40b56554d73e67c8770f9"
+  },
+  {
+    "path": "code/unvqdec.cpp",
+    "sha256": "96fb702412c37c1a9a2d1b1e90b40dc64f56ddc1e400db047ac81f1a93076a0d"
+  },
+  {
+    "path": "code/unvqtblc.cpp",
+    "sha256": "dbd74c805be78f0e270fe567214d3e72a72a2fdc55538504e2c4d819351174aa"
+  },
+  {
+    "path": "code/unvqtblc.h",
+    "sha256": "c493cee1d34ae1eabf3703f36b146209ee1891d4a3c16c20f95f114c25fbc119"
+  },
+  {
+    "path": "code/urgency.hh",
+    "sha256": "915cb928a631d44ac59dff8692cd230ad9ee7c43c99429f7ba35f0de4bf70c73"
+  },
+  {
+    "path": "code/utf8.cpp",
+    "sha256": "5a9a3cfed8c443249db0bb39545c2f8dc4b0e6394aca0e5b7423484dd119e15d"
+  },
+  {
+    "path": "code/utf8.h",
+    "sha256": "df564c23605be8a1004a5ea99fa6790dda01e906a8eca56f593dbfafd8f8e379"
+  },
+  {
+    "path": "code/utracker.cpp",
+    "sha256": "45d3f1ffc893b8d01b73680365de5d1c1f7390bf28e31cdba0d7181ad25018e9"
+  },
+  {
+    "path": "code/utracker.h",
+    "sha256": "e694af7ae20d3dc3f7bbdc7247a5c4b680b87604fd2eef8d6e81b7e09084f1f9"
+  },
+  {
+    "path": "code/vanim.cpp",
+    "sha256": "6a47317c59b0ce7feab97f8a6963e16f2c36ff3d6366a030f623b927ec6ee2b8"
+  },
+  {
+    "path": "code/vanim.h",
+    "sha256": "8f6a77dbaf278cca364402274c4e79c9e4e2c5db41080a1ebaf0dc77128d2e35"
+  },
+  {
+    "path": "code/vanim.hh",
+    "sha256": "3d3508d1e085fe09ac7dc63ce1ed94a6a0488497eadafc120c093e927df498a3"
+  },
+  {
+    "path": "code/vanimtype.cpp",
+    "sha256": "e6cb4d3cd0c71708ada6d20e9a15422ed30316e5dac41bc83ff58565e51b98e9"
+  },
+  {
+    "path": "code/vanimtype.h",
+    "sha256": "3c9ca0d068c233d8f0c070e660bd4ca21b6af2d4fdf69f48a168f9cde29a2200"
+  },
+  {
+    "path": "code/vector.h",
+    "sha256": "5d2c2c4f9d6bdfb02b46c479a71468241366df59ceddb6d3304d778a978926ca"
+  },
+  {
+    "path": "code/vector3.h",
+    "sha256": "6dca9d365463c3acaa3e3f945c768e39780eeb125c273586cbd7d7c060e19c84"
+  },
+  {
+    "path": "code/vector3i.h",
+    "sha256": "853050851c012eba3f2897742c9547414dc5e64f92e75c500ea9ac706c801356"
+  },
+  {
+    "path": "code/vector4.h",
+    "sha256": "b5677c814a88a026bcd609c63d78703b8e27590afaa01921ad788aa592652880"
+  },
+  {
+    "path": "code/vein.cpp",
+    "sha256": "11f76e08d664bd1a7b2379d7d23062c0e95124695ba6432dbae78792ccbb03a8"
+  },
+  {
+    "path": "code/vein.h",
+    "sha256": "92fd18f5cb6167e943a3b7c81fc2472af4a141ebcfe7998c5eff03cc89ecdcff"
+  },
+  {
+    "path": "code/velocity.h",
+    "sha256": "6f4e93ab04de284e6348d2774c20cd340112fc8b4100f0d9c0407d519ba71f70"
+  },
+  {
+    "path": "code/version.cpp",
+    "sha256": "cefcf6a45b706ba799dd17f80208e9b4bec290e83aa8e733cdfd579d567d0f5f"
+  },
+  {
+    "path": "code/version.h",
+    "sha256": "2c13988309c8a45960b7347a941d92527be7d3506ad269ae83d13c5c011701dc"
+  },
+  {
+    "path": "code/veteran.cpp",
+    "sha256": "bc538a95e4b52573a803fc42fd116556db855399aba222d31779c2253e3f819d"
+  },
+  {
+    "path": "code/veteran.h",
+    "sha256": "74da3cae03f541e4fe73d1a180f509f814695d9e06e5e9086eceef635b2b7630"
+  },
+  {
+    "path": "code/video.cpp",
+    "sha256": "b6c5d8c284a1d16e30804cfd04dec38dd4844a91c775310c6359aeacf7da65a6"
+  },
+  {
+    "path": "code/video.h",
+    "sha256": "5be3405f67f41d8543db15bfb3b37e8e9cfdd7d7c964278e46a0c7a984f1834e"
+  },
+  {
+    "path": "code/vidscale.cpp",
+    "sha256": "8c9b7a8dbe257325af4fd6deaee03025709f94db3e5affdd8b968e40babc449a"
+  },
+  {
+    "path": "code/vidscale.h",
+    "sha256": "4c16442fe19204064c113b9becc2417d4aca4a51b7dfa332cd2bddd291e23c40"
+  },
+  {
+    "path": "code/visual.hh",
+    "sha256": "eef91af025330c8f85d5c905ecd11efce8b0be9949f23eb99ddc3cc43bf783b2"
+  },
+  {
+    "path": "code/visualc.h",
+    "sha256": "0abe0a2ba72c368e030975bf46504c4ec0b3a013dffa8e2b7ae72b1b0c6a26b3"
+  },
+  {
+    "path": "code/voc.cpp",
+    "sha256": "4242679e7576bc107b16cdadc9a02e1183655235386fd4b998cb845219e17429"
+  },
+  {
+    "path": "code/voc.h",
+    "sha256": "6ea6ae98eb534bae9667ddd8773fe9ccf65c02918c0e47cce7c00af6aacb18f4"
+  },
+  {
+    "path": "code/voc.hh",
+    "sha256": "75aa3683035857c6402cf72e7eaaff4ac5cb15fc8807ed7d67d76408381553c7"
+  },
+  {
+    "path": "code/vocini.cpp",
+    "sha256": "f4c804e38a8cb4386e361660e0bfc503399b253b67db60893042e21c503a70a0"
+  },
+  {
+    "path": "code/vox.cpp",
+    "sha256": "8c8d05e9743915eec1a96d3420f40aa9f78b125dadca899e2cf2f27c02fd2a41"
+  },
+  {
+    "path": "code/vox.h",
+    "sha256": "bc97fae9b869300d1ee7add54582bbea02932af6b79692c2cc2e046dc2576698"
+  },
+  {
+    "path": "code/vox.hh",
+    "sha256": "c03422fabc79802fc6110b4d69e59c38a5f4e14ed9b4e9120fed1e8d7e7ef856"
+  },
+  {
+    "path": "code/voxdrsys.cpp",
+    "sha256": "26631b776df1cad35ba3569b7d4a05a6c0710573af1ea62bdc8ffadc03e97886"
+  },
+  {
+    "path": "code/voxdrsys.h",
+    "sha256": "6814452cf37e895cf146506bbd5d45adc544a2f94c6561938b9fd93b4b5291eb"
+  },
+  {
+    "path": "code/voxel.cpp",
+    "sha256": "2fc9e455b515a257e02b652c8ff6be6188699b4daeaf12a110abbdf35be9cd74"
+  },
+  {
+    "path": "code/voxel.h",
+    "sha256": "88568d376514db1ea3a82bd2009af4e83ec786b6ba18a155da8ad4921f586061"
+  },
+  {
+    "path": "code/voxel.hh",
+    "sha256": "03eae6f94e4747a47b20c199c5dac110fc1464e64bed46ba1c4d29aa3d8986b0"
+  },
+  {
+    "path": "code/voxlib.cpp",
+    "sha256": "b97edfed4d02ba082456ae9ae92064430d975f6b9a18dfb26562baa83f12a6e9"
+  },
+  {
+    "path": "code/voxlib.h",
+    "sha256": "6f10aa1e33332d935b38c1c5eed43752f5d93dd1fe93d28467887a75efd33c78"
+  },
+  {
+    "path": "code/voxpal.cpp",
+    "sha256": "78cb4c3d7160ec17f7cb4036f8f7a1dbd99e09f88b0c8f3db07f1ec50a32ff6f"
+  },
+  {
+    "path": "code/voxqueue.cpp",
+    "sha256": "d7b7a31883abd94c4d7a0cfe96a79638c07772a7784ef5778f5eb9b64aece1ee"
+  },
+  {
+    "path": "code/voxqueue.h",
+    "sha256": "705562eb943400e0b22410f2ad9958fa1ec670af059ad0ce35b7c5bad91676fc"
+  },
+  {
+    "path": "code/vq.hh",
+    "sha256": "984a4d6d078f67a1f57d4017466461676c74fa36f267e0ba4f5b54929492cb84"
+  },
+  {
+    "path": "code/vqa.cpp",
+    "sha256": "fd9bad6205f24cbee6f05c755cb9a9d38c369692e067aa02bcef871fe9880b28"
+  },
+  {
+    "path": "code/vqa.h",
+    "sha256": "fa38ba1aa8ac43e3056fb84a3dafc082a782d5ad58d359e9f4656a40f0e6bdfb"
+  },
+  {
+    "path": "code/vqalib/audio.cpp",
+    "sha256": "be0fdebf824aa641973d950b27e75b6511725644157950e55d2f4a353bd1fa7e"
+  },
+  {
+    "path": "code/vqalib/buffer_.cpp",
+    "sha256": "5e8a2f7af802035f83de579bcd8673a4e2e3ce94f8dd15cc92d775b19eead392"
+  },
+  {
+    "path": "code/vqalib/buffer_sizing.h",
+    "sha256": "cae0e678ce83bafdf41b0895e78c1d744715646ce73adac6c0f79329247ad003"
+  },
+  {
+    "path": "code/vqalib/CMakeLists.txt",
+    "sha256": "4e8dd13b098194c549bca845ea0faa74bf1c7fdfeafeefc669b79b407ac0b106"
+  },
+  {
+    "path": "code/vqalib/cmp.h",
+    "sha256": "38e6dd36440386966799df20a9ed46f71288136fd4a3263c679514deee493e2d"
+  },
+  {
+    "path": "code/vqalib/config.cpp",
+    "sha256": "af0976df43f41bef9d5eeaf0e6fa1e37aad0d7697a334f7cf6f1150cfff19a64"
+  },
+  {
+    "path": "code/vqalib/drawer.cpp",
+    "sha256": "307657652eccabffe43c20bfc339179145e97001fe71ba14859e7865026e892c"
+  },
+  {
+    "path": "code/vqalib/dstream.cpp",
+    "sha256": "1cce26d6de1c9e2f3aafdca0abead6ec1f129277fc7646d25be1d210db997dae"
+  },
+  {
+    "path": "code/vqalib/iff.h",
+    "sha256": "f79ad4f053f1914c23a60b52df6e2e7db049e40e59a2c0cbb78cef5efa3286f8"
+  },
+  {
+    "path": "code/vqalib/loader.cpp",
+    "sha256": "240d55159570c020258e3b206c40171f57d8808c2ba18413a2889270ccf94739"
+  },
+  {
+    "path": "code/vqalib/task.cpp",
+    "sha256": "b15d22dae4cc9581c73495db42e0a318ecf6550830216f0dff70116334d34568"
+  },
+  {
+    "path": "code/vqalib/timer.cpp",
+    "sha256": "2325978722964a6b9891d4f8ebd3b194424584cbd13a85d54c0be7ab110dddec"
+  },
+  {
+    "path": "code/vqalib/unvq.cpp",
+    "sha256": "bfa3c4000ad101c9d97ac805832401849c0b71273aa3c057d5b97ab538ef8172"
+  },
+  {
+    "path": "code/vqalib/unvq.h",
+    "sha256": "7710f40a63c43ce67e8766c865ec4875604d1552d846f990677fb66c0b7018c6"
+  },
+  {
+    "path": "code/vqalib/vertag.cpp",
+    "sha256": "74f90698c0a9173a198ff9477bf847dcebe1f0fea9ac5d4e2915c9cb5562ce94"
+  },
+  {
+    "path": "code/vqalib/video.h",
+    "sha256": "2df02f46444efacee1df5040a2e462fae88b64d0d2d7de87bd49e9edf7a3c116"
+  },
+  {
+    "path": "code/vqalib/vqadebug.h",
+    "sha256": "db6aa533ffcc4ffa6c8de0a420e254b84ed66e35aca8fcf320dfbdcaab13f7fe"
+  },
+  {
+    "path": "code/vqalib/vqafile.h",
+    "sha256": "1332dd4b624cc054e894d6aa3306898ce74222b94b35c0834af3e65be85f2aef"
+  },
+  {
+    "path": "code/vqalib/vqamem.h",
+    "sha256": "6b1542bae9670900357418f8f3ead7e595b7c1fcbf4461e1f7f1ec4648ec0ad0"
+  },
+  {
+    "path": "code/vqalib/vqapalette.h",
+    "sha256": "5dfccbc6b7839dc16b957e3b93e069b00065d93d0d734341df801c5d0bc797ef"
+  },
+  {
+    "path": "code/vqalib/vqaplay.h",
+    "sha256": "f62be515843d2269cb84de62b809abac02f38e9b658d14c45dd2ad3df7a24e63"
+  },
+  {
+    "path": "code/vqalib/vqaplayp.h",
+    "sha256": "6c394334a74b962017d77121b18c154735698382bc6f8268f52c079ba10f3dba"
+  },
+  {
+    "path": "code/vqoption.cpp",
+    "sha256": "f742cee77bd0863174571552982196fe7a7224b76c683ff0bf5fcf593d7cb662"
+  },
+  {
+    "path": "code/vqoption.h",
+    "sha256": "5d1e5285889310e1d1caabb777ee4515fd41c559e9bbba6a3373c9e6ea4ed90e"
+  },
+  {
+    "path": "code/walk.cpp",
+    "sha256": "5895c03dfb73ec7cd13abc430a25ef552ffb09dd5aa0c5183538378a913d0b77"
+  },
+  {
+    "path": "code/walk.h",
+    "sha256": "8e3f79f0b2ba4a90841c6b3c20d4e4e9865630ff48c65b9ac4a07fab5f72149a"
+  },
+  {
+    "path": "code/warhead.cpp",
+    "sha256": "17f343c4bb53601d4d53c74587b8a91f809cda6d6b1959779e56473b08f753ce"
+  },
+  {
+    "path": "code/warhead.h",
+    "sha256": "3db20b8574b7d80c07ef676f20cb3cb69cd738fab9943e6cbcc09b697fb3b0d8"
+  },
+  {
+    "path": "code/warhead.hh",
+    "sha256": "6b56c64b265470f23a4f8774e7ab6023dbd898b07c67b3b60b8120c02ade9114"
+  },
+  {
+    "path": "code/wave.cpp",
+    "sha256": "7cb83b3efe4f55d529ebfcb50658518a2bd73470a77d51ea8733088be2a426c2"
+  },
+  {
+    "path": "code/wave.h",
+    "sha256": "6d33177fa0fd19de9aaf84aa63167c085742e0b632811a95f085539bc29ac0ed"
+  },
+  {
+    "path": "code/wave.hh",
+    "sha256": "df922629f94c72d5f6f2689998f24e8e7b94c3f418842f4a9eaf04a1b0e909d3"
+  },
+  {
+    "path": "code/waypoint.cpp",
+    "sha256": "201272efeecc2863072b0b85f2f3463a0749b5c6be9be07e52b2858a5a725b9f"
+  },
+  {
+    "path": "code/waypoint.h",
+    "sha256": "fad6f66031e461881966d01a4d29c5469d2aab08e942214373aaf837383e2765"
+  },
+  {
+    "path": "code/waypoint.hh",
+    "sha256": "c5694c326c21474e9bfa83060731957f43205536ba76258c1c422c78d8e5c872"
+  },
+  {
+    "path": "code/wdtcampaign.cpp",
+    "sha256": "9c1e0ce84ffc0b46db832776f18746aabbd70412c780eca63cb1144577a9746d"
+  },
+  {
+    "path": "code/wdtconflict.cpp",
+    "sha256": "904e6cc0fd2b59fe0b718089dee4b954458340bf1f13a48cea5c0c702b663229"
+  },
+  {
+    "path": "code/wdtgameoptions.cpp",
+    "sha256": "a084a6738f161f9f5d4584c58bb3efb83e8f155f6691229c80dd3800801a26e4"
+  },
+  {
+    "path": "code/wdthistory.cpp",
+    "sha256": "d5ccd7e173c8e359a6471a1cfb8e5c8f3b0b6c6f9626492691a018cb022a0407"
+  },
+  {
+    "path": "code/wdtmap.cpp",
+    "sha256": "d964240a67da2d8bf36a241456ab2c34997f61ef46b6732e8a1881ea784de8d6"
+  },
+  {
+    "path": "code/wdtnet.cpp",
+    "sha256": "c3b3b598d21b9be25ea17b666268eb4ee35c6ef6797e32df49cda5127db1d550"
+  },
+  {
+    "path": "code/wdtnet.h",
+    "sha256": "35f00d02f3ee67a64111cc6cc9324fbf7e021786bee4220507ab64d96de4ec07"
+  },
+  {
+    "path": "code/wdtprops.cpp",
+    "sha256": "7199e25167d430bf5b308a4b50eec96dff2197ab7d8494c003f1e4c56b05c892"
+  },
+  {
+    "path": "code/wdtsel.cpp",
+    "sha256": "74ec1f4dbd46ab2c4ec43ece0ebc080efe23e1ef48e6bedbbc7926c9580adca9"
+  },
+  {
+    "path": "code/wdtstate.cpp",
+    "sha256": "29a995e1ad64d2541e4e9ce6b9f4f31ae76bc8fbd5d6b01dad9900bd6fed13da"
+  },
+  {
+    "path": "code/wdtterr.cpp",
+    "sha256": "018a6a95467ce752e7d7a7432eb1fd51b3ea009fbcb766973472af114c889a1f"
+  },
+  {
+    "path": "code/wdtvoice.cpp",
+    "sha256": "359bea32cf211d8396b8690c9177f25dff2ca21d76d4bfd14871aa7e5d0357e6"
+  },
+  {
+    "path": "code/weapon.cpp",
+    "sha256": "064079d0ab957722b1b807aad1c4079594f0a04d26ca06d488ff285e04cf02ab"
+  },
+  {
+    "path": "code/weapon.h",
+    "sha256": "3f7ca227fe2f1b4e7670ec14f8c08cc9d889aa656dac62924485e6c527895bf5"
+  },
+  {
+    "path": "code/weapon.hh",
+    "sha256": "5b9eaf1f8a159ec4568b2dd15b047c66416eba85742fa452a146c9476aa30cd4"
+  },
+  {
+    "path": "code/win.h",
+    "sha256": "d0f7f8df48a7a33bda251a12ff9bdc95d491eafc6c686dd946cd6babc3568605"
+  },
+  {
+    "path": "code/winbase.h",
+    "sha256": "654d157a2f4da807d9f03ddfce42c727147a5b875ec9a0500b112e78b719901f"
+  },
+  {
+    "path": "code/wincursor.cpp",
+    "sha256": "735d152b9e1d82808225de3bf4fb76a391cca4d0631656d30c9d6037806dd62b"
+  },
+  {
+    "path": "code/wincursor.h",
+    "sha256": "80dc2181294159e3e51e4b9089d62351a47d0a8a332d5dafb77cdbafaba154c0"
+  },
+  {
+    "path": "code/windef.h",
+    "sha256": "654d157a2f4da807d9f03ddfce42c727147a5b875ec9a0500b112e78b719901f"
+  },
+  {
+    "path": "code/windlg.cpp",
+    "sha256": "b98f5a4093aac0411b887d1419748063dd70c416299d45f4e8c059d555e7b98b"
+  },
+  {
+    "path": "code/windlg.h",
+    "sha256": "681ceeb79277ffc5458148e730e6841a3e828a51c21df52bef0b88313dc8adda"
+  },
+  {
+    "path": "code/windows.h",
+    "sha256": "d9b08ef63a42bcb2b073acc70a83e30279223b5faae57adb3eaf18fafb361e32"
+  },
+  {
+    "path": "code/windowsx.h",
+    "sha256": "a9a11b4c1739d260547dd954e4253d2d301e5abd125f9504a4eb4917c8467e2b"
+  },
+  {
+    "path": "code/winfix.cpp",
+    "sha256": "a8ae2fbe5da949951531343f896281de432acfc0895d34e41a36e9246f49c340"
+  },
+  {
+    "path": "code/winfix.h",
+    "sha256": "da17d590a84fa24794272016e35c9a6fe797f17c62b0a433956e5c50cac62f18"
+  },
+  {
+    "path": "code/winsock.h",
+    "sha256": "5a209f0595385803f3c2473454c66d8c05bd3d46854f7b8d2cc4f8276913428d"
+  },
+  {
+    "path": "code/winstub.cpp",
+    "sha256": "9a662e8729ce5627350b08108a15eb4f1c26d9ce2ebf409944a8ec19cca0fe99"
+  },
+  {
+    "path": "code/winstub.h",
+    "sha256": "cfa261b8a14801442204325252f472fa510f231a68fc73409b79a61bf7108abc"
+  },
+  {
+    "path": "code/winuser.h",
+    "sha256": "654d157a2f4da807d9f03ddfce42c727147a5b875ec9a0500b112e78b719901f"
+  },
+  {
+    "path": "code/worlddom.cpp",
+    "sha256": "a84f4283c058db57ac2db1b8e14408f1361c553b1a36002f60053c8f8f5542eb"
+  },
+  {
+    "path": "code/worlddom.h",
+    "sha256": "ac68ae4c074648c5b7379ce221e83db2737904efcd8fe64944e08da70951c1dd"
+  },
+  {
+    "path": "code/writepcx.cpp",
+    "sha256": "2a0addcd50d54bac7ff33e1ee41c769417779551572b65493fac162a0314ea81"
+  },
+  {
+    "path": "code/wsproto.cpp",
+    "sha256": "bcd8cc813af6ed889721598c84fea3a484bf5a3acfa789f3399d5929d35375f5"
+  },
+  {
+    "path": "code/wsproto.h",
+    "sha256": "e992d6f469fabb6f9d00a67ac535a1a65f7064e4e2e9f62fd46631b570f2cb0d"
+  },
+  {
+    "path": "code/wspudp.cpp",
+    "sha256": "01bda92a0cabfd5c8eedd3bc5f83166eb9c92998c764b831e964e5b2daf680f4"
+  },
+  {
+    "path": "code/wspudp.h",
+    "sha256": "c008611447e9d674e7983a8d45b74c48571b96adea727e0fe4f741028aede030"
+  },
+  {
+    "path": "code/wstring.cpp",
+    "sha256": "b5b9cbfdbedb92b9c7d539ecf69a1a08d329e46c19faf6810a6799a3f24bddac"
+  },
+  {
+    "path": "code/wstring.h",
+    "sha256": "b2fa4f7ba4abc307fa62d6174bdfad84a908fdd999d4de1ec480dbfbabdb6b2a"
+  },
+  {
+    "path": "code/wwfile.h",
+    "sha256": "f908ec8f93b14f088bc7d0599d764450c7fc6c5d3fb5ae1bb1f681354bfce71d"
+  },
+  {
+    "path": "code/wwfont.cpp",
+    "sha256": "3ae92c689f99ba32f083fbd68c0841942bb1dc514efed7227f7ec2922941937e"
+  },
+  {
+    "path": "code/wwfont.h",
+    "sha256": "6772f685be00ad9f76c8ad774db1fb39ec6da9f69a4225f781001051164084cd"
+  },
+  {
+    "path": "code/wwmouse.cpp",
+    "sha256": "0c1caa361942261bf39e46619c009600f0339e96dfea0b21a16705b3d6466026"
+  },
+  {
+    "path": "code/wwmouse.h",
+    "sha256": "f9f3b3ac3c768505185af73e3982b7952475075d1d598589a0de9afd1f04a869"
+  },
+  {
+    "path": "code/xmouse.h",
+    "sha256": "cf8dc1a4f0d6fa484d5721d7e5fd1824bb97220678a559cbceed92cf96556526"
+  },
+  {
+    "path": "code/xpipe.cpp",
+    "sha256": "cd54f548ced4da3ec3c4e48bf8365335d0f453ff69d0223f400a32478f32906e"
+  },
+  {
+    "path": "code/xpipe.h",
+    "sha256": "a736160b78c9893745dde42e0b49d7a876cfeeed2cd164a0655aa8a799352d7f"
+  },
+  {
+    "path": "code/xstraw.cpp",
+    "sha256": "04ac281f04a57727d644b9097ecdde076b32864ff7f3b276aaecfd52cfbb292d"
+  },
+  {
+    "path": "code/xstraw.h",
+    "sha256": "a448f8e6e9b1191cfc3aff48ac664468b7c3d29a25aef558f6609fea12f8912f"
+  },
+  {
+    "path": "code/xsurface.cpp",
+    "sha256": "d0737de7bbef675f38622d20a832c0015523475c4303d0e245eeb3a080d83572"
+  },
+  {
+    "path": "code/xsurface.h",
+    "sha256": "2d3c574af01875a6f38718f14e6f819af6d5022c3869f37ac4e138eed21657b6"
+  },
+  {
+    "path": "code/zbuffer.cpp",
+    "sha256": "3d21dfb68f127793ff380cee84626170f42ec920686a704c822c929827073bf5"
+  },
+  {
+    "path": "code/zbuffer.h",
+    "sha256": "12d1fcc5921ccf95d3a6f96a34c3e3284419a6df9bb52d49c3d616a9bcf5fdbd"
+  },
+  {
+    "path": "code/zgrad.hh",
+    "sha256": "d39b325bdb1ee4b6b9de352dbc982aa5dbd9485e50ae8b3605855589988e67fa"
+  },
+  {
+    "path": "code/zone.hh",
+    "sha256": "dc209e2142c50c130308153d28a399a41a0257c00c8be3da13ed27d2d353fd8e"
+  },
+  {
+    "path": "CONTRIBUTING.md",
+    "sha256": "6c31157099a6006e3649d83c4b8d5befe0c798070db1e5d75bc4dea1e030899e"
+  },
+  {
+    "path": "CppProperties.json",
+    "sha256": "0ce42dbe682c9d580b880118ef71f52857054d2e909df57078616af5a0b7ec26"
+  },
+  {
+    "path": "LICENSE.md",
+    "sha256": "e5b89481140d4df01383f7b6753567d8bc73bb979862c08e01ade9bd742744e6"
+  },
+  {
+    "path": "platform/portmaster/CMakeLists.txt",
+    "sha256": "6042e65fef82ee1804618fefae5d1c8d90e6fc8bca8ea9a51b47f4431eb38f6f"
+  },
+  {
+    "path": "platform/portmaster/DISPLAY-TEST.md",
+    "sha256": "e508c243d3086a7fe7d68678445b1fbe7cbc9f6c950627d8d4596333fb9670b9"
+  },
+  {
+    "path": "platform/portmaster/display_test.c",
+    "sha256": "fd24de5c0211bd7c4ec2e1a1ea60f297927b5fbef4beba0af3d71afc37e42fab"
+  },
+  {
+    "path": "platform/portmaster/OpenTS R36S Check.sh",
+    "sha256": "a86e80530a08c211bdab3fde30d01def8d202707469e5bc3b581cb7c60250670"
+  },
+  {
+    "path": "platform/portmaster/OpenTS-A.sh",
+    "sha256": "b1bb2a8281e443e4e8bd2b4ce9058e9841b02bcb0083acd448c42a8290e284e3"
+  },
+  {
+    "path": "platform/portmaster/probe.c",
+    "sha256": "ffb182d0ac25a5e9166b812a43c08c6d0f92b5795af7f6eb8c2f1c67bc49bd46"
+  },
+  {
+    "path": "platform/portmaster/README.md",
+    "sha256": "6a9740ed3351792d527f30e264e587358f93b3c2719e1a1135f1ff6786bad188"
+  },
+  {
+    "path": "platform/portmaster/UI-SCALING.md",
+    "sha256": "48b30c478ac67bca260c438156dc8fb770d84cb527ec55648d96e42feeb9f833"
+  },
+  {
+    "path": "platform/portmaster/ui_presentation_test.c",
+    "sha256": "48576e82956c8b7e518c0a4be869f08295422f060e82540a9d92daf7d07a152b"
+  },
+  {
+    "path": "platform/portmaster/video.c",
+    "sha256": "ba5c18bf2d0800a77fed2dad4c647c77596bcbc8b6a2b8bc55271be0d2e44655"
+  },
+  {
+    "path": "platform/portmaster/video.h",
+    "sha256": "af5a1733f4b541bdd548c6805301b1b3e72a2e29b8513163b466e39361e605a6"
+  },
+  {
+    "path": "README.md",
+    "sha256": "14798323597e4eeec181d386d1a8213bc5638c2ccfd19e2cabdddd46a0dbd250"
+  },
+  {
+    "path": "tests/actionids/actionidstest.cpp",
+    "sha256": "150f650b00c099911a0a0502ed288a8d373ffa5ecd3f9c273347c8991d456642"
+  },
+  {
+    "path": "tests/actionids/CMakeLists.txt",
+    "sha256": "6940ad401ae79eb931dd848a5a6b65ac940811c538fc97fb4a7ba83f70873a61"
+  },
+  {
+    "path": "tests/android_lan_probe_test.cpp",
+    "sha256": "b64ba3611b8c2cb2ff0929f39987037caf88a0a30e93f00562c4ed0ca9082f04"
+  },
+  {
+    "path": "tests/android_nettime_test.cpp",
+    "sha256": "ddd22abf959fb2e7d89bf94c296b8e5c4d291bc8e652fa3313c8c1e88c49c7ea"
+  },
+  {
+    "path": "tests/auddecode/auddecode.cpp",
+    "sha256": "eeaa61f9010b21f88a24954575c47b2a04b171f04d1ac7a3e4f04cfffe9e5c9d"
+  },
+  {
+    "path": "tests/auddecode/CMakeLists.txt",
+    "sha256": "78a7d77ebefdbb5b1af672019ddf82b7cb407606a048e9653850b410c363cae1"
+  },
+  {
+    "path": "tests/audiocache/audiocache.cpp",
+    "sha256": "348e6a62ed7d9a5efa5a3daa8555b8e1e7a52549dcc28bd334e1610ee56f4747"
+  },
+  {
+    "path": "tests/audiocache/CMakeLists.txt",
+    "sha256": "6a1aad3af59aa03dc268c34a05557caa893c79e43d7df39fa59ef1f9379e1850"
+  },
+  {
+    "path": "tests/audioevent/audioevent.cpp",
+    "sha256": "d3c136a610be7c34d9086dde6687c4fe49cf740d6ae2c053604d1b0522e889a0"
+  },
+  {
+    "path": "tests/audioevent/CMakeLists.txt",
+    "sha256": "00d210829691b42156e53f5529b549a2a1ddfc307adf44824df333c341cb1808"
+  },
+  {
+    "path": "tests/audiohandle/audiohandle.cpp",
+    "sha256": "06df17b44e4715355294cec0b29c034b054e3b722673c694e20c642ec545237d"
+  },
+  {
+    "path": "tests/audiohandle/CMakeLists.txt",
+    "sha256": "b3de2bf670d32e5b73725484b2f63081d1c57a2a08b2c4c052560a57db94cd9a"
+  },
+  {
+    "path": "tests/audiolevel/audiolevel.cpp",
+    "sha256": "bff63c34fc9aa98fa224a4624524ea3c63d48dd5c72a7ef72a4f48846f5c8dea"
+  },
+  {
+    "path": "tests/audiolevel/CMakeLists.txt",
+    "sha256": "c332fb49deec96f9d736720cfa63c127ff791bf6915efbbcbb37e495541d694e"
+  },
+  {
+    "path": "tests/audiomixer/audiomixer.cpp",
+    "sha256": "28c8e0728d689a92c2a3ae23faaac08865167318a0b397bdcb2680c5c145760d"
+  },
+  {
+    "path": "tests/audiomixer/CMakeLists.txt",
+    "sha256": "5c4a649b44ae10419e61c1555e45044961f2d95b5fd10bb67b81ffa5de37ab33"
+  },
+  {
+    "path": "tests/audioring/audioring.cpp",
+    "sha256": "362eadd78ec6fef697c38c78792b5d61e7b0ecfe25bb2fbd27318c5f9338229c"
+  },
+  {
+    "path": "tests/audioring/CMakeLists.txt",
+    "sha256": "ae12391a37b3b0735eef05e3bc226a2e3b1dd8a6a8e513cac58cff3b7c3d2253"
+  },
+  {
+    "path": "tests/audiostream/audiostream.cpp",
+    "sha256": "2f048748081cfa34d969cfbc1c84071fe345a148bd994e846abe188e0ee8f9cd"
+  },
+  {
+    "path": "tests/audiostream/CMakeLists.txt",
+    "sha256": "d21417184484b4aa27d67e843368c741af5f141c94d64284e79e2f1449a1baa2"
+  },
+  {
+    "path": "tests/autosave/autosavecontract.cpp",
+    "sha256": "9cd855a6b62e5b542dbb1f6e706e25f0337eb11407a401dd36f445995bb8fcd9"
+  },
+  {
+    "path": "tests/autosave/CMakeLists.txt",
+    "sha256": "cfd5c16686ec814f5d3ac7435bbcf75149732d536dbbb573e7609e3637e39b73"
+  },
+  {
+    "path": "tests/CMakeLists.txt",
+    "sha256": "9020de3c6e3d7ee127ebe10544ca1963ff73d8ad99f7e17acfe86c71cf23c20e"
+  },
+  {
+    "path": "tests/colorops/CMakeLists.txt",
+    "sha256": "da3ab2dabdbf7e8ce5dd83112bd4a434960a96ceaf97599696a945ed7b88024e"
+  },
+  {
+    "path": "tests/colorops/colorgolden.h",
+    "sha256": "6bce6e9a6702e95c43519abef66ffa6c18b49d68e297d46e65f5179f26bca4d4"
+  },
+  {
+    "path": "tests/colorops/coloropstest.cpp",
+    "sha256": "dec88541b34303965492224dfaa1dce43c65a58358ddb9b5ee556fcb42079c1e"
+  },
+  {
+    "path": "tests/cpudetect/CMakeLists.txt",
+    "sha256": "e9c4319fd3bc7907950b0011983719a7af567880b02d270bda8fb8b060323ffd"
+  },
+  {
+    "path": "tests/cpudetect/cpudetect.cpp",
+    "sha256": "eb007f5078d685f0bb3b2383b7ec687900d06587f4898d0c6e0cefa942556e5d"
+  },
+  {
+    "path": "tests/deploymentconfig/CMakeLists.txt",
+    "sha256": "ab53a77168a1495f89263877f68c7ef87c998a903a5b789ee750a6d9c3acb60f"
+  },
+  {
+    "path": "tests/deploymentconfig/deploymentconfigcontract.cpp",
+    "sha256": "8fae88d921387257d20fe9f2d3d7d8c024fd44c8eafea26347269e77e14f13af"
+  },
+  {
+    "path": "tests/desync/CMakeLists.txt",
+    "sha256": "fa35586e18fd0dd3dc19a121f0968d13936bc5206a0c20280e02d96f7e0e06ad"
+  },
+  {
+    "path": "tests/desync/desynccontract.cpp",
+    "sha256": "f61d69d022bf0b111080dcb2c3081dc0b0aba0cf7d51694cf6dd1222256291a4"
+  },
+  {
+    "path": "tests/gamedirs/CMakeLists.txt",
+    "sha256": "34ff37739ed723a3689d640ad736875f267a246ab5a3137aaa2fbc530cd8dc67"
+  },
+  {
+    "path": "tests/gamedirs/gamedirscontract.cpp",
+    "sha256": "e40896e2ff4e5d5266b1e2d16ac2f88793bfb045171e9bbdc9472c69750c0611"
+  },
+  {
+    "path": "tests/ini/CMakeLists.txt",
+    "sha256": "be404cf82a10f87205af0512c4bed24d8e88bfd7e250bf0cbdaa988a0db5e880"
+  },
+  {
+    "path": "tests/ini/inicontract.cpp",
+    "sha256": "712f7c66826ccbb6a0ba3650fa72d9a6d10314833caa005c3864904c81628c42"
+  },
+  {
+    "path": "tests/lcwblock/CMakeLists.txt",
+    "sha256": "c21f7e0388ccd4897b6360a4ab6342c3c61d94b9f74da98febe21e46f2166b18"
+  },
+  {
+    "path": "tests/lcwblock/lcwblock.cpp",
+    "sha256": "d17c68db9b465489aabd314ff1c1c25b923a97f676195de22de9b4607f98574a"
+  },
+  {
+    "path": "tests/lcwcomp/CMakeLists.txt",
+    "sha256": "7b22af4c7fecb9059fb4dc3df354f9fd21876a83437f58338eddf865d2e964e4"
+  },
+  {
+    "path": "tests/lcwcomp/lcwcomp.cpp",
+    "sha256": "0ba8932cc06e8e5b910e3890bb85da10a0db0943518d3acf23a50f0c52aadfe3"
+  },
+  {
+    "path": "tests/lcwcomp/lcwgolden.h",
+    "sha256": "c83c2ecfd992ffe635776b4482153e1ca38f750726741a238b6c55d19a63d625"
+  },
+  {
+    "path": "tests/logstress/CMakeLists.txt",
+    "sha256": "e8388dbaf954380d5f5340575971b9d171102de54ef6f195508ec3e6fd8e8ba6"
+  },
+  {
+    "path": "tests/logstress/logstress.cpp",
+    "sha256": "eec68e3857f0486a60bb185b8481a9de145ca33fb0210570b70ff37ea282f794"
+  },
+  {
+    "path": "tests/lzoblock/CMakeLists.txt",
+    "sha256": "3cb26783d84686abda674d6a120d001607b4bb5803fe5dc2e38be88b6791b45d"
+  },
+  {
+    "path": "tests/lzoblock/lzoblock.cpp",
+    "sha256": "ee1568a7d0782ff9f9f4e55c372f396c3dd066e14ed349ca7d0882f8247017ef"
+  },
+  {
+    "path": "tests/netpacket/CMakeLists.txt",
+    "sha256": "6c26e117b0a6e130d0f586838a3fc174656efd8d3df5c342b8c3f09bc475a026"
+  },
+  {
+    "path": "tests/netpacket/netcontract.cpp",
+    "sha256": "2f2867fcb77aca1425d40474640021b11a3b9d588818fdf0489b94e8c7ef077b"
+  },
+  {
+    "path": "tests/nettiming/CMakeLists.txt",
+    "sha256": "728b20e06f2462b20a8bc356b0d1ffe223472b9b1dfff88519f570b78b9df81c"
+  },
+  {
+    "path": "tests/nettiming/connectionstubs.cpp",
+    "sha256": "af621a7eb9285749f4cbb58230aa0e209c65439272bcc02e877ade4255b8b526"
+  },
+  {
+    "path": "tests/nettiming/connectiontiming.cpp",
+    "sha256": "2adfdbf03cba3f51f61afe38c818c515c2699cd73b6e61f34b6af517ee920a9c"
+  },
+  {
+    "path": "tests/nettiming/nettiming.cpp",
+    "sha256": "642440d0e5a37478d0ac4f94c0eb5c41286f6180c4843bbf211ffa3f714fedb6"
+  },
+  {
+    "path": "tests/portmaster/display_settings_test.cpp",
+    "sha256": "870ff4b6471010d80b324949318a1968955b20a597372d351a98253679056e50"
+  },
+  {
+    "path": "tests/portmaster/movie_buffer_sizing_test.cpp",
+    "sha256": "39f5f3b5ece5086e7148301694f2b38300feb432005caa743dfcf0600eba866d"
+  },
+  {
+    "path": "tests/priorityqueue/CMakeLists.txt",
+    "sha256": "2bc37dc4d2021db16f9b0190706a25b4c701d13dc85289384c63fc7037a1b0e5"
+  },
+  {
+    "path": "tests/priorityqueue/priorityqueuetest.cpp",
+    "sha256": "254fcd39f951fb396dab9d44838a9a096baca5fe491330eff5bb0d289f739aca"
+  },
+  {
+    "path": "tests/save/CMakeLists.txt",
+    "sha256": "563794267e127a64b438d03a2be6b4250bc982b120210011777a3a394dff7cee"
+  },
+  {
+    "path": "tests/save/savetest.cpp",
+    "sha256": "ac81aff456651c02f70f85b30da9e52795a4a8f10de23d9e738154fd0409b146"
+  },
+  {
+    "path": "tests/scenfile/CMakeLists.txt",
+    "sha256": "e4cd29191c2a30b7188f09fb9875117790ebcb7f870cc70695fcd8036ac26d15"
+  },
+  {
+    "path": "tests/scenfile/scenfilecontract.cpp",
+    "sha256": "c8210b8dca33932607b53399d773e36f18f13a662bb239120340d88ae239d4e0"
+  },
+  {
+    "path": "tests/shapefacing/CMakeLists.txt",
+    "sha256": "2a719a7a7cea79b74db1d3268024bf9cf4226870a97d4908ff557c9bade44b15"
+  },
+  {
+    "path": "tests/shapefacing/shapefacing.cpp",
+    "sha256": "cd487440f678a51f9be35f0d3e1a9a2885c6f19da7b798d9cd1b5f9b2ddad65a"
+  },
+  {
+    "path": "tests/socketudp/CMakeLists.txt",
+    "sha256": "e35fed8a7f176c2057e318aacd9b10bbfcaebadd10f83d821a0ea38864da911e"
+  },
+  {
+    "path": "tests/socketudp/socketudp.cpp",
+    "sha256": "b1d1af06b98746da0787a87371154dac31f8acec7a6b4e666b06cfb979caa108"
+  },
+  {
+    "path": "tests/sosparity/CMakeLists.txt",
+    "sha256": "cedd2444e0e9de5d096882cdc5ec12ee2e8b94008f8236a92a5820f2ef496bbd"
+  },
+  {
+    "path": "tests/sosparity/sosgolden.h",
+    "sha256": "301da4e0726861cae41640d109cf37235dd7ea5cd4b9b26d653b7302c8b38e9e"
+  },
+  {
+    "path": "tests/sosparity/sosparity.cpp",
+    "sha256": "3c0c2962117e4e60d9a571339d74ac6ab7edd6004c4f90100f7abb2fe65e5335"
+  },
+  {
+    "path": "tests/soundini/CMakeLists.txt",
+    "sha256": "3c07434cee20f3b2a0bb510c4430fb11f3ee0c46de7ca85bf7ee861884534188"
+  },
+  {
+    "path": "tests/soundini/soundini.cpp",
+    "sha256": "8f864b5254f47be8d99f094b06d995e6413c71a9fb22218f7e9a7be203b209c1"
+  },
+  {
+    "path": "tests/spawner/CMakeLists.txt",
+    "sha256": "f1c264cd5648a18e118d082c907124991b1690b680f31967369e23f1b01f6672"
+  },
+  {
+    "path": "tests/spawner/spawncontract.cpp",
+    "sha256": "af65683c2fca03b98a7ac80972347462d9b43bc5b82f96a53caf1c8ea1b85983"
+  },
+  {
+    "path": "tests/spawnhouse/CMakeLists.txt",
+    "sha256": "42c3862aabf35acbe05464e369046878ed278cd5497134407fdfa70582aecd9d"
+  },
+  {
+    "path": "tests/spawnhouse/spawnhousetest.cpp",
+    "sha256": "52e7f7daf61c20f612c2a853e6509b43400129e17730a4966165062f2099c1d2"
+  },
+  {
+    "path": "tests/syncrec/CMakeLists.txt",
+    "sha256": "83a7ae2bce8c9ecdbfc676fcc49668c0b39d48b8ddd73a40aa77f565fff7a835"
+  },
+  {
+    "path": "tests/syncrec/syncrectest.cpp",
+    "sha256": "d9c69cca2a2b3fcc95219a80a6c793a1b6a0b7956e964cdd399ce632360e263d"
+  },
+  {
+    "path": "tests/tutorial/CMakeLists.txt",
+    "sha256": "2eb74f2291e4c5e745f6e885d4ab25337d296833b4abf551b165e35df8c48858"
+  },
+  {
+    "path": "tests/tutorial/tutorialcontract.cpp",
+    "sha256": "43024448b0c562bff8e5c5757c72f56ed01d9668d9880fe1eed93ce0ed69750f"
+  },
+  {
+    "path": "tests/unvqdec/CMakeLists.txt",
+    "sha256": "f3424ef1ccdb592f4e7d704321fc02edad760e17fa4c76c76e366d8db84b0df8"
+  },
+  {
+    "path": "tests/unvqdec/unvqgolden.h",
+    "sha256": "5b022d785fccfb754cf3b490e7f85d476a9eedb104a287972a1b6cb5fdcb7b90"
+  },
+  {
+    "path": "tests/unvqdec/unvqparity.cpp",
+    "sha256": "2250dba4aded0e2ee288f74d1ec4a6ef9173ccdae036f3164d5dcf03b36c4afc"
+  },
+  {
+    "path": "tests/unvqdelta/CMakeLists.txt",
+    "sha256": "0454765eddbe0aab98ade48e30f1f8444790753638ab12ae72a1cf399ab41e99"
+  },
+  {
+    "path": "tests/unvqdelta/unvqdelta.cpp",
+    "sha256": "4b0c06eb10b2f6dd6d696a1be6446b3cad9ff118159aff207bb99d0f96560c26"
+  },
+  {
+    "path": "tests/unvqdelta/unvqdeltagolden.h",
+    "sha256": "8b6695a152af87a4cf51c476e2089231de01182d6545465a96093541e38ef8cd"
+  },
+  {
+    "path": "tests/unvqdelta/unvqstream.h",
+    "sha256": "01614b5076bd53a63c533480c6d7b1d0f3530200fbfa478dafd6631b0cebd2ab"
+  },
+  {
+    "path": "tests/utf8/CMakeLists.txt",
+    "sha256": "995b45ee7bddfcf9674910e496f7970797cbb54244b60971ce0dc490e9a7383c"
+  },
+  {
+    "path": "tests/utf8/utf8contract.cpp",
+    "sha256": "dc68017c2e5ec0a0f29345e4a91342aa18fa1c4ba6d3ea2c33a716b41e672e49"
+  },
+  {
+    "path": "tests/voxeldraw/CMakeLists.txt",
+    "sha256": "3abf19613b8979e871df86827a0ea4998b78a770c0d6f4f10e8bd50e2b61977f"
+  },
+  {
+    "path": "tests/voxeldraw/voxeldraw.cpp",
+    "sha256": "c338b225151c111203816c4a3477299628d61b533f96cd590fd5aaf284deb441"
+  },
+  {
+    "path": "tests/voxeldraw/voxelgolden.h",
+    "sha256": "f4dec30037bea96b528d918cd46e895d44e25d457b79ccf6fca165f8e3c77a48"
+  },
+  {
+    "path": "tests/voxqueue/CMakeLists.txt",
+    "sha256": "267aeff09d40b821853cb8b33944b6fce06660d40b46d16aa10ed16e1ad53b18"
+  },
+  {
+    "path": "tests/voxqueue/voxqueue.cpp",
+    "sha256": "cfce89b6a1b25666a6b700d2db1c3654529860ae9e77f43f02fd1fc04c560c5f"
+  },
+  {
+    "path": "tests/zbufring/CMakeLists.txt",
+    "sha256": "64b1e08008a9a8f4243090382c8cfeaabe997bc1fb831e398f93e41b3f367edf"
+  },
+  {
+    "path": "tests/zbufring/zbufringtest.cpp",
+    "sha256": "7d2e695fb399d70b87b7115ee49f38448c22bdd8a298b3d76dfff6c2c0ec988a"
+  },
+  {
+    "path": "THIRD_PARTY_NOTICES.md",
+    "sha256": "7ae8dae5807461ab219a5d1c5c1a8529a51bc2f7a64debadcf14b788ff8fa6ea"
+  },
+  {
+    "path": "thirdparty/bx-clang-compat.h",
+    "sha256": "e7d3025f8eff709bcc1cc55363704e8cf86df569d90968e0610b92064670cfeb"
+  },
+  {
+    "path": "thirdparty/CMakeLists.txt",
+    "sha256": "325a8229b7fc10d7b20929c0c39b8bfdcbd2eedde00060969bada4ca384c2df1"
+  },
+  {
+    "path": "thirdparty/licenses/khronos-opengl.txt",
+    "sha256": "0668e53b4d50d81c46ca57e899a9fdc9dc2d4c6c90fa324d3909d68e56108e12"
+  },
+  {
+    "path": "thirdparty/licenses/khronos-vulkan-notice.txt",
+    "sha256": "78a0115610cc0821db9c14bbb326ef83a17be0299ee3dd9868036498517156ad"
+  },
+  {
+    "path": "thirdparty/licenses/lzo.txt",
+    "sha256": "0254640ab759ede3d12d830db26c4f70866956c7b869de3ecb742dda10a46586"
+  },
+  {
+    "path": "thirdparty/licenses/stb-vorbis.txt",
+    "sha256": "d838098e3ec26b3bb7ac53ae101ceab778955e71df9c7805e219dc1774b9e5be"
+  },
+  {
+    "path": "thirdparty/lzo/include/lzo/lzo1x.h",
+    "sha256": "010e47f9a1fb11611fec58ed71781e6129e2693448afc4dddcfd92110ac807f8"
+  },
+  {
+    "path": "thirdparty/lzo/include/lzo/lzoconf.h",
+    "sha256": "63bf0574a0df2fa703060282cc5cfa60d86e73d11b1a5f2faf261ffe6809f99d"
+  },
+  {
+    "path": "thirdparty/lzo/include/lzo/lzodefs.h",
+    "sha256": "7cdc24f7d8762f0908b30f4959442798427af8c01c6d925f5594114a45a2a89e"
+  },
+  {
+    "path": "thirdparty/lzo/src/config1x.h",
+    "sha256": "f91510626936f9e5b20da380344c7fd14f1a120a1a1a5a5792c7d08dca48c69c"
+  },
+  {
+    "path": "thirdparty/lzo/src/lzo1x_1.c",
+    "sha256": "53a99bb52cc11a13115ca61d525c777b2c38a1d594ed1d0f7ca09543f2b070dd"
+  },
+  {
+    "path": "thirdparty/lzo/src/lzo1x_d2.c",
+    "sha256": "079aa4603dac9990c4ccab07a0448aa020ac4cac083d46695d912c2a0335aec9"
+  },
+  {
+    "path": "thirdparty/lzo/src/lzo_conf.h",
+    "sha256": "117880ec4c6bd6cc598c64f611c6fb0daa826c6c5ad455f09c93792beafdd529"
+  },
+  {
+    "path": "thirdparty/lzo/src/lzo_dict.h",
+    "sha256": "c18d1e1d33d83e3cb9c80ca8036b2d7747ef35ddc2b84588084afa194403b2ef"
+  },
+  {
+    "path": "thirdparty/lzo/src/lzo_func.h",
+    "sha256": "d9ee51b6cb41669c07b883672137834a6a661c75c5835c188d9b7646cf1005ff"
+  },
+  {
+    "path": "thirdparty/lzo/src/lzo_init.c",
+    "sha256": "c71a876dc3de8b21167a29b8d7fa97305138315f1d42f9956f5561d8d2b626c8"
+  },
+  {
+    "path": "thirdparty/lzo/src/lzo_ptr.h",
+    "sha256": "f7a7918911a4ae091010f6733d0da0ca1c1231f28be2b0c61bc44a297c6b1abf"
+  },
+  {
+    "path": "thirdparty/lzo/src/lzo_supp.h",
+    "sha256": "07701c899346f1b8ac7f27ba12209114f93e8f15f6d617d0f2a0c7dcf28718b0"
+  },
+  {
+    "path": "thirdparty/miniaudio/CHANGES.md",
+    "sha256": "cf5626e8e48d6ac9b4730ed679431d4baaf7fc9ee1339b4a624503ba88bbdde4"
+  },
+  {
+    "path": "thirdparty/miniaudio/CMakeLists.txt",
+    "sha256": "f170c91e7fbb0c3a83c4b1b9b62d5c6b50f5d0a87219248b7c13ac57db9cf391"
+  },
+  {
+    "path": "thirdparty/miniaudio/CONTRIBUTING.md",
+    "sha256": "5e24934bb37f0baf082673c6477e5363196d0b1d355a80a0f8246684780ab597"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/custom_backend.c",
+    "sha256": "8a960e073c3c24bed67def94bb493cfccff25c0eda4f4d1cefaba0596c54e37c"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/custom_decoder.c",
+    "sha256": "f2e4e2425461fc0e93ab420c5b06b57f602df22e529b6cd99d4ca0a31fa184f8"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/custom_decoder_engine.c",
+    "sha256": "f9eb3c99fc65cb8b8b55fdd3c26fada86d63b1600b11e6480076b4fde1b46037"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/data_source_chaining.c",
+    "sha256": "d2e9cafb835977026a67da4449832fed65241657ffd752961efac0296856635c"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/duplex_effect.c",
+    "sha256": "30102e637869e289fbef31ab6d6830011dab8608170d74643adbe626babd348c"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/engine_advanced.c",
+    "sha256": "981943463acd388ca836a519e24c750091c8e8340852a80d1187eaddbafd9520"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/engine_effects.c",
+    "sha256": "1a0fe7ddb8ea1895a9c3b2fe16dcab1d09bae505982948d61ec2dc6620543ba4"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/engine_hello_world.c",
+    "sha256": "7b04a7c8e7ad94d3707570409e2f9698441eccdaed837e2c296298d9a4df0f58"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/engine_sdl.c",
+    "sha256": "544c03363fd2c5dc6945fafb21800cb3681f655b0eaa1e93e81dd30eb153c752"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/engine_steamaudio.c",
+    "sha256": "ff87da84826126a0110ddf1330ea450235ebfa014ad6bb3e765dd7e338ca3f87"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/hilo_interop.c",
+    "sha256": "e7990664e9c9248cd4605a103394047d289d8cffab336ad5e45a85e917579a9a"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/node_graph.c",
+    "sha256": "cd1c1e0c48f350968d7ae0cc5ad057039dad4c241fee1a415d89d6f1c5cd889f"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/resource_manager.c",
+    "sha256": "2d42aea3257db7992ecdbb232e3741c37cc03c55622e60bfe28c63cefe6786ad"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/resource_manager_advanced.c",
+    "sha256": "bfacf4a26646557f8a26d858acefa62a43a96d02a38326a164de28a57e7dacff"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/simple_capture.c",
+    "sha256": "645bb57a2853144e6981571eaed15b17addb7a45901a660f85c55e870f83a100"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/simple_duplex.c",
+    "sha256": "cceb007c495520cbe486f4805759965db496828b28ce99ca3cd7a022226fe07a"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/simple_enumeration.c",
+    "sha256": "6b4389ca811ec9dcf1b293d22f24627a6e23db05bb78440e44871a5d67003384"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/simple_loopback.c",
+    "sha256": "ba432bff2113ce89a630cacbe558d26833707f655a404f1d9bec6b7a4581ab45"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/simple_looping.c",
+    "sha256": "eb4ad519aa52404a5e33da92be27f7f7f8a4a417a3200e34abbd2b8820107bce"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/simple_mixing.c",
+    "sha256": "a8add3e5a7f2d0b72d2547e808274b106a93505fc80595f75036916fc3a3e8cd"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/simple_playback.c",
+    "sha256": "08d2ab03a29b397e537693a3c5153a42e205a1554ec07975464a50da40d2f972"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/simple_playback_sine.c",
+    "sha256": "fe36947e9c25e88b20df0b4609743890a102f4b8d8b981ba0c631cbf38a7c7ef"
+  },
+  {
+    "path": "thirdparty/miniaudio/examples/simple_spatialization.c",
+    "sha256": "65044ef9e07ccd695524402bea21127fdc67444c621f19140f131b9b00a51fc2"
+  },
+  {
+    "path": "thirdparty/miniaudio/external/fs/fs.c",
+    "sha256": "d5d8bfa2713e827f4fa3d6edb1ba13007f45fbc0d62c105a8ee371df9565c601"
+  },
+  {
+    "path": "thirdparty/miniaudio/external/fs/fs.h",
+    "sha256": "dcc2bd4f7b70197a4ef1064466e2aedfa983f19a4ef99b107170733f128a69d8"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/decoders/libopus/miniaudio_libopus.c",
+    "sha256": "d58586494c65a4604c7b3d2e0a78851a9ed4ec8a56b68b300aa423a96c9e16ac"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/decoders/libopus/miniaudio_libopus.h",
+    "sha256": "2d15bc4acb91a9775babe25527654f75ecc970ecdb05cdf2382a43d8e3eaed97"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/decoders/libvorbis/miniaudio_libvorbis.c",
+    "sha256": "06fd2349b8c01e0d41f88ded1125f4c4bca4cc8ec7fbc9e4e224ee33b4289b78"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/decoders/libvorbis/miniaudio_libvorbis.h",
+    "sha256": "ffbfdfa05994aa46330c0223f55114c9f3af88ebeb7a5fa6e18d0623b0b36aeb"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/miniaudio_libopus.h",
+    "sha256": "8df0f8f87e6a5e897dc297b3d47dcd2649d21165f1ab1f69af85612eb0433606"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/miniaudio_libvorbis.h",
+    "sha256": "2d6f43bdaf84ea4027e62ee1d90be6a5b7e17bea8baa149e627cdcbbc99f89b6"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/miniaudio_split/miniaudio.c",
+    "sha256": "721ea23c26f13bfb0e5bacd96bb9f40684de1b3b31456d0dc168a87eef18978f"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/miniaudio_split/miniaudio.h",
+    "sha256": "01d3ac6049132bdccc30bd467b7c1d030c090e8f30eb0ceb2da14bea0ba7143a"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/miniaudio_split/README.md",
+    "sha256": "3c8278b724e569eb6479a978112a189c617057758a14ec522c1f69a4942a088c"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/nodes/ma_channel_combiner_node/ma_channel_combiner_node.c",
+    "sha256": "d28663f1180532273d262263aae4117a62250043484dee1f9c997a25e97c0663"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/nodes/ma_channel_combiner_node/ma_channel_combiner_node.h",
+    "sha256": "19c88593baebb61dc59d2d9bb65693b1e9046fa55d48ab0c67115637f0631a33"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/nodes/ma_channel_combiner_node/ma_channel_combiner_node_example.c",
+    "sha256": "b8cdf92a64c7edd3195da49b6437421951a323fae7a12bc5a787419f725b34b1"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/nodes/ma_channel_separator_node/ma_channel_separator_node.c",
+    "sha256": "7e715fa202773534f8cc88a55fafee2e4ee7a65ba81d58e2c7612abb94a4cd44"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/nodes/ma_channel_separator_node/ma_channel_separator_node.h",
+    "sha256": "19d410468a6ed3b07ef67e8e560e57747242300a7ad09e42b7c67d8d50d4ce3b"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/nodes/ma_channel_separator_node/ma_channel_separator_node_example.c",
+    "sha256": "bb2f0ebec72e1db455d9aa3d678b086cea3315f9ae1a79cf30701164e702ca85"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/nodes/ma_ltrim_node/ma_ltrim_node.c",
+    "sha256": "132c9b5387336c37e6cb0ba94657cfc8120aa4ba45e3b409667707cef305cea1"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/nodes/ma_ltrim_node/ma_ltrim_node.h",
+    "sha256": "a7210ee00e6c7eeb517fcf4b86d72d0c11582ca3c99a904a2c11c31c9814ee28"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/nodes/ma_ltrim_node/ma_ltrim_node_example.c",
+    "sha256": "9edf2566ee96530a5a9bd8258098f53d2abc3a20a2d9de0efc977dbc69362505"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/nodes/ma_reverb_node/ma_reverb_node.c",
+    "sha256": "aa0d4198c1bc616bec8cba0c996ab87bbd187d480b26c16626485a9be558668b"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/nodes/ma_reverb_node/ma_reverb_node.h",
+    "sha256": "da13fa10252117c0e818d3b5f98a0346b4e84347049d0eebdffa2b31c6c824fb"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/nodes/ma_reverb_node/ma_reverb_node_example.c",
+    "sha256": "8a90038bcb8bb5d160c7d9f871bf346ef459ce255f45a79c1d56221c43244287"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/nodes/ma_reverb_node/verblib.h",
+    "sha256": "486ba61d414ab1bbb32060c05228a8563ad953e4b548e5b593e145cc126faf8a"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/nodes/ma_vocoder_node/ma_vocoder_node.c",
+    "sha256": "efbf01e8d95c910232d85e172a7fb4eb2f9e20f1bea304c67d148dfb0dee62c3"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/nodes/ma_vocoder_node/ma_vocoder_node.h",
+    "sha256": "9c7e575cccad050a2814a6e8019b3a54164fafe56a6687d2d20c3935a76dc52b"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/nodes/ma_vocoder_node/ma_vocoder_node_example.c",
+    "sha256": "a470b7b8f2cf5730bc3d8d2fd7b29f4ecded37b58f46b39750d3e9c972ab9bb3"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/nodes/ma_vocoder_node/voclib.h",
+    "sha256": "a8745e7481ade89374fab060f101d6859cc5fe0f0c86909842b4fa48d6f57ee3"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/osaudio/osaudio.h",
+    "sha256": "eb32f833f328af97f4613e968b7a5749b57098e752938d09181465ee57716e2c"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/osaudio/osaudio_dos_soundblaster.c",
+    "sha256": "b2c9e80d485b16d9d52838611e0051d3b78389c8422a0bade29514ed7711122d"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/osaudio/osaudio_miniaudio.c",
+    "sha256": "e4e67c6e51509a342d2b1e658d3c40e33542c7c4dbc3526d9d3d9ef3a29f0825"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/osaudio/README.md",
+    "sha256": "8308e212c8ae08949a477cd3385de7acfd90256dcb06ec029475234b9b66db84"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/osaudio/tests/osaudio_deviceio.c",
+    "sha256": "12c179ce0dc98aeea114841e73c7a70ddbf513490f3767914a048e465aed1e51"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/osaudio/tests/osaudio_sine.c",
+    "sha256": "a6aea1ad7bd9769b4a95c3ac90def42578e1ad9e6b651aea524c4c800d6357da"
+  },
+  {
+    "path": "thirdparty/miniaudio/extras/stb_vorbis.c",
+    "sha256": "4c7cb2ff1f7011e9d67950446b7eb9ca044f2e464d76bfbb0b84dd2e23e65636"
+  },
+  {
+    "path": "thirdparty/miniaudio/miniaudio.c",
+    "sha256": "ab1984bb9804ffd7b0303813595d0b345a8a86c34da1daffc353a14b34102a65"
+  },
+  {
+    "path": "thirdparty/miniaudio/miniaudio.h",
+    "sha256": "ac7af4de748b7e26b777f37e01cee313a308a7296a3eb080e2906b320cc55c89"
+  },
+  {
+    "path": "thirdparty/miniaudio/README.md",
+    "sha256": "3189aa9039ba073fab747948435e0fa5e279a32384c311ac87e9ff970eef037e"
+  },
+  {
+    "path": "thirdparty/miniaudio/research/README.txt",
+    "sha256": "1e211f53deb7148796b6bf253cf2beb40fbae8daa053463bf9b5937852503b54"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/_build/README.md",
+    "sha256": "f55a2ba4d2c14df5394c6af0b9843596b5214e573eeb82140e45e4e9aa12c758"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/android/MiniaudioTester/app/src/main/cpp/CMakeLists.txt",
+    "sha256": "75303c9fcf1e968e1b99fe7a7b31a4bd5a05ddcdb85cb0d2cc47a085e404249d"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/android/MiniaudioTester/app/src/main/cpp/native-lib.cpp",
+    "sha256": "c80b0c801321b05c93b751b1c1ad64f09f3cdacb236586bee4f6cc8bb69d1b60"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/common/common.c",
+    "sha256": "5f0f9b7bc656d6b607edc9988190f82bb6191e3c284b1e7da5d3ee5102491610"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/conversion/conversion.c",
+    "sha256": "ea5a83b5dffaa9aa89f3e5f3bcea9d04e22013d98705f52a5361842d0b33bbd1"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/cpp/cpp.cpp",
+    "sha256": "2fb92115af80d24e59c4d32edec9dffac45de0230abe9fa01a5f520dcb972b64"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/debugging/debugging.cpp",
+    "sha256": "befef8833db463373c84d703c341531b532e5d697793c9a241ffa31a113ae35f"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/deviceio/deviceio.c",
+    "sha256": "ffd159fa71068879d3e76ad5502f45b1124b287c78bf76a2c90104d2b982a803"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/emscripten/emscripten.c",
+    "sha256": "ea7dc0fe37c15edc10a0b571b772db57d08749cf1e35d4f6765dd2fc33bcadb9"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/filtering/filtering.c",
+    "sha256": "850a6907d1d2fd651022f2de46646b893327a4189237d1ab23fc97963e82cf97"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/filtering/filtering_bpf.c",
+    "sha256": "1294f32ab7c511d844650f7f8b2008f9c68f991ba1a32ab4bbaa9bd074637027"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/filtering/filtering_dithering.c",
+    "sha256": "2364c9adad95529d168fb0ad89efd9e614ef2ef8a2c2f9079467d33b1bc860ea"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/filtering/filtering_hishelf.c",
+    "sha256": "84a9d75f08798121b56d0938d8bae6cb11bde363f8409bd40815c3a944a3363c"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/filtering/filtering_hpf.c",
+    "sha256": "8e98d301905e55e5b4721192830e75d991af06feaf3e4f3783cb549b10ecf54d"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/filtering/filtering_loshelf.c",
+    "sha256": "703e435e215521b7ddb22eb22ec1975434dac732f32e5298fdb231ab6ca37c2b"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/filtering/filtering_lpf.c",
+    "sha256": "d3a22a736bcb342969656b440d11887cc46a6487c18bc05d1ef0ac7f0b07526f"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/filtering/filtering_notch.c",
+    "sha256": "c848a2c5fe0b1be1600dc64faaaa7de69a0c596bbf0f9d520723ce0f7f3a5409"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/filtering/filtering_peak.c",
+    "sha256": "b853e164b73a493bd73c6cb3d27a0360ad13af4080cb78d185666ef7e7f7a834"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/generation/generation.c",
+    "sha256": "ca7da8ba71ac16fc979eb61f6804cc79f2eb69a82c343a7cd04620bec3187641"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/generation/generation_noise.c",
+    "sha256": "93b1c8f5a15c6fb5e3c9b2374e4aa81d9c38b1718ff842285ae3a31a286c3d92"
+  },
+  {
+    "path": "thirdparty/miniaudio/tests/generation/generation_waveform.c",
+    "sha256": "a17ab955a851cb562a611613b2f81fe8c82b671ac0857e99648cd424cf670276"
+  },
+  {
+    "path": "thirdparty/miniaudio/tools/audioconverter/audioconverter.c",
+    "sha256": "aacf58012930d440ee95c417f846fd446880d51b8c39aaa5f85560513ba9a18c"
+  },
+  {
+    "path": "thirdparty/miniaudio/tools/madoc/madoc.c",
+    "sha256": "5a9ea96ff493e8dcebf2fde31c682c06acbd3655cd8603988093a8567cf5e3a7"
+  },
+  {
+    "path": "thirdparty/miniaudio-impl.c",
+    "sha256": "322176387abcec037e08a86cf0c570827774f0f4d2902ac8778bddb962ac7352"
+  },
+  {
+    "path": "WIP.md",
+    "sha256": "6d796385fa24e5b6498bfa50755f66bc647940aab8b52d19c54735a0e17e1970"
+  }
+]

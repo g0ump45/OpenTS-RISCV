@@ -1,0 +1,17 @@
+Get:1 https://ports.ubuntu.com/ubuntu-ports noble InRelease [256 kB]
+Get:2 https://ports.ubuntu.com/ubuntu-ports noble-updates InRelease [126 kB]
+Get:3 https://ports.ubuntu.com/ubuntu-ports noble-security InRelease [126 kB]
+Get:4 https://ports.ubuntu.com/ubuntu-ports noble/main riscv64 Packages [1318 kB]
+Get:5 https://ports.ubuntu.com/ubuntu-ports noble/main riscv64 Components [458 kB]
+Get:6 https://ports.ubuntu.com/ubuntu-ports noble/universe riscv64 Packages [14.3 MB]
+Get:7 https://ports.ubuntu.com/ubuntu-ports noble/universe riscv64 Components [3415 kB]
+Get:8 https://ports.ubuntu.com/ubuntu-ports noble-updates/main riscv64 Packages [741 kB]
+Get:9 https://ports.ubuntu.com/ubuntu-ports noble-updates/main riscv64 Components [178 kB]
+Get:10 https://ports.ubuntu.com/ubuntu-ports noble-updates/universe riscv64 Packages [1299 kB]
+Get:11 https://ports.ubuntu.com/ubuntu-ports noble-updates/universe riscv64 Components [332 kB]
+Get:12 https://ports.ubuntu.com/ubuntu-ports noble-security/main riscv64 Packages [513 kB]
+Get:13 https://ports.ubuntu.com/ubuntu-ports noble-security/main riscv64 Components [43.4 kB]
+Get:14 https://ports.ubuntu.com/ubuntu-ports noble-security/universe riscv64 Packages [955 kB]
+Get:15 https://ports.ubuntu.com/ubuntu-ports noble-security/universe riscv64 Components [76.2 kB]
+Fetched 508 kB in 7s (74.1 kB/s)
+Reading package lists...

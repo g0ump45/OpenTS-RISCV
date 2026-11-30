@@ -1,0 +1,15 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+clang-18 is already the newest version (1:18.1.3-1).
+lld-18 is already the newest version (1:18.1.3-1).
+libllvm18 is already the newest version (1:18.1.3-1).
+libclang1-18 is already the newest version (1:18.1.3-1).
+libclang-cpp18 is already the newest version (1:18.1.3-1).
+gcc-riscv64-linux-gnu is already the newest version (4:13.2.0-7ubuntu1).
+g++-riscv64-linux-gnu is already the newest version (4:13.2.0-7ubuntu1).
+cmake is already the newest version (3.28.3-1build7).
+ninja-build is already the newest version (1.11.1-2).
+pkg-config is already the newest version (1.8.1-2build1).
+qemu-user is already the newest version (1:8.2.2+ds-0ubuntu1.16).
+0 upgraded, 0 newly installed, 0 to remove and 103 not upgraded.

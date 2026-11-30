@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+set -euo pipefail
+port_dir=$(cd -- "$(dirname -- "$0")" && pwd)
+game_dir="$port_dir/opents-riscv"
+save_dir="${OPENTS_USER_DIR:-/userdata/saves/opents-riscv}"
+mkdir -p "$save_dir/logs"
+log="$save_dir/logs/startup-$(date +%Y%m%d-%H%M%S)-$$.log"
+exec >"$log" 2>&1
+trap 'status=$?; printf "Launcher exit status: %s\n" "$status"' EXIT
+printf 'OpenTS-RISCV experimental startup %s\n' "$(date -Iseconds)"
+printf 'Architecture: %s\n' "$(uname -m)"
+getconf GNU_LIBC_VERSION || true
+[[ ! -r /usr/share/batocera/batocera.version ]] || cat /usr/share/batocera/batocera.version
+for variable in SDL_VIDEODRIVER SDL_RENDER_DRIVER SDL_AUDIODRIVER DISPLAY WAYLAND_DISPLAY XDG_RUNTIME_DIR OPENTS_LAYOUT; do
+    printf '%s=%s\n' "$variable" "${!variable-}"
+done
+if [[ $(uname -m) != riscv64 ]]; then
+    echo 'This package requires riscv64 Linux.'; exit 2
+fi
+if [[ ${OPENTS_DIAGNOSTICS_ONLY:-0} == 1 ]]; then
+    for tool in batocera-resolution; do
+        command -v "$tool" >/dev/null && "$tool" currentResolution || true
+    done
+    [[ ! -r /proc/asound/cards ]] || cat /proc/asound/cards
+    echo 'Diagnostics complete; engine not started.'; exit 0
+fi
+[[ -x "$game_dir/Game" ]] || { echo 'RISC-V Game binary missing or not executable.'; exit 3; }
+shopt -s nullglob nocaseglob
+archives=("$game_dir"/data/[t]ibsun.mix)
+(( ${#archives[@]} )) || { echo 'Place your Tiberian Sun data in opents-riscv/data with TIBSUN.MIX at its top level.'; exit 4; }
+[[ ! -d "$game_dir/lib" ]] || export LD_LIBRARY_PATH="$game_dir/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+cd "$save_dir"
+set +e
+"$game_dir/Game" "-DATADIR=$game_dir/data" "-USERDIR=$save_dir"
+status=$?
+set -e
+echo "Game exit status: $status"
+exit "$status"
