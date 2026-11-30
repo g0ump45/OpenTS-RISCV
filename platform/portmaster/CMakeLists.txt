@@ -20,3 +20,7 @@ target_compile_features(opents-display-test PRIVATE c_std_11)
 add_executable(opents-ui-presentation-test EXCLUDE_FROM_ALL ui_presentation_test.c)
 target_link_libraries(opents-ui-presentation-test PRIVATE opents_handheld_video)
 target_compile_features(opents-ui-presentation-test PRIVATE c_std_11)
+
+add_executable(opents-riscv-portability-test EXCLUDE_FROM_ALL "${CMAKE_SOURCE_DIR}/tests/riscv-portability.c")
+target_link_libraries(opents-riscv-portability-test PRIVATE miniaudio lzo ${CMAKE_DL_LIBS} m pthread)
+target_compile_features(opents-riscv-portability-test PRIVATE c_std_11)

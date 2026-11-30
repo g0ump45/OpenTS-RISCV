@@ -1,0 +1,4 @@
+[0/2] Re-checking globbed directories...
+[1/3] Stamping the build identity
+[2/3] Building C object portmaster/CMakeFiles/opents-riscv-portability-test.dir/__/__/tests/riscv-portability.c.o
+[3/3] Linking C executable portmaster/opents-riscv-portability-test

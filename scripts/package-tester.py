@@ -21,6 +21,8 @@ with zipfile.ZipFile(path, 'w', zipfile.ZIP_DEFLATED) as z:
     add(root/'packaging/OpenTS-RISCV.sh', 'OpenTS-RISCV.sh', True)
     add(binary, 'opents-riscv/Game', True)
     add(root/'TESTER.md', 'README.md')
+    add(root/'evidence/BUILD-INFO.txt', 'opents-riscv/BUILD-INFO.txt')
+    add(root/'provenance/riscv-source-manifest.json', 'opents-riscv/riscv-source-manifest.json')
     for name in ('LICENSE.md','THIRD_PARTY_NOTICES.md'):
         add(root/name, 'opents-riscv/'+name)
     for p in (root/'thirdparty').rglob('*'):

@@ -1,0 +1,1 @@
+PASS riscv64: 64-bit pointers, aligned/unaligned LZO save-block roundtrip and miniaudio PCM WAV decode

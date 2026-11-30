@@ -1,0 +1,1 @@
+PASS launcher: architecture, diagnostics, missing engine/data, quoted paths, exit status and existing-save preservation

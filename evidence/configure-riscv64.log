@@ -10,4 +10,14 @@
 -- Check for working CXX compiler: /usr/bin/clang++-18 - skipped
 -- Detecting CXX compile features
 -- Detecting CXX compile features - done
--- OpenTS: build stamp 0.2.0 (riscv64) on unknown
+-- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1") 
+-- Checking for module 'sdl2'
+--   Found sdl2, version 2.30.0
+-- OpenTS: Creating 'OpenTS' executable...
+-- OpenTS: Creating 'VQALib' library...
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done (42.7s)
+-- Generating done (0.5s)
+-- Build files have been written to: /opt/opents-riscv-20261130/source/build-riscv64

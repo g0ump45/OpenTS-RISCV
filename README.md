@@ -8,7 +8,7 @@ The port reuses the SDL2 controller mappings, analog cursor, keyboard/mouse hand
 
 ## Build
 
-Use Linux with CMake >=3.23, Ninja, Clang 18, LLD, the riscv64-linux-gnu GCC 13 cross-toolchain, pkg-config and QEMU user emulation. Supply a RISC-V sysroot containing libc development files, libstdc++ and SDL2 development files:
+Use Linux with CMake >=3.24, Ninja, Clang 18, LLD, the riscv64-linux-gnu GCC 13 cross-toolchain, pkg-config and QEMU user emulation. Supply a RISC-V sysroot containing libc development files, libstdc++ and SDL2 development files:
 
 ```sh
 export OPENTS_RISCV_SYSROOT=/absolute/path/to/sysroot
@@ -20,3 +20,5 @@ python3 scripts/package-tester.py
 The initial development sysroot uses official Ubuntu 24.04 riscv64 packages. This is a cross-build and emulation baseline, not proof of compatibility with a particular Batocera image. A matching Batocera SDK and tester image/version are needed to validate the final runtime ABI. The target is RV64GC / LP64D; no vector extension is required.
 
 See `TESTER.md` for installation and diagnostic logs. No game assets, saved games, credentials or existing binaries are imported. The source retains its GPL-3.0-or-later license and applicable additional terms; dependency notices are included.
+
+For the prepared Ubuntu 24.04 WSL environment, `bash scripts/bootstrap-ubuntu24.sh` obtains official packages, then `bash scripts/run-wsl-build.sh` builds in a separate `/opt/opents-riscv-20261130` workspace and copies binaries and evidence back. The bootstrap installs host build tools; it does not modify the Android or ARM64 distributions.

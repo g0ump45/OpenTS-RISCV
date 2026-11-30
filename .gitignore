@@ -21,3 +21,5 @@
 *.pem
 *.key
 __pycache__/
+/evidence/*apt*.log
+/evidence/host-tools-install.log

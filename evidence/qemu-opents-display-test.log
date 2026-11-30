@@ -1,0 +1,31 @@
+INFO: OpenTS display-test 20261129-ui1 SDL=2.30.0 driver=dummy requested=640x480
+INFO: OpenTS renderer=software flags=0xd display=0 bounds=0,0 1024x768 initial drawable=1024x768
+INFO: OpenTS requested layout=auto frame=640x480
+INFO: OpenTS display update: window=1024x768 drawable=1024x768 viewport=0,0 1024x768 frame=640x480 dest=0,0 1024x768 flags=0x3625
+INFO: OpenTS display update: window=640x480 drawable=640x480 viewport=0,0 640x480 frame=640x480 dest=0,0 640x480 flags=0x2624
+INFO: OpenTS display update: window=1920x1080 drawable=1920x1080 viewport=0,0 1920x1080 frame=640x480 dest=240,0 1440x1080 flags=0x2624
+INFO: OpenTS display update: window=1280x800 drawable=1280x800 viewport=0,0 1280x800 frame=640x480 dest=107,0 1066x800 flags=0x2624
+INFO: OpenTS display update: window=480x800 drawable=480x800 viewport=0,0 480x800 frame=640x480 dest=0,220 480x360 flags=0x2624
+INFO: OpenTS display update: window=2560x1440 drawable=2560x1440 viewport=0,0 2560x1440 frame=640x480 dest=320,0 1920x1440 flags=0x2624
+INFO: OpenTS display update: window=640x480 drawable=640x480 viewport=0,0 640x480 frame=640x480 dest=0,0 640x480 flags=0x2624
+INFO: OpenTS display update: window=960x540 drawable=1920x1080 viewport=0,0 1920x1080 frame=640x480 dest=240,0 1440x1080 flags=0x604
+INFO: OpenTS display-test 20261129-ui1 SDL=2.30.0 driver=dummy requested=1280x720
+INFO: OpenTS renderer=software flags=0xd display=0 bounds=0,0 1024x768 initial drawable=1024x768
+INFO: OpenTS requested layout=custom frame=1280x720
+INFO: OpenTS display update: window=1024x768 drawable=1024x768 viewport=0,0 1024x768 frame=1280x720 dest=0,96 1024x576 flags=0x3625
+INFO: OpenTS display-test 20261129-ui1 SDL=2.30.0 driver=dummy requested=1280x720
+INFO: OpenTS renderer=software flags=0xd display=0 bounds=0,0 1024x768 initial drawable=1024x768
+INFO: OpenTS requested layout=safe frame=640x480
+INFO: OpenTS display update: window=1024x768 drawable=1024x768 viewport=0,0 1024x768 frame=640x480 dest=0,0 1024x768 flags=0x3625
+INFO: OpenTS display-test 20261129-ui1 SDL=2.30.0 driver=dummy requested=640x480
+INFO: OpenTS renderer=software flags=0xd display=0 bounds=0,0 1024x768 initial drawable=1024x768
+INFO: OpenTS requested layout=native frame=640x480
+INFO: OpenTS display update: window=1024x768 drawable=1024x768 viewport=0,0 1024x768 frame=1024x768 dest=0,0 1024x768 flags=0x3625
+PASS 640x480 destination=0,0 640x480
+PASS 1920x1080 destination=240,0 1440x1080
+PASS 1280x800 destination=107,0 1066x800
+PASS 480x800 destination=0,220 480x360
+PASS 2560x1440 destination=320,0 1920x1440
+PASS 640x480 destination=0,0 640x480
+PASS simulated 2x drawable input and letterbox rejection
+PASS custom layout, safe recovery override and native layout
