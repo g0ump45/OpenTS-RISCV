@@ -21,4 +21,6 @@ The initial development sysroot uses official Ubuntu 24.04 riscv64 packages. Thi
 
 See `TESTER.md` for installation and diagnostic logs. No game assets, saved games, credentials or existing binaries are imported. The source retains its GPL-3.0-or-later license and applicable additional terms; dependency notices are included.
 
+Actual build and test results are recorded in `evidence/REPORT.md`. This first executable requires GLIBC 2.38 and GLIBCXX 3.4.31; compatibility with the tester's Batocera version remains pending.
+
 For the prepared Ubuntu 24.04 WSL environment, `bash scripts/bootstrap-ubuntu24.sh` obtains official packages, then `bash scripts/run-wsl-build.sh` builds in a separate `/opt/opents-riscv-20261130` workspace and copies binaries and evidence back. The bootstrap installs host build tools; it does not modify the Android or ARM64 distributions.

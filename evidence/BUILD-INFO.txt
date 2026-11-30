@@ -3,7 +3,7 @@ Target: riscv64 Linux RV64GC / LP64D; VisionFive 2 / JH7110 hardware validation 
 Compiler: Clang 18.1.3, GCC 13 cross C++ library, Ubuntu 24.04 RISC-V development sysroot
 Engine save/version stamp: 0.2.0
 Game SHA256: cb839f14a9fcdfdd80abcd00945c8ce27598669a7d7cc420655c8577386caa06
-RISC-V source manifest SHA256: b96e04eb904f1d2a04846aeb5bd969ffb9e9c77efea9323439f76cafd11b5275
+RISC-V source manifest SHA256: 7c4d8daf05fa9af75b36dcdf6f3605668b9d8a5c09db42314d280714edfb1915
 Highest required GLIBC: 2.38
 Highest required GLIBCXX: 3.4.31
 No game data, user saves or credentials included.

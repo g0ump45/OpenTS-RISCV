@@ -10,4 +10,4 @@ Run the launcher from Ports. Return the new file under `/userdata/saves/opents-r
 
 For a renderer comparison, launch once with `SDL_RENDER_DRIVER=software`. Set `OPENTS_DIAGNOSTICS_ONLY=1` to gather startup information without running the engine. Neither option changes global Batocera settings.
 
-The development runtime is Ubuntu RISC-V, not a Batocera SDK. The package does not replace Batocera's system libraries or bundle its own libc. If startup reports missing libraries or GLIBC/GLIBCXX versions, return that log: a rebuild against the matching Batocera SDK is needed. QEMU cannot establish compatibility with the board's GPU, physical controllers or audio device.
+The development runtime is Ubuntu RISC-V, not a Batocera SDK. This executable requires GLIBC 2.38 and GLIBCXX 3.4.31, as well as SDL2. The package does not replace Batocera's system libraries or bundle its own libc. If startup reports missing libraries or GLIBC/GLIBCXX versions, return that log: a rebuild against the matching Batocera SDK is needed. QEMU cannot establish compatibility with the board's GPU, physical controllers or audio device.

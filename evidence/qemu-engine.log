@@ -1,0 +1,322 @@
+MillisecondTimerClass low = 1000, high = 0
+OpenTS-RISCV experimental 20261130: startup
+[GameDirs] User directory is /opt/opents-riscv-20261130/source/.local/qemu-skirmish/user/.
+[GameDirs] Data directory is /opt/opents-riscv-20261130/private-data/.
+[GameDirs] Searching /opt/opents-riscv-20261130/private-data/INI/.
+[GameDirs] Searching /opt/opents-riscv-20261130/private-data/MIX/.
+[GameDirs] Searching /opt/opents-riscv-20261130/private-data/Maps/.
+INFO: OpenTS display-test 20261129-ui1 SDL=2.30.0 driver=dummy requested=640x480
+INFO: OpenTS renderer=software flags=0xd display=0 bounds=0,0 1024x768 initial drawable=1024x768
+INFO: OpenTS requested layout=auto frame=640x480
+INFO: OpenTS display update: window=1024x768 drawable=1024x768 viewport=0,0 1024x768 frame=640x480 dest=0,0 1024x768 flags=0x3625
+PortMaster: no SDL game controller detected (0 joystick devices).
+Allocating new surfaces
+CompositeSurface (472x480)
+TileSurface (472x480)
+SidebarSurface (168x480)
+HiddenSurface (640x480)
+AlternateSurface (640x480)
+Calc_Confining_Rect(0,0,640,480)
+Audio: RDP Sink, 48000 Hz, 4 x 1080 frames
+Init Game
+Init Encryption Keys.
+Init_Keys - declarations
+Init_Keys - Load
+Init_Keys - Init fast key
+Bootstrap.....[MIX] registered /opt/opents-riscv-20261130/private-data/PATCH.MIX count=3 size=606704 data=132
+ PATCH.MIX[MIX] registered /opt/opents-riscv-20261130/private-data/EXPAND03.MIX count=42 size=466083963 data=514
+ EXPAND03.MIX[MIX] registered /opt/opents-riscv-20261130/private-data/EXPAND02.MIX count=3 size=88146214 data=46
+ EXPAND02.MIX[MIX] registered /opt/opents-riscv-20261130/private-data/EXPAND01.MIX count=50 size=36972304 data=692
+ EXPAND01.MIX[MIX] registered ECACHE01.MIX count=47 size=2228544 data=17401000
+ ECACHE01.MIX[MIX] registered /opt/opents-riscv-20261130/private-data/TIBSUN.MIX count=17 size=75094416 data=300
+ TIBSUN.MIX (android early cache) TIBSUN.MIX cached CACHE.MIX[MIX] registered CACHE.MIX count=26 size=168752 data=404
+ CACHE.MIX[MIX] registered LOCAL.MIX count=317 size=18040816 data=3900
+ LOCAL.MIXWWFontClass: 219 glyphs, 16x16 cell, code page 437 order
+WWFontClass: 255 glyphs, 6x9 cell, Windows-1252 order
+WWFontClass: 255 glyphs, 10x10 cell, Windows-1252 order
+WWFontClass: 255 glyphs, 8x8 cell, Windows-1252 order
+WWFontClass: 255 glyphs, 10x11 cell, Windows-1252 order
+WWFontClass: 255 glyphs, 16x16 cell, Windows-1252 order
+ WAYPOINT.PAL done
+ Bootstrap complete
+ ...OK
+Init Mouse
+Init Secondary Mixfiles.....[MIX] registered CONQUER.MIX count=307 size=5696288 data=3780
+ CONQUER.MIX MAPS01.MIX[MIX] registered /opt/opents-riscv-20261130/private-data/MAPS01.MIX count=21 size=3667888 data=348
+ MAPS02.MIX[MIX] registered /opt/opents-riscv-20261130/private-data/MAPS02.MIX count=20 size=3503408 data=332
+ maps03.mix[MIX] registered /opt/opents-riscv-20261130/private-data/maps03.mix count=18 size=3713824 data=308
+[MIX] registered /opt/opents-riscv-20261130/private-data/MULTI.MIX count=39 size=11959744 data=564
+ MULTI.MIX[MIX] registered SOUNDS01.MIX count=72 size=989120 data=28230912
+ SOUNDS01.MIX[MIX] registered SOUNDS.MIX count=275 size=3220720 data=3396
+ SOUNDS.MIX[MIX] registered /opt/opents-riscv-20261130/private-data/SCORES.MIX count=20 size=51331936 data=332
+ SCORES.MIX[MIX] registered /opt/opents-riscv-20261130/private-data/SCORES01.MIX count=8 size=20079392 data=188
+ SCORES01.MIX MOVIES01.MIX[MIX] registered /opt/opents-riscv-20261130/private-data/MOVIES01.MIX count=41 size=489980368 data=588
+ MOVIES02.MIX[MIX] registered /opt/opents-riscv-20261130/private-data/MOVIES02.MIX count=36 size=490655856 data=524
+ movies03.mix[MIX] registered /opt/opents-riscv-20261130/private-data/movies03.mix count=23 size=462369296 data=372
+ ...OK
+Init Campaigns
+=== Init_Campaigns ===
+BattleFile: BATTLE.INI
+BattleExpansionFile: BATTLEFS.INI
+BATTLE.INI available: 1
+BATTLEFS.INI available: 1
+Battle default BATTLE.INI available=1 loaded=1 sections=2
+Battle expansion BATTLEFS.INI available=1 loaded=1 sections=2
+Campaign count after initialization: 4
+Init Heaps
+Init Threads
+Reading Game Settings
+--------- Loading SUN.INI settings ---------------
+GameSpeed = 3
+Difficulty = 1
+ScrollMethod = 0
+ScrollRate = 3
+AutoScroll is ON
+DetailLevel = 2
+SideBar on RIGHT
+Sidebar Text is ON
+Sidebar Sorting is ON
+ActionLines are ON
+ToolTips are ON
+TextBackgroundColor = 12
+AutoSaveInterval = 10800
+Resolution = 640 X 480
+StretchMovies is OFF
+ScaleMode is 2, IntegerScaling is OFF
+SoundVolume = 0.700000
+VoiceVolume = 1.000000
+ScoreVolume = 0.500000
+ScoreRepeat is OFF
+ScoreShuffle is OFF
+Emulated sound card latency default = 9
+--------- Complete -------------------------------
+Init Anim System
+[MIX] registered /opt/opents-riscv-20261130/private-data/GMENU.MIX count=52 size=3910736 data=716
+Init Color Remap Tables
+Creating TacticalMap
+Init Bulk Data
+RadarClass::One_Time()
+Set_View_Dimensions(0,16,472,464)
+Deleting ZBuffer
+Allocating ZBuffer (472x464)
+Deleting ABuffer
+Allocating ABuffer (472x464)
+MessageListClass::Init(Width: 464)
+MessageListClass::Set_Width(464)
+Set_View_Dimensions(exit)
+Checking available disk space
+GetDiskFreeSpaceEx failed with error code 0 - Success
+Session one time init. UniqueID is 56fd3413
+Reading UI.INI
+UI.INI not found, using the defaults.
+Reading SOUND.INI
+ Loaded SOUND.INI
+ Loaded SOUND01.INI
+Init Rules
+Theater 0: TEMPERATE
+Theater 1: SNOW
+Processing sides.
+Side 0: GDI 
+  GDI
+Side 1: Nod 
+  Nod
+Side 2: Civilian 
+  Neutral
+Side 3: Mutant 
+  Special
+Nod: Side=GDI ignored; [Sides] places it under Nod.
+Reading THEME.INI
+ Loaded THEME.INI
+ Loaded THEME01.INI
+Init random number
+Seed is 001a2017
+Init Commands
+Game Init Completed.
+Theme::PlaySong(30) - Repeating
+Processing sides.
+Side 0: GDI 
+  GDI
+Side 1: Nod 
+  Nod
+Side 2: Civilian 
+  Neutral
+Side 3: Mutant 
+  Special
+Nod: Side=GDI ignored; [Sides] places it under Nod.
+[Spawner] Launching G_CANYON.MAP with session identity 307c1162.
+Theme::Stop(30) - Fading
+Init random number
+Seed is 000006c1
+About to load a 1 player game.
+
+----- Starting scnenario: G_CANYON.MAP -----
+Player Count: 1
+Reading scenario: G_CANYON.MAP
+Scen->IsRandom = false
+Loading screen LOAD480D.PCX
+Read_Scenario_INI - Filename is G_CANYON.MAP
+Load_Scenario_File - G_CANYON.MAP read from the file (335032 bytes)
+Clearing old scenario
+Map.Init_Clear()
+Logic.Init()
+CurrentObjects.Clear()
+Scen->Clear_All_Waypoints()
+Init_Campaigns()
+=== Init_Campaigns ===
+BattleFile: BATTLE.INI
+BattleExpansionFile: BATTLEFS.INI
+BATTLE.INI available: 1
+BATTLEFS.INI available: 1
+Battle default BATTLE.INI available=1 loaded=1 sections=2
+Battle expansion BATTLEFS.INI available=1 loaded=1 sections=2
+Campaign count after initialization: 4
+Creating new tactical map
+Initializing Theater
+Init theater TEMPERATE
+[MIX] registered TEMPERAT.MIX count=254 size=2071024 data=13241478
+[MIX] registered TEM.MIX count=3 size=7680 data=46
+[MIX] registered ISOTEMP.MIX count=1221 size=9133088 data=4105306
+ Android theater palette ready; color schemes=100
+ Android theater color schemes complete
+ Android reloading sidebar
+ Android theater initialization complete
+Processing sides.
+Side 0: GDI 
+  GDI
+Side 1: Nod 
+  Nod
+Side 2: Civilian 
+  Neutral
+Side 3: Mutant 
+  Special
+Nod: Side=GDI ignored; [Sides] places it under Nod.
+Calling Prep_For_Side()
+Preparing Mixfiles for Side 00.
+     Initializing E01SC01.MIX
+[MIX] registered E01SC01.MIX count=2 size=6208 data=19629688
+     Initializing SIDEC01.MIX
+[MIX] registered SIDEC01.MIX count=24 size=998096 data=380
+     Initializing SIDENC01.MIX
+[MIX] registered SIDENC01.MIX count=85 size=6934048 data=1116
+RadarClass::Init_For_House()
+Initializeing Rules
+Processing sides.
+Side 0: GDI 
+  GDI
+Side 1: Nod 
+  Nod
+Side 2: Civilian 
+  Neutral
+Side 3: Mutant 
+  Special
+Nod: Side=GDI ignored; [Sides] places it under Nod.
+Processing sides.
+Calling Prep_Speech_For_Side()
+[MIX] registered E01VOX01.MIX count=196 size=6311296 data=19644688
+ E01VOX01.MIX     Initializing SPEECH01.MIX
+[MIX] registered SPEECH01.MIX count=209 size=6025632 data=2604
+Calling Scen->Read_Global_INI(*RuleINI);
+Calling Rule->Addition() with scenario overrides
+Processing sides.
+Finished Rule->Addition() with scenario overrides
+House Commander starts at waypoint 2
+House Computer starts at waypoint 3
+ANDROID SCENARIO TRACE: BEFORE Map.Read_INI
+Loaded 344 isometric tiles consuming 1675 Kb
+ANDROID SCENARIO TRACE: AFTER Map.Read_INI
+ANDROID SCENARIO TRACE: BEFORE Post_Read_Tile_Fixup
+ANDROID SCENARIO TRACE: AFTER Post_Read_Tile_Fixup
+Demand loading image for Low Bridge
+Demand loading image for Low Bridge
+Demand loading image for Low Bridge
+Demand loading image for Low Bridge
+Demand loading image for Low Bridge
+Demand loading image for Low Bridge
+Demand loading image for Tiberium Veins
+[RADAR-RAWBOUNDS] rect=(0,0,236,237)
+[RADAR-SOURCE] rect=(0,0,236,237) local=(4,4,118,114) play=(0,0,125,125) RadarX=116 RadarY=137
+[RADAR-NONE] count=3023 bounds=(0,0)-(235,236)
+[RADAR-FILLED] count=55892 bounds=(0,0)-(235,236) source=236x237
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-GEOM] bg=140x108 radar=140x108 rect=(15,28,140,108) zoom=0.593220 rad=(0,16) off=(15,12)
+Demand loading image for CAARMR_A
+Creating 9 units
+UniqueID is 000ff0b3
+Generating units for house 0 (GDI)
+House GDI deployed object SMECH
+House GDI deployed object HVR
+House GDI deployed object MMCH
+House GDI deployed object MMCH
+House GDI deployed object JUGG
+House GDI deployed object E2
+House GDI deployed object E2
+House GDI deployed object E2
+House GDI deployed object E1
+House GDI deployed object E2
+House GDI deployed object E1
+House GDI deployed object E2
+Generating units for house 1 (Nod)
+House Nod deployed object BIKE
+House Nod deployed object TTNK
+House Nod deployed object BIKE
+House Nod deployed object BIKE
+House Nod deployed object REAPER
+House Nod deployed object E1
+House Nod deployed object E1
+House Nod deployed object CYBORG
+House Nod deployed object E3
+House Nod deployed object E3
+House Nod deployed object CYBORG
+Finished unit generation. Random number is 50015
+MessageListClass::Init(Width: 464)
+PortMaster mission load: 9246 ms (G_CANYON.MAP)
+Theme::QueueSong(-2)
+SoundVolume = 0.700000
+VoiceVolume = 1.000000
+ScoreVolume = 0.500000
+ScoreRepeat is OFF
+ScoreShuffle is OFF
+IsTGrowth = 0
+IsTSpread = 1
+Theme::AI(Next song = 1)
+Theme::PlaySong(1) - Playing
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+SMOKE: presented 120 frames; quit queued=1
+Game loop finished. Average FPS = 48
+Theme::Stop(1)
+Theme::PlaySong(30) - Repeating
+MessageListClass::Init(Width: 632)
+QEMU_ENGINE_STATUS=0

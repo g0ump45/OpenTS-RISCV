@@ -4341,7 +4341,7 @@
   },
   {
     "path": "README.md",
-    "sha256": "b166cf41b6b157b2896541aac196074627eac9757a54251893e927baff7fe25b"
+    "sha256": "81388579c0e774581d7e13a26a8cdc03f866b20a414c26329df8ef4a31a2d5c2"
   },
   {
     "path": "scripts/bootstrap-ubuntu24.sh",
@@ -4381,7 +4381,7 @@
   },
   {
     "path": "TESTER.md",
-    "sha256": "fc8d5ed41658b5486c57ed5cb7a479135e676623a9563120123317960f0ad5a0"
+    "sha256": "03463fb9b4a50f4b8e9df2da12a953c1d54956d1e484326fe01407c0079ad6d6"
   },
   {
     "path": "tests/actionids/actionidstest.cpp",

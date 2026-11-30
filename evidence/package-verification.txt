@@ -1,0 +1,7 @@
+{
+  "package": "OpenTS-RISCV-experimental-20261130.zip",
+  "sha256": "a7059eaad4db255926fd7d6cddb030fd6b74d703a59ef9a4263c765b66bbca4e",
+  "bytes": 2658145,
+  "entries": 23,
+  "checks": "PASS ZIP integrity, unique paths, exact tested Game, source fingerprint, execute modes, successful QEMU log, no game assets/saves/secrets/runtime bundles/test interposers"
+}
