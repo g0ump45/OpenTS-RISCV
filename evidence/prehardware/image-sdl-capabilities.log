@@ -1,0 +1,6 @@
+SDL version 2.32.10
+Video driver: wayland
+Video driver: KMSDRM
+Video init status=0 error=
+Controller init status=0 error=Failed loading udev_device_get_action: /usr/lib/libSDL2-2.0.so.0: undefined symbol: _udev_device_get_action
+Virtual joystick=-1 error=SDL not built with virtual-joystick support

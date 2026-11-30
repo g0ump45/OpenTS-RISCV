@@ -1,3 +1,3 @@
 PASS original source still matches all 1293 imported hashes
-Imported-file edits: CMakeLists.txt, README.md, code/portmaster_main.cpp, platform/portmaster/CMakeLists.txt
-PASS controls, scaling, audio, game directories and save implementation match imported source
+Imported-file edits: CMakeLists.txt, README.md, code/portmaster_main.cpp, code/rawfile.cpp, code/utf8.cpp, platform/portmaster/CMakeLists.txt, tests/save/savetest.cpp
+PASS original project preserved; controls, scaling, audio and save structures retained. Local font and asset filename lookup fixes are listed above.

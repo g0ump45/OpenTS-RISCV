@@ -50,6 +50,39 @@
 #include "always.h"
 
 #include "rawfile.h"
+#ifdef OPENTS_PORTMASTER
+#include <dirent.h>
+#include <string>
+
+namespace {
+HANDLE Portmaster_Create_File(LPCSTR name, DWORD access, DWORD share, void *security,
+    DWORD disposition, DWORD attributes, HANDLE template_file)
+{
+    HANDLE handle = CreateFileA(name, access, share, security, disposition, attributes, template_file);
+    if (handle != INVALID_HANDLE_VALUE || name == nullptr || (access & GENERIC_WRITE) ||
+        disposition != OPEN_EXISTING) return handle;
+    // Legacy assets often use different filename casing. Lowercasing an entire
+    // path also changes mixed-case parent directories on a real Linux filesystem.
+    std::string path(name);
+    std::size_t slash = path.find_last_of('/');
+    std::string parent = slash == std::string::npos ? "." : (slash == 0 ? "/" : path.substr(0, slash));
+    std::string leaf = slash == std::string::npos ? path : path.substr(slash + 1);
+    DIR *directory = opendir(parent.c_str());
+    if (directory == nullptr) return handle;
+    while (dirent *entry = readdir(directory)) {
+        if (strcasecmp(entry->d_name, leaf.c_str()) == 0) {
+            std::string actual = parent + "/" + entry->d_name;
+            handle = CreateFileA(actual.c_str(), access, share, security, disposition, attributes, template_file);
+            break;
+        }
+    }
+    closedir(directory);
+    return handle;
+}
+}
+#undef CreateFile
+#define CreateFile Portmaster_Create_File
+#endif
 
 #include <cstddef>
 #include <cstdio>

@@ -12,6 +12,46 @@
     "sha256": "9e4b7eef8f89e704b3e193754cd77cfad3ff2a4771276f1521406b9ff1f59d4f"
   },
   {
+    "path": "CMakeLists.txt",
+    "sha256": "9297291de4ff14e60c4aaa0e55248efeaa2be48b12bffc565e97da6a70855819"
+  },
+  {
+    "path": "CONTRIBUTING.md",
+    "sha256": "6c31157099a6006e3649d83c4b8d5befe0c798070db1e5d75bc4dea1e030899e"
+  },
+  {
+    "path": "CppProperties.json",
+    "sha256": "0ce42dbe682c9d580b880118ef71f52857054d2e909df57078616af5a0b7ec26"
+  },
+  {
+    "path": "LICENSE.md",
+    "sha256": "e5b89481140d4df01383f7b6753567d8bc73bb979862c08e01ade9bd742744e6"
+  },
+  {
+    "path": "PREHARDWARE.md",
+    "sha256": "b9a630ea3435cc12aefdcbaf5d99e36f32d1f7ffc559bc4f074f7b3f9dca5247"
+  },
+  {
+    "path": "README.md",
+    "sha256": "6e3c1e55d95d4d42e0be2eb030630ac221c802a6f76c6bbb4df9fd084329d58a"
+  },
+  {
+    "path": "Run Pre-Hardware Tests.cmd",
+    "sha256": "6f8150454873ddb1acba7197334cffeffc84f28c33cbb9ccc1846cd67db08754"
+  },
+  {
+    "path": "TESTER.md",
+    "sha256": "0605593281980abf77e59e7fd9714b77688504d51f982165a770a7b3a0139fd1"
+  },
+  {
+    "path": "THIRD_PARTY_NOTICES.md",
+    "sha256": "7ae8dae5807461ab219a5d1c5c1a8529a51bc2f7a64debadcf14b788ff8fa6ea"
+  },
+  {
+    "path": "WIP.md",
+    "sha256": "6d796385fa24e5b6498bfa50755f66bc647940aab8b52d19c54735a0e17e1970"
+  },
+  {
     "path": "cmake/GitStamp.cmake",
     "sha256": "647702c86a8946f6ad9e5b79b8d8ad8b46d7b25dcf0284a62aa45c1cf75f69f0"
   },
@@ -28,8 +68,12 @@
     "sha256": "b9a5525defbce131c48e03256d1110de1c24badf8f9b33dedf5842ba6d3dd2c0"
   },
   {
-    "path": "CMakeLists.txt",
-    "sha256": "4de24ec2ce7e85a716b59e076576001657ccfbf00fb0c3ddac0b656edf6eb9a2"
+    "path": "code/CMakeLists.txt",
+    "sha256": "8d41f30223a1d326dc01ac2e8b40c32831b0823ac86ad822a0c80fed9be7a3b5"
+  },
+  {
+    "path": "code/CMakeLists_android_lib.txt",
+    "sha256": "272762fe9d7da04b529ede81fbb474ae495729b24d81ea17ce114ebd42aa6e0e"
   },
   {
     "path": "code/_alpha.cpp",
@@ -1042,14 +1086,6 @@
   {
     "path": "code/cloak.hh",
     "sha256": "f197455d225fd6d51396bccd95b05216cac9ca00de18644bb71c3151d8ff776c"
-  },
-  {
-    "path": "code/CMakeLists.txt",
-    "sha256": "8d41f30223a1d326dc01ac2e8b40c32831b0823ac86ad822a0c80fed9be7a3b5"
-  },
-  {
-    "path": "code/CMakeLists_android_lib.txt",
-    "sha256": "272762fe9d7da04b529ede81fbb474ae495729b24d81ea17ce114ebd42aa6e0e"
   },
   {
     "path": "code/color.hh",
@@ -2672,6 +2708,10 @@
     "sha256": "2bddbfe0de4f51cfde35b0753f1409babffcceaae1e8c9b69572e46473fd3989"
   },
   {
+    "path": "code/portmaster_glyphs.h",
+    "sha256": "49ff45b848115c11f157de14080bd54c01ff812553d582b81bdb692887a9817b"
+  },
+  {
     "path": "code/portmaster_input.cpp",
     "sha256": "3735bac621b3eabb964c45b8cc1147f67973f4719f0ddec073c27b7ff512c19a"
   },
@@ -2821,7 +2861,7 @@
   },
   {
     "path": "code/rawfile.cpp",
-    "sha256": "07d96d4fde8edc9ea4cc17e10761e4e1fa5cc84e1c7f48349cd9d6d3d1aed8af"
+    "sha256": "2704ffc8781ef57c0b01d89548a731eb7b81797a79945bac82ac9b0debd21d54"
   },
   {
     "path": "code/rawfile.h",
@@ -3737,7 +3777,7 @@
   },
   {
     "path": "code/utf8.cpp",
-    "sha256": "5a9a3cfed8c443249db0bb39545c2f8dc4b0e6394aca0e5b7423484dd119e15d"
+    "sha256": "12d70b42e6f454618ca5f098a52e0d1af8ae421495a3526414aaee6c3cb465be"
   },
   {
     "path": "code/utf8.h",
@@ -3920,6 +3960,10 @@
     "sha256": "fa38ba1aa8ac43e3056fb84a3dafc082a782d5ad58d359e9f4656a40f0e6bdfb"
   },
   {
+    "path": "code/vqalib/CMakeLists.txt",
+    "sha256": "4e8dd13b098194c549bca845ea0faa74bf1c7fdfeafeefc669b79b407ac0b106"
+  },
+  {
     "path": "code/vqalib/audio.cpp",
     "sha256": "be0fdebf824aa641973d950b27e75b6511725644157950e55d2f4a353bd1fa7e"
   },
@@ -3930,10 +3974,6 @@
   {
     "path": "code/vqalib/buffer_sizing.h",
     "sha256": "cae0e678ce83bafdf41b0895e78c1d744715646ce73adac6c0f79329247ad003"
-  },
-  {
-    "path": "code/vqalib/CMakeLists.txt",
-    "sha256": "4e8dd13b098194c549bca845ea0faa74bf1c7fdfeafeefc669b79b407ac0b106"
   },
   {
     "path": "code/vqalib/cmp.h",
@@ -4280,20 +4320,8 @@
     "sha256": "dc209e2142c50c130308153d28a399a41a0257c00c8be3da13ed27d2d353fd8e"
   },
   {
-    "path": "CONTRIBUTING.md",
-    "sha256": "6c31157099a6006e3649d83c4b8d5befe0c798070db1e5d75bc4dea1e030899e"
-  },
-  {
-    "path": "CppProperties.json",
-    "sha256": "0ce42dbe682c9d580b880118ef71f52857054d2e909df57078616af5a0b7ec26"
-  },
-  {
-    "path": "LICENSE.md",
-    "sha256": "e5b89481140d4df01383f7b6753567d8bc73bb979862c08e01ade9bd742744e6"
-  },
-  {
     "path": "packaging/OpenTS-RISCV.sh",
-    "sha256": "bc10de185c4acfcb6120b79bdb249c8895fb68b84d07792e54293ed34775df54"
+    "sha256": "f315db46efc63302a49f6cd09cccc6cd972e53636b7b73c4a931ac4172bf9ced"
   },
   {
     "path": "platform/portmaster/CMakeLists.txt",
@@ -4304,10 +4332,6 @@
     "sha256": "e508c243d3086a7fe7d68678445b1fbe7cbc9f6c950627d8d4596333fb9670b9"
   },
   {
-    "path": "platform/portmaster/display_test.c",
-    "sha256": "fd24de5c0211bd7c4ec2e1a1ea60f297927b5fbef4beba0af3d71afc37e42fab"
-  },
-  {
     "path": "platform/portmaster/OpenTS R36S Check.sh",
     "sha256": "a86e80530a08c211bdab3fde30d01def8d202707469e5bc3b581cb7c60250670"
   },
@@ -4316,16 +4340,20 @@
     "sha256": "b1bb2a8281e443e4e8bd2b4ce9058e9841b02bcb0083acd448c42a8290e284e3"
   },
   {
-    "path": "platform/portmaster/probe.c",
-    "sha256": "ffb182d0ac25a5e9166b812a43c08c6d0f92b5795af7f6eb8c2f1c67bc49bd46"
-  },
-  {
     "path": "platform/portmaster/README.md",
     "sha256": "6a9740ed3351792d527f30e264e587358f93b3c2719e1a1135f1ff6786bad188"
   },
   {
     "path": "platform/portmaster/UI-SCALING.md",
     "sha256": "48b30c478ac67bca260c438156dc8fb770d84cb527ec55648d96e42feeb9f833"
+  },
+  {
+    "path": "platform/portmaster/display_test.c",
+    "sha256": "fd24de5c0211bd7c4ec2e1a1ea60f297927b5fbef4beba0af3d71afc37e42fab"
+  },
+  {
+    "path": "platform/portmaster/probe.c",
+    "sha256": "ffb182d0ac25a5e9166b812a43c08c6d0f92b5795af7f6eb8c2f1c67bc49bd46"
   },
   {
     "path": "platform/portmaster/ui_presentation_test.c",
@@ -4340,12 +4368,16 @@
     "sha256": "af5a1733f4b541bdd548c6805301b1b3e72a2e29b8513163b466e39361e605a6"
   },
   {
-    "path": "README.md",
-    "sha256": "81388579c0e774581d7e13a26a8cdc03f866b20a414c26329df8ef4a31a2d5c2"
+    "path": "scripts/batocera-lab.py",
+    "sha256": "68807631af0a4b50f5f08352d5ad0945bff0790b1e800892f4582de21a569436"
   },
   {
     "path": "scripts/bootstrap-ubuntu24.sh",
     "sha256": "6b93b4846d0e99b26cfa762bca46fe7dfaa30c64a9bd76314da54dc7a5422ee1"
+  },
+  {
+    "path": "scripts/build-prehardware.sh",
+    "sha256": "c7af2f1c1b0e83c3198f26b29599ead16740c540a27fe5b694dd607971fcbe94"
   },
   {
     "path": "scripts/build-riscv64.sh",
@@ -4353,11 +4385,27 @@
   },
   {
     "path": "scripts/package-tester.py",
-    "sha256": "37365207dad17b38368c9d8d1290a4e297694dac4dd0504f0c9f84f6a09c84d0"
+    "sha256": "f3b42c94457aa1598e842253ce489e1f1b591eaffdaf2ee31fc855fdfc5f2e82"
+  },
+  {
+    "path": "scripts/prehardware-wsl.sh",
+    "sha256": "c919bd71fb756bf3431de716fc3ce2341d132831a68c6306e47e21b325d59398"
+  },
+  {
+    "path": "scripts/prepare-software-graphics.py",
+    "sha256": "eb26b3af9ebc1524ee0563f7ea0f0f6fa115f14258b03fe702d60002e6af697b"
+  },
+  {
+    "path": "scripts/run-prehardware.py",
+    "sha256": "28a9f613be35d32f3959b7755e6cfec585a0ada30c0fdd54e1400d48f0f458b5"
   },
   {
     "path": "scripts/run-wsl-build.sh",
     "sha256": "57d4dc4c8a5e83948abb2924a5aa32570d2716fe391834b46698bdc4d45c4b72"
+  },
+  {
+    "path": "scripts/source-fingerprint.py",
+    "sha256": "e7d299c42f34dadf3e204a9b70dd1c218bd617b747932dcde37a3c3e3db87871"
   },
   {
     "path": "scripts/test-engine-qemu.sh",
@@ -4373,23 +4421,23 @@
   },
   {
     "path": "scripts/verify-source.py",
-    "sha256": "e48ed0aad5189397f8871af208fbf70c2519fc15e81dbf00506d53c4e706f72d"
+    "sha256": "ca68069a9919e55829562c6d6757be91bced3c6dfaa9fabcff8a49d08d715f7c"
   },
   {
     "path": "scripts/write-build-info.py",
-    "sha256": "372f9a7b2dfd3ce4f9a4d03dcd91fbc4105ae7eeee53767c22bbd081fc7640b9"
+    "sha256": "6004541b2b40bb353d5e9b5f1a4ebe3ccf403cac99e9766015aa978b2bd0e3e9"
   },
   {
-    "path": "TESTER.md",
-    "sha256": "03463fb9b4a50f4b8e9df2da12a953c1d54956d1e484326fe01407c0079ad6d6"
-  },
-  {
-    "path": "tests/actionids/actionidstest.cpp",
-    "sha256": "150f650b00c099911a0a0502ed288a8d373ffa5ecd3f9c273347c8991d456642"
+    "path": "tests/CMakeLists.txt",
+    "sha256": "9020de3c6e3d7ee127ebe10544ca1963ff73d8ad99f7e17acfe86c71cf23c20e"
   },
   {
     "path": "tests/actionids/CMakeLists.txt",
     "sha256": "6940ad401ae79eb931dd848a5a6b65ac940811c538fc97fb4a7ba83f70873a61"
+  },
+  {
+    "path": "tests/actionids/actionidstest.cpp",
+    "sha256": "150f650b00c099911a0a0502ed288a8d373ffa5ecd3f9c273347c8991d456642"
   },
   {
     "path": "tests/android_lan_probe_test.cpp",
@@ -4400,80 +4448,76 @@
     "sha256": "ddd22abf959fb2e7d89bf94c296b8e5c4d291bc8e652fa3313c8c1e88c49c7ea"
   },
   {
-    "path": "tests/auddecode/auddecode.cpp",
-    "sha256": "eeaa61f9010b21f88a24954575c47b2a04b171f04d1ac7a3e4f04cfffe9e5c9d"
-  },
-  {
     "path": "tests/auddecode/CMakeLists.txt",
     "sha256": "78a7d77ebefdbb5b1af672019ddf82b7cb407606a048e9653850b410c363cae1"
   },
   {
-    "path": "tests/audiocache/audiocache.cpp",
-    "sha256": "348e6a62ed7d9a5efa5a3daa8555b8e1e7a52549dcc28bd334e1610ee56f4747"
+    "path": "tests/auddecode/auddecode.cpp",
+    "sha256": "eeaa61f9010b21f88a24954575c47b2a04b171f04d1ac7a3e4f04cfffe9e5c9d"
   },
   {
     "path": "tests/audiocache/CMakeLists.txt",
     "sha256": "6a1aad3af59aa03dc268c34a05557caa893c79e43d7df39fa59ef1f9379e1850"
   },
   {
-    "path": "tests/audioevent/audioevent.cpp",
-    "sha256": "d3c136a610be7c34d9086dde6687c4fe49cf740d6ae2c053604d1b0522e889a0"
+    "path": "tests/audiocache/audiocache.cpp",
+    "sha256": "348e6a62ed7d9a5efa5a3daa8555b8e1e7a52549dcc28bd334e1610ee56f4747"
   },
   {
     "path": "tests/audioevent/CMakeLists.txt",
     "sha256": "00d210829691b42156e53f5529b549a2a1ddfc307adf44824df333c341cb1808"
   },
   {
-    "path": "tests/audiohandle/audiohandle.cpp",
-    "sha256": "06df17b44e4715355294cec0b29c034b054e3b722673c694e20c642ec545237d"
+    "path": "tests/audioevent/audioevent.cpp",
+    "sha256": "d3c136a610be7c34d9086dde6687c4fe49cf740d6ae2c053604d1b0522e889a0"
   },
   {
     "path": "tests/audiohandle/CMakeLists.txt",
     "sha256": "b3de2bf670d32e5b73725484b2f63081d1c57a2a08b2c4c052560a57db94cd9a"
   },
   {
-    "path": "tests/audiolevel/audiolevel.cpp",
-    "sha256": "bff63c34fc9aa98fa224a4624524ea3c63d48dd5c72a7ef72a4f48846f5c8dea"
+    "path": "tests/audiohandle/audiohandle.cpp",
+    "sha256": "06df17b44e4715355294cec0b29c034b054e3b722673c694e20c642ec545237d"
   },
   {
     "path": "tests/audiolevel/CMakeLists.txt",
     "sha256": "c332fb49deec96f9d736720cfa63c127ff791bf6915efbbcbb37e495541d694e"
   },
   {
-    "path": "tests/audiomixer/audiomixer.cpp",
-    "sha256": "28c8e0728d689a92c2a3ae23faaac08865167318a0b397bdcb2680c5c145760d"
+    "path": "tests/audiolevel/audiolevel.cpp",
+    "sha256": "bff63c34fc9aa98fa224a4624524ea3c63d48dd5c72a7ef72a4f48846f5c8dea"
   },
   {
     "path": "tests/audiomixer/CMakeLists.txt",
     "sha256": "5c4a649b44ae10419e61c1555e45044961f2d95b5fd10bb67b81ffa5de37ab33"
   },
   {
-    "path": "tests/audioring/audioring.cpp",
-    "sha256": "362eadd78ec6fef697c38c78792b5d61e7b0ecfe25bb2fbd27318c5f9338229c"
+    "path": "tests/audiomixer/audiomixer.cpp",
+    "sha256": "28c8e0728d689a92c2a3ae23faaac08865167318a0b397bdcb2680c5c145760d"
   },
   {
     "path": "tests/audioring/CMakeLists.txt",
     "sha256": "ae12391a37b3b0735eef05e3bc226a2e3b1dd8a6a8e513cac58cff3b7c3d2253"
   },
   {
-    "path": "tests/audiostream/audiostream.cpp",
-    "sha256": "2f048748081cfa34d969cfbc1c84071fe345a148bd994e846abe188e0ee8f9cd"
+    "path": "tests/audioring/audioring.cpp",
+    "sha256": "362eadd78ec6fef697c38c78792b5d61e7b0ecfe25bb2fbd27318c5f9338229c"
   },
   {
     "path": "tests/audiostream/CMakeLists.txt",
     "sha256": "d21417184484b4aa27d67e843368c741af5f141c94d64284e79e2f1449a1baa2"
   },
   {
-    "path": "tests/autosave/autosavecontract.cpp",
-    "sha256": "9cd855a6b62e5b542dbb1f6e706e25f0337eb11407a401dd36f445995bb8fcd9"
+    "path": "tests/audiostream/audiostream.cpp",
+    "sha256": "2f048748081cfa34d969cfbc1c84071fe345a148bd994e846abe188e0ee8f9cd"
   },
   {
     "path": "tests/autosave/CMakeLists.txt",
     "sha256": "cfd5c16686ec814f5d3ac7435bbcf75149732d536dbbb573e7609e3637e39b73"
   },
   {
-    "path": "tests/CMakeLists.txt",
-    "sha256": "9020de3c6e3d7ee127ebe10544ca1963ff73d8ad99f7e17acfe86c71cf23c20e"
+    "path": "tests/autosave/autosavecontract.cpp",
+    "sha256": "9cd855a6b62e5b542dbb1f6e706e25f0337eb11407a401dd36f445995bb8fcd9"
   },
   {
     "path": "tests/colorops/CMakeLists.txt",
@@ -4596,6 +4640,46 @@
     "sha256": "39f5f3b5ece5086e7148301694f2b38300feb432005caa743dfcf0600eba866d"
   },
   {
+    "path": "tests/prehardware/CMakeLists.txt",
+    "sha256": "0f9d48773eed805c8b3285c99ff894daa971f7aed8143c5bdc1dbd1390583016"
+  },
+  {
+    "path": "tests/prehardware/chroot-exec.c",
+    "sha256": "733bd932cc69cd61eef48180858ba3dca4d7aae1ce827202486d76c29f0a8e21"
+  },
+  {
+    "path": "tests/prehardware/controller-events.c",
+    "sha256": "b8b5475c825c8b4d4767a37a41bb756a68b5c00329ea37068de9dd9e0d9252b4"
+  },
+  {
+    "path": "tests/prehardware/controller.c",
+    "sha256": "97e7db474d02fc14e1fca2a37203c077046885e0003c4d4248fc8f34e2757bb7"
+  },
+  {
+    "path": "tests/prehardware/filecase.cpp",
+    "sha256": "b288ba0116a71da76989d165fc564c0b8803378de391f3849a0be0cef9dbbb66"
+  },
+  {
+    "path": "tests/prehardware/log.cpp",
+    "sha256": "7cd8a5a7990c5dbe865fd66691469eb28fa3991c5185c8e2c82fe61edce25ec1"
+  },
+  {
+    "path": "tests/prehardware/movie-smoke.c",
+    "sha256": "70e2170e92081416a0712b0ae1e54fe767d2ce7231180c507441324d42e177f3"
+  },
+  {
+    "path": "tests/prehardware/package-gates.py",
+    "sha256": "29f34a1474837aa49508621a9ffc5ebc387774eb639060ec46e5efdb0ba7706b"
+  },
+  {
+    "path": "tests/prehardware/runtime-probe.c",
+    "sha256": "a76a6a9faea49b14a250a058360a5d7d14b74b4797217084f6defbf0b2d31554"
+  },
+  {
+    "path": "tests/prehardware/ui-smoke.c",
+    "sha256": "9f9df35ba0183af0602ff90ce4e8c0bc7654cbbde9be9b6ed8ee3f4c4179eb41"
+  },
+  {
     "path": "tests/priorityqueue/CMakeLists.txt",
     "sha256": "2bc37dc4d2021db16f9b0190706a25b4c701d13dc85289384c63fc7037a1b0e5"
   },
@@ -4609,7 +4693,7 @@
   },
   {
     "path": "tests/riscv-render-smoke.c",
-    "sha256": "44e17c22a9320a03289db68dd854061ef3b6a063374075e46705b0f942b25152"
+    "sha256": "9a45bc480dc2480a5797660956cc0a3defb708972ef6d1b43c457805818cf285"
   },
   {
     "path": "tests/save/CMakeLists.txt",
@@ -4617,7 +4701,7 @@
   },
   {
     "path": "tests/save/savetest.cpp",
-    "sha256": "ac81aff456651c02f70f85b30da9e52795a4a8f10de23d9e738154fd0409b146"
+    "sha256": "038481dcc84fc196bfa4312e4a46fb2f8cfe4bca43cef74d260f136d56e04d3b"
   },
   {
     "path": "tests/scenfile/CMakeLists.txt",
@@ -4760,16 +4844,12 @@
     "sha256": "7d2e695fb399d70b87b7115ee49f38448c22bdd8a298b3d76dfff6c2c0ec988a"
   },
   {
-    "path": "THIRD_PARTY_NOTICES.md",
-    "sha256": "7ae8dae5807461ab219a5d1c5c1a8529a51bc2f7a64debadcf14b788ff8fa6ea"
+    "path": "thirdparty/CMakeLists.txt",
+    "sha256": "325a8229b7fc10d7b20929c0c39b8bfdcbd2eedde00060969bada4ca384c2df1"
   },
   {
     "path": "thirdparty/bx-clang-compat.h",
     "sha256": "e7d3025f8eff709bcc1cc55363704e8cf86df569d90968e0610b92064670cfeb"
-  },
-  {
-    "path": "thirdparty/CMakeLists.txt",
-    "sha256": "325a8229b7fc10d7b20929c0c39b8bfdcbd2eedde00060969bada4ca384c2df1"
   },
   {
     "path": "thirdparty/licenses/khronos-opengl.txt",
@@ -4792,12 +4872,20 @@
     "sha256": "a94f2d3916d2987ae0adc0a8dc641d94beb38e341d543bc956a6c8f0c3151c40"
   },
   {
+    "path": "thirdparty/lzo/COPYING",
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
     "path": "thirdparty/lzo/ChangeLog",
     "sha256": "7f7b9c59ec2ae93e08c1b7e2d5d5a4baec241d262643979678c1bd045886ea35"
   },
   {
-    "path": "thirdparty/lzo/COPYING",
-    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    "path": "thirdparty/lzo/NEWS",
+    "sha256": "bd30ea5d28354a0e07c0742e088ddd84eb9830dd3929859d6b5c43cb871939c1"
+  },
+  {
+    "path": "thirdparty/lzo/THANKS",
+    "sha256": "6e22aa70e4a9da110afa122e3019bbb629b6b21955ec8dc756cb02ab4cdf479d"
   },
   {
     "path": "thirdparty/lzo/include/lzo/lzo1x.h",
@@ -4810,10 +4898,6 @@
   {
     "path": "thirdparty/lzo/include/lzo/lzodefs.h",
     "sha256": "7cdc24f7d8762f0908b30f4959442798427af8c01c6d925f5594114a45a2a89e"
-  },
-  {
-    "path": "thirdparty/lzo/NEWS",
-    "sha256": "bd30ea5d28354a0e07c0742e088ddd84eb9830dd3929859d6b5c43cb871939c1"
   },
   {
     "path": "thirdparty/lzo/src/config1x.h",
@@ -4868,10 +4952,6 @@
     "sha256": "07701c899346f1b8ac7f27ba12209114f93e8f15f6d617d0f2a0c7dcf28718b0"
   },
   {
-    "path": "thirdparty/lzo/THANKS",
-    "sha256": "6e22aa70e4a9da110afa122e3019bbb629b6b21955ec8dc756cb02ab4cdf479d"
-  },
-  {
     "path": "thirdparty/miniaudio/CHANGES.md",
     "sha256": "cf5626e8e48d6ac9b4730ed679431d4baaf7fc9ee1339b4a624503ba88bbdde4"
   },
@@ -4882,6 +4962,14 @@
   {
     "path": "thirdparty/miniaudio/CONTRIBUTING.md",
     "sha256": "5e24934bb37f0baf082673c6477e5363196d0b1d355a80a0f8246684780ab597"
+  },
+  {
+    "path": "thirdparty/miniaudio/LICENSE",
+    "sha256": "457f1b500e0adf6bc059edddfa78a2f62012e7c3bb43476c20e0bd23b25ba0eb"
+  },
+  {
+    "path": "thirdparty/miniaudio/README.md",
+    "sha256": "3189aa9039ba073fab747948435e0fa5e279a32384c311ac87e9ff970eef037e"
   },
   {
     "path": "thirdparty/miniaudio/examples/custom_backend.c",
@@ -5008,16 +5096,16 @@
     "sha256": "2d6f43bdaf84ea4027e62ee1d90be6a5b7e17bea8baa149e627cdcbbc99f89b6"
   },
   {
+    "path": "thirdparty/miniaudio/extras/miniaudio_split/README.md",
+    "sha256": "3c8278b724e569eb6479a978112a189c617057758a14ec522c1f69a4942a088c"
+  },
+  {
     "path": "thirdparty/miniaudio/extras/miniaudio_split/miniaudio.c",
     "sha256": "721ea23c26f13bfb0e5bacd96bb9f40684de1b3b31456d0dc168a87eef18978f"
   },
   {
     "path": "thirdparty/miniaudio/extras/miniaudio_split/miniaudio.h",
     "sha256": "01d3ac6049132bdccc30bd467b7c1d030c090e8f30eb0ceb2da14bea0ba7143a"
-  },
-  {
-    "path": "thirdparty/miniaudio/extras/miniaudio_split/README.md",
-    "sha256": "3c8278b724e569eb6479a978112a189c617057758a14ec522c1f69a4942a088c"
   },
   {
     "path": "thirdparty/miniaudio/extras/nodes/ma_channel_combiner_node/ma_channel_combiner_node.c",
@@ -5088,6 +5176,10 @@
     "sha256": "a8745e7481ade89374fab060f101d6859cc5fe0f0c86909842b4fa48d6f57ee3"
   },
   {
+    "path": "thirdparty/miniaudio/extras/osaudio/README.md",
+    "sha256": "8308e212c8ae08949a477cd3385de7acfd90256dcb06ec029475234b9b66db84"
+  },
+  {
     "path": "thirdparty/miniaudio/extras/osaudio/osaudio.h",
     "sha256": "eb32f833f328af97f4613e968b7a5749b57098e752938d09181465ee57716e2c"
   },
@@ -5098,10 +5190,6 @@
   {
     "path": "thirdparty/miniaudio/extras/osaudio/osaudio_miniaudio.c",
     "sha256": "e4e67c6e51509a342d2b1e658d3c40e33542c7c4dbc3526d9d3d9ef3a29f0825"
-  },
-  {
-    "path": "thirdparty/miniaudio/extras/osaudio/README.md",
-    "sha256": "8308e212c8ae08949a477cd3385de7acfd90256dcb06ec029475234b9b66db84"
   },
   {
     "path": "thirdparty/miniaudio/extras/osaudio/tests/osaudio_deviceio.c",
@@ -5116,20 +5204,12 @@
     "sha256": "4c7cb2ff1f7011e9d67950446b7eb9ca044f2e464d76bfbb0b84dd2e23e65636"
   },
   {
-    "path": "thirdparty/miniaudio/LICENSE",
-    "sha256": "457f1b500e0adf6bc059edddfa78a2f62012e7c3bb43476c20e0bd23b25ba0eb"
-  },
-  {
     "path": "thirdparty/miniaudio/miniaudio.c",
     "sha256": "ab1984bb9804ffd7b0303813595d0b345a8a86c34da1daffc353a14b34102a65"
   },
   {
     "path": "thirdparty/miniaudio/miniaudio.h",
     "sha256": "ac7af4de748b7e26b777f37e01cee313a308a7296a3eb080e2906b320cc55c89"
-  },
-  {
-    "path": "thirdparty/miniaudio/README.md",
-    "sha256": "3189aa9039ba073fab747948435e0fa5e279a32384c311ac87e9ff970eef037e"
   },
   {
     "path": "thirdparty/miniaudio/research/README.txt",
@@ -5230,9 +5310,5 @@
   {
     "path": "thirdparty/miniaudio-impl.c",
     "sha256": "322176387abcec037e08a86cf0c570827774f0f4d2902ac8778bddb962ac7352"
-  },
-  {
-    "path": "WIP.md",
-    "sha256": "6d796385fa24e5b6498bfa50755f66bc647940aab8b52d19c54735a0e17e1970"
   }
 ]

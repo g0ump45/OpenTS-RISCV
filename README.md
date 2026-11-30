@@ -2,6 +2,14 @@
 
 Private experimental RISC-V Linux port of the latest local OpenTS-A PortMaster source, targeting Batocera on StarFive JH7110 / VisionFive 2. No public release is authorized.
 
+## Test builds before hardware
+
+Double-click **Run Pre-Hardware Tests.cmd** on the prepared PC. It rebuilds the current source, runs the pre-hardware gate and writes a local HTML report at `.local/prehardware-latest/report.html`. See [PREHARDWARE.md](PREHARDWARE.md) for setup, coverage and limits. The latest shareable results are in [evidence/prehardware/report.json](evidence/prehardware/report.json); screenshots and game files remain local.
+
+The lab uses the tester's exact Batocera v44 JH7110 image dated 22 November 2026. Non-graphical tests resolve the image's own libraries. Graphical cases use its SDL2 with a separately recorded software-GPU layer and headless Wayland display; they do not emulate the board's PowerVR driver. The pipeline never sends a build automatically. Packaging refuses a failed report, a different Game executable or source changes after testing.
+
+The expanded regressions exposed and fixed Linux legacy-font mapping and mixed-case asset filename lookup in this isolated fork. Existing ARM64/Android projects were not edited. The initial ZIP and initial report remain historical baselines; use the checksum and run identity in the latest report to identify a tested build.
+
 The source base is the 2026-11-29 menu/cutscene scaling revision under `F:\OpenTS-A Portmaster\display-test-20261128\latest`. `provenance/source-manifest.json` records the imported files and their SHA-256 hashes. The existing Android and ARM64 projects and build directories remain separate.
 
 The port reuses the SDL2 controller mappings, analog cursor, keyboard/mouse handling, presentation and menu/cutscene scaling, miniaudio implementation and save code. Reuse is not evidence of working physical hardware or cross-port save compatibility. The engine save stamp is still 0.2.0.

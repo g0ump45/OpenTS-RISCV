@@ -1,0 +1,76 @@
+an ASCII byte decodes to itself and spans one byte                           ok
+a two byte sequence decodes (e acute)                                        ok
+a three byte sequence decodes (euro sign)                                    ok
+a four byte sequence decodes (astral plane)                                  ok
+the terminator decodes as zero                                               ok
+an ASCII code point encodes to one byte                                      ok
+e acute encodes to two bytes                                                 ok
+the euro sign encodes to three bytes                                         ok
+an astral code point encodes to four bytes                                   ok
+a surrogate encodes as the replacement character                             ok
+a value past the last code point encodes as the replacement character        ok
+an overlong sequence is one byte of replacement                              ok
+a truncated sequence is one byte of replacement                              ok
+an encoded surrogate is one byte of replacement                              ok
+a stray continuation byte is one byte of replacement                         ok
+a Windows-1252 e acute is one byte of replacement                            ok
+a lead byte above F4 is one byte of replacement                              ok
+a lead byte announces its sequence length                                    ok
+a byte that cannot lead announces length zero                                ok
+continuation bytes are told from leads and ASCII                             ok
+peeking reports the code point and its length without advancing              ok
+letters, space, and accented or foreign characters are printable             ok
+controls, the delete, the C1 range, and the replacement character are not printable ok
+ASCII is valid                                                               ok
+well formed multi byte text is valid                                         ok
+a literal replacement character is valid                                     ok
+a Windows-1252 byte is not valid                                             ok
+a sequence cut by the end of the text is not valid                           ok
+validity respects the length given and not the bytes after it                ok
+stepping back from after a two byte sequence lands on its lead               ok
+stepping back from after an ASCII byte lands on it                           ok
+stepping back from the start stays at the start                              ok
+stepping back from the terminator lands on the last byte                     ok
+stepping back over stray continuation bytes gives up after a sequence's worth ok
+a Windows-1252 e acute becomes two bytes                                     ok
+the Windows-1252 euro and trade mark bytes map through the high table        ok
+a byte the code page leaves undefined keeps its own value                    ok
+ASCII passes through the Windows-1252 transcode unchanged                    ok
+e acute and the euro sign go back to their Windows-1252 bytes                ok
+a code point outside Windows-1252 becomes a question mark                    ok
+Windows-1252 text survives a round trip                                      ok
+every Windows-1252 byte survives a round trip                                ok
+ASCII keeps its byte in Windows-1252                                         ok
+Latin-1 keeps its byte in Windows-1252                                       ok
+the euro sign is 0x80 in Windows-1252                                        ok
+oe ligature is 0x9C in Windows-1252                                          ok
+a code point Windows-1252 lacks has no index                                 ok
+ASCII keeps its byte in code page 437                                        ok
+C cedilla is 0x80 in code page 437                                           ok
+e acute is 0x82 in code page 437                                             ok
+a umlaut is 0x84 in code page 437                                            ok
+E acute is 0x90 in code page 437                                             ok
+inverted question mark is 0xA8 in code page 437                              ok
+inverted exclamation mark is 0xAD in code page 437                           ok
+a CJK ideograph has no code page 437 index                                   ok
+an astral code point has no code page 437 index                              ok
+a code point mapping to the delete position has no index                     ok
+a code point mapping to a control position has no index                      ok
+the euro sign has no code page 437 index                                     ok
+typographic punctuation falls back to its ASCII form                         ok
+a letter code page 437 lacks falls back to its closest ASCII letter          ok
+a Windows-1252 font has e acute and the copyright sign at their bytes        ok
+a Windows-1252 font has the euro sign and oe ligature in the high row        ok
+a Windows-1252 font falls back to the closest letter                         ok
+a Windows-1252 font has no index for a C1 control or a CJK ideograph         ok
+a bounded copy stops before a sequence it cannot fit                         ok
+a bounded copy that cannot fit the next sequence stops before it             ok
+a bounded copy takes a short string whole                                    ok
+a one byte destination gets only the terminator                              ok
+a zero size destination is left alone                                        ok
+a cut inside a sequence moves back to before it                              ok
+a cut on a boundary stays                                                    ok
+a limit past the end returns the length                                      ok
+a cut inside a four byte sequence at the start returns zero                  ok
+
+PASSED

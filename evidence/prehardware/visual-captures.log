@@ -1,0 +1,22 @@
+[
+  {
+    "name": "game-before.bmp",
+    "nonblank": true,
+    "sha256": "27621472ac5be3addae7984f73d2c3cd7fd7afe1f4a90d5c656be6a02edf7a5c"
+  },
+  {
+    "name": "menu-1080.bmp",
+    "nonblank": true,
+    "sha256": "fbbaa35e928cb844b1420502a4386bcee63debbd15d9b11a9c71d159db4d6b62"
+  },
+  {
+    "name": "custom-1080.bmp",
+    "nonblank": true,
+    "sha256": "c1f80d357bb0ca8ad98261e9bd69566d8ce29fbd22f885b2da39a11aedacfddc"
+  },
+  {
+    "name": "game-after.bmp",
+    "nonblank": true,
+    "sha256": "c31a3a85055256b66e888eefbeb22393032375adcb1576696367df35c5f8f9b3"
+  }
+]

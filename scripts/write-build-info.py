@@ -2,7 +2,7 @@ from pathlib import Path
 import hashlib,json,re
 
 root=Path(__file__).resolve().parents[1]
-excluded={'.local','.git','dist','build-riscv64','build-native','evidence','provenance'}
+excluded={'.local','.git','dist','build-riscv64','build-native','evidence','provenance','__pycache__'}
 entries=[]
 for p in sorted(root.rglob('*')):
     rel=p.relative_to(root)
@@ -25,7 +25,7 @@ text='\n'.join([
     'Highest required GLIBC: '+highest('GLIBC_'),
     'Highest required GLIBCXX: '+highest('GLIBCXX_'),
     'No game data, user saves or credentials included.',
-    'Batocera version and matching SDK: pending tester confirmation.',
+    'Tester target: Batocera v44 stable JH7110 image dated 2026-11-22; see prehardware report for runtime and software-GPU scope.',
     'QEMU tests use software rendering and do not verify physical GPU, audio or controllers.',
 ])+'\n'
 (root/'evidence/BUILD-INFO.txt').write_text(text,newline='\n')

@@ -7,6 +7,7 @@ option(OPENTS_OFFICIAL_BUILD "Build as an official release of the declared versi
 option(OPENTS_EXPERIMENTAL_CLANG_CL "Build with clang-cl using the MSVC ABI" OFF)
 
 option(OPENTS_PORTMASTER "Build the experimental Linux handheld target" OFF)
+option(OPENTS_PREHARDWARE_TESTS "Build portable pre-hardware regression harnesses" OFF)
 if(OPENTS_PORTMASTER AND (ANDROID OR NOT CMAKE_SYSTEM_NAME STREQUAL "Linux"))
     message(FATAL_ERROR "OPENTS_PORTMASTER requires a native Linux target")
 endif()
@@ -59,6 +60,9 @@ add_custom_target(OpenTSBuildStamp ALL
 
 add_subdirectory(thirdparty)
 add_subdirectory(code)
+if(OPENTS_PORTMASTER AND OPENTS_PREHARDWARE_TESTS)
+    add_subdirectory(tests/prehardware)
+endif()
 if(NOT OPENTS_PORTMASTER)
     add_subdirectory(code/language)
 endif()

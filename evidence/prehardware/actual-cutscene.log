@@ -1,0 +1,129 @@
+MillisecondTimerClass low = 1000, high = 0
+OpenTS-RISCV experimental 20261130: startup
+[GameDirs] User directory is /.opents-lab/runs/20261130T030543Z-39f664e8fea3/actual-cutscene/user/.
+[GameDirs] Data directory is /.opents-lab/data/.
+[GameDirs] Searching /.opents-lab/data/INI/.
+[GameDirs] Searching /.opents-lab/data/MIX/.
+[GameDirs] Searching /.opents-lab/data/Maps/.
+INFO: OpenTS display-test 20261129-ui1 SDL=2.32.10 driver=wayland requested=1920x1080
+INFO: OpenTS renderer=software flags=0xd display=0 bounds=0,0 2560x1440 initial drawable=2560x1440
+INFO: OpenTS requested layout=custom frame=1920x1080
+INFO: OpenTS display update: window=2560x1440 drawable=2560x1440 viewport=0,0 2560x1440 frame=1920x1080 dest=0,0 2560x1440 flags=0x3027
+PortMaster: no SDL game controller detected (0 joystick devices).
+Allocating new surfaces
+CompositeSurface (1752x1080)
+TileSurface (1752x1080)
+SidebarSurface (168x1080)
+HiddenSurface (1920x1080)
+AlternateSurface (1920x1080)
+Calc_Confining_Rect(0,0,640,480)
+ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_card_id returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5730:(snd_config_expand) [error.core] Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM dmix
+ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_card_id returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5730:(snd_config_expand) [error.core] Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM dmix:0
+ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_card_id returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
+ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5730:(snd_config_expand) [error.core] Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM dmix:0,0
+ALSA lib confmisc.c:165:(snd_config_get_card) [error.core] Cannot get card index for 0
+ALSA lib confmisc.c:165:(snd_config_get_card) [error.core] Cannot get card index for 0
+ALSA lib confmisc.c:165:(snd_config_get_card) [error.core] Cannot get card index for 0
+Audio: no output device, sound disabled
+Init Game
+Init Encryption Keys.
+Init_Keys - declarations
+Init_Keys - Load
+Init_Keys - Init fast key
+Bootstrap.....INFO: OpenTS display update: window=640x360 drawable=640x360 viewport=0,0 640x360 frame=1920x1080 dest=0,0 640x360 flags=0x2026
+[MIX] registered /.opents-lab/data/PATCH.MIX count=3 size=606704 data=132
+ PATCH.MIX[MIX] registered /.opents-lab/data/EXPAND03.MIX count=42 size=466083963 data=514
+ EXPAND03.MIX[MIX] registered /.opents-lab/data/EXPAND02.MIX count=3 size=88146214 data=46
+ EXPAND02.MIX[MIX] registered /.opents-lab/data/EXPAND01.MIX count=50 size=36972304 data=692
+ EXPAND01.MIX[MIX] registered ECACHE01.MIX count=47 size=2228544 data=17401000
+ ECACHE01.MIX[MIX] registered /.opents-lab/data/TIBSUN.MIX count=17 size=75094416 data=300
+ TIBSUN.MIX (android early cache) TIBSUN.MIX cached CACHE.MIX[MIX] registered CACHE.MIX count=26 size=168752 data=404
+ CACHE.MIX[MIX] registered LOCAL.MIX count=317 size=18040816 data=3900
+ LOCAL.MIXWWFontClass: 219 glyphs, 16x16 cell, code page 437 order
+WWFontClass: 255 glyphs, 6x9 cell, Windows-1252 order
+WWFontClass: 255 glyphs, 10x10 cell, Windows-1252 order
+WWFontClass: 255 glyphs, 8x8 cell, Windows-1252 order
+WWFontClass: 255 glyphs, 10x11 cell, Windows-1252 order
+WWFontClass: 255 glyphs, 16x16 cell, Windows-1252 order
+ WAYPOINT.PAL done
+ Bootstrap complete
+ ...OK
+Init Mouse
+Init Secondary Mixfiles.....[MIX] registered CONQUER.MIX count=307 size=5696288 data=3780
+ CONQUER.MIX MAPS01.MIX[MIX] registered /.opents-lab/data/MAPS01.MIX count=21 size=3667888 data=348
+ MAPS02.MIX[MIX] registered /.opents-lab/data/MAPS02.MIX count=20 size=3503408 data=332
+ maps03.mix[MIX] registered /.opents-lab/data/maps03.mix count=18 size=3713824 data=308
+[MIX] registered /.opents-lab/data/MULTI.MIX count=39 size=11959744 data=564
+ MULTI.MIX[MIX] registered SOUNDS01.MIX count=72 size=989120 data=28230912
+ SOUNDS01.MIX[MIX] registered SOUNDS.MIX count=275 size=3220720 data=3396
+ SOUNDS.MIX[MIX] registered /.opents-lab/data/SCORES.MIX count=20 size=51331936 data=332
+ SCORES.MIX[MIX] registered /.opents-lab/data/SCORES01.MIX count=8 size=20079392 data=188
+ SCORES01.MIX MOVIES01.MIX[MIX] registered /.opents-lab/data/MOVIES01.MIX count=41 size=489980368 data=588
+ MOVIES02.MIX[MIX] registered /.opents-lab/data/MOVIES02.MIX count=36 size=490655856 data=524
+ movies03.mix[MIX] registered /.opents-lab/data/movies03.mix count=23 size=462369296 data=372
+ ...OK
+Init Campaigns
+=== Init_Campaigns ===
+BattleFile: BATTLE.INI
+BattleExpansionFile: BATTLEFS.INI
+BATTLE.INI available: 1
+BATTLEFS.INI available: 1
+Battle default BATTLE.INI available=1 loaded=1 sections=2
+Battle expansion BATTLEFS.INI available=1 loaded=1 sections=2
+Campaign count after initialization: 4
+Init Heaps
+Init Threads
+Reading Game Settings
+--------- Loading SUN.INI settings ---------------
+GameSpeed = 3
+Difficulty = 1
+ScrollMethod = 0
+ScrollRate = 3
+AutoScroll is ON
+DetailLevel = 2
+SideBar on RIGHT
+Sidebar Text is ON
+Sidebar Sorting is ON
+ActionLines are ON
+ToolTips are ON
+TextBackgroundColor = 12
+AutoSaveInterval = 10800
+Resolution = 1920 X 1080
+StretchMovies is OFF
+ScaleMode is 2, IntegerScaling is OFF
+SoundVolume = 0.700000
+VoiceVolume = 1.000000
+ScoreVolume = 0.500000
+ScoreRepeat is OFF
+ScoreShuffle is OFF
+Emulated sound card latency default = 9
+--------- Complete -------------------------------
+Init Anim System
+Playing startup movies.
+VQA WWLOGO.VQA: opened 640x400, 130 frames at 15 fps.
+PortMaster presentation: mode=3 source=640,340 640x400 game=1920x1080.
+[Movie smoke] source=0,0 640x400 destination=32,0 576x360
+VQA WWLOGO.VQA: playback ended at frame 44/130 (status -10, skipped).
+PortMaster presentation: mode=0 source=0,0 1920x1080 game=1920x1080.
+[MIX] registered /.opents-lab/data/GMENU.MIX count=52 size=3910736 data=716
+[Movie smoke] PASS actual movie scaling, skip, and return to menu

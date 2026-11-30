@@ -1,0 +1,31 @@
+the first campaign autosave is slot one                          ok
+a skirmish autosave keeps the prefix a client files by           ok
+the campaign slots turn in order and start over                  ok
+a save records the slot that follows the one written             ok
+turning the campaign ring leaves the skirmish ring alone         ok
+a seeded campaign ring continues from the slot named             ok
+a seeded skirmish ring continues from its own slot               ok
+a seed the ring does not hold starts it over                     ok
+no interval means no save ever falls due                         ok
+a save falls due one interval after it was scheduled             ok
+an armed request is not due again                                ok
+an armed request is taken once                                   ok
+a completed save drops an armed request                          ok
+a completed save pushes the next one a full interval out         ok
+turning the interval off stops the saves                         ok
+an interval below zero is off                                    ok
+explicit requests coalesce with the timed interval disabled      ok
+an explicit request does not enable timed saves                  ok
+the first multiplayer save is SVGM_000.NET                       ok
+the last multiplayer save is SVGM_999.NET                        ok
+a numbered name yields its slot                                  ok
+the pattern is matched in any case                               ok
+the old fixed name is not a slot                                 ok
+a non-digit is refused                                           ok
+four digits are refused                                          ok
+another extension is refused                                     ok
+an empty or null name is refused                                 ok
+the campaign quick save has one fixed name                       ok
+the skirmish quick save keeps a file of its own                  ok
+
+PASSED

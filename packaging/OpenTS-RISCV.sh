@@ -31,7 +31,7 @@ archives=("$game_dir"/data/[t]ibsun.mix)
 [[ ! -d "$game_dir/lib" ]] || export LD_LIBRARY_PATH="$game_dir/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 cd "$save_dir"
 set +e
-"$game_dir/Game" "-DATADIR=$game_dir/data" "-USERDIR=$save_dir"
+"$game_dir/Game" "-DATADIR=$game_dir/data" "-USERDIR=$save_dir" "$@"
 status=$?
 set -e
 echo "Game exit status: $status"

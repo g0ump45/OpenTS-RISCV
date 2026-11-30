@@ -1,0 +1,9 @@
+{
+  "package": "OpenTS-RISCV-experimental-20261130-prehardware.zip",
+  "sha256": "6f741f27c3281f09e2b20cc50130085db05ca0777e7782735c25a7fb5bfc5b43",
+  "bytes": 2688291,
+  "entries": 50,
+  "tested_run": "20261130T030543Z-39f664e8fea3",
+  "game_sha256": "39f664e8fea3313b0018407fbe0d3592584f3ad606363f8a5aa5ef24d860179a",
+  "checks": "PASS ZIP integrity, exact tested Game, matching green gate, source fingerprint, execute permissions, no game assets/saves/screenshots/secrets/runtime overlays/test drivers"
+}

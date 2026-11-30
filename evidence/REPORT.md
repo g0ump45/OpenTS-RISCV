@@ -1,5 +1,7 @@
 # OpenTS-RISCV development results — 30 November 2026
 
+This is the initial-build baseline report. Later exact-image testing, fixes and results are documented in `PREHARDWARE.md`, `evidence/prehardware/report.json` and `evidence/PREHARDWARE-RESULTS.md`. Later fixes do not modify the original ARM64/Android projects; initial statements about unchanged implementation describe this baseline snapshot.
+
 ## Delivered
 
 An isolated RISC-V source workspace and a private repository at https://github.com/g0ump45/OpenTS-RISCV. GitHub's repository settings explicitly reported “This repository is currently private” before the first source upload; the connected repository API independently returned `visibility: private`. No release, tag, Pages site, public repository or collaborator invitation was created.

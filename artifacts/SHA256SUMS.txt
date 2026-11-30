@@ -1,1 +1,2 @@
 a7059eaad4db255926fd7d6cddb030fd6b74d703a59ef9a4263c765b66bbca4e  OpenTS-RISCV-experimental-20261130.zip
+6f741f27c3281f09e2b20cc50130085db05ca0777e7782735c25a7fb5bfc5b43  OpenTS-RISCV-experimental-20261130-prehardware.zip

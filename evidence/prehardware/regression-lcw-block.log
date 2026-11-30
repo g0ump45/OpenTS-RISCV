@@ -1,0 +1,10 @@
+compressed output stays within LCW_Comp_Bound                    ok
+  largest 8192 byte block: 9070 bytes from shape 1, bound 10308, old buffers 8257 and 8320
+pipe to straw round trip of blocks larger than the old buffers   ok
+  24676 bytes in 4 blocks, largest block 9074 bytes
+straw to pipe round trip in odd sized pieces                     ok
+straw reads a legacy one byte block as one byte                  ok
+pipe reads a legacy one byte block as one byte                   ok
+straw stops at a header the compressor cannot produce            ok
+pipe passes such a header through and resumes                    ok
+0 failures

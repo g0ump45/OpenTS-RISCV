@@ -19,6 +19,9 @@
 #define NOMINMAX
 #endif
 #include <windows.h>
+#ifdef OPENTS_PORTMASTER
+#include "portmaster_glyphs.h"
+#endif
 
 
 namespace {
@@ -112,12 +115,31 @@ int Best_Fit_Index(unsigned page, short * cache, char32_t code)
 
 	short & slot = cache[code];
 	if (slot == 0) {
+#ifdef OPENTS_PORTMASTER
+		// The Android-derived Windows conversion shim is a stub on Linux.
+		// Keep legacy-font lookup deterministic without locale or iconv modules.
+		int byte = -1;
+		if (page == 1252) {
+			byte = UTF8::Windows_1252_Index(code);
+		} else if (page == 437) {
+			for (int index = 0; index < 128; ++index) {
+				if (Portmaster_CP437_High[index] == code) { byte = index + 128; break; }
+			}
+		}
+		if (byte == -1) {
+			for (auto const & fallback : Portmaster_Glyph_Fallbacks) {
+				if (fallback.code == code) { byte = fallback.ascii; break; }
+			}
+		}
+		slot = (byte >= 0x20 && byte != 0x7F) ? static_cast<short>(byte) : static_cast<short>(-1);
+#else
 		wchar_t wide = (wchar_t)code;
 		char narrow = 0;
 		BOOL defaulted = FALSE;
 		int written = WideCharToMultiByte(page, 0, &wide, 1, &narrow, 1, NULL, &defaulted);
 		unsigned char byte = (unsigned char)narrow;
 		slot = (written == 1 && !defaulted && byte >= 0x20 && byte != 0x7F) ? (short)byte : (short)-1;
+#endif
 	}
 	return(slot);
 }

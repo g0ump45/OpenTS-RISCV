@@ -13,6 +13,9 @@
 #include <cstring>
 #include <string>
 #include <vector>
+#ifdef OPENTS_PORTMASTER
+#include <sys/stat.h>
+#endif
 
 static int Failures = 0;
 static int Checks = 0;
@@ -40,7 +43,11 @@ static void Check_Result(char const * name, SaveFileClass::ResultType actual, Sa
 
 static std::string Scratch_Path(char const * name)
 {
+#ifdef OPENTS_PORTMASTER
+	return(Scratch + "/" + name);
+#else
 	return(Scratch + "\\" + name);
+#endif
 }
 
 
@@ -70,6 +77,18 @@ static std::vector<unsigned char> Prose(std::size_t length)
 static std::vector<unsigned char> Read_Whole_File(char const * path)
 {
 	std::vector<unsigned char> data;
+#ifdef OPENTS_PORTMASTER
+	FILE *file = std::fopen(path, "rb");
+	if (!file) return data;
+	if (std::fseek(file, 0, SEEK_END) == 0) {
+		long const size = std::ftell(file);
+		if (size > 0 && std::fseek(file, 0, SEEK_SET) == 0) {
+			data.resize(size);
+			if (std::fread(data.data(), 1, data.size(), file) != data.size()) data.clear();
+		}
+	}
+	std::fclose(file);
+#else
 	HANDLE const file = CreateFileA(path, GENERIC_READ, FILE_SHARE_READ, nullptr, OPEN_EXISTING,
 		FILE_ATTRIBUTE_NORMAL, nullptr);
 	if (file == INVALID_HANDLE_VALUE) return(data);
@@ -80,12 +99,19 @@ static std::vector<unsigned char> Read_Whole_File(char const * path)
 		if (!ReadFile(file, data.data(), size, &got, nullptr) || got != size) data.clear();
 	}
 	CloseHandle(file);
+#endif
 	return(data);
 }
 
 
 static bool Write_Whole_File(char const * path, std::vector<unsigned char> const & data)
 {
+#ifdef OPENTS_PORTMASTER
+	FILE *file = std::fopen(path, "wb");
+	if (!file) return false;
+	bool const ok = data.empty() || std::fwrite(data.data(), 1, data.size(), file) == data.size();
+	return std::fclose(file) == 0 && ok;
+#else
 	HANDLE const file = CreateFileA(path, GENERIC_WRITE, 0, nullptr, CREATE_ALWAYS,
 		FILE_ATTRIBUTE_NORMAL, nullptr);
 	if (file == INVALID_HANDLE_VALUE) return(false);
@@ -96,16 +122,24 @@ static bool Write_Whole_File(char const * path, std::vector<unsigned char> const
 	}
 	CloseHandle(file);
 	return(ok);
+#endif
 }
 
 
 static bool File_Exists(char const * path)
 {
+#ifdef OPENTS_PORTMASTER
+	FILE *file = std::fopen(path, "rb");
+	if (!file) return false;
+	std::fclose(file);
+	return true;
+#else
 	HANDLE const file = CreateFileA(path, GENERIC_READ, FILE_SHARE_READ, nullptr, OPEN_EXISTING,
 		FILE_ATTRIBUTE_NORMAL, nullptr);
 	if (file == INVALID_HANDLE_VALUE) return(false);
 	CloseHandle(file);
 	return(true);
+#endif
 }
 
 
@@ -464,7 +498,11 @@ int main(int argc, char ** argv)
 	}
 
 	Scratch = (argc > 1) ? argv[1] : ".";
+#ifdef OPENTS_PORTMASTER
+	mkdir(Scratch.c_str(), 0700);
+#else
 	CreateDirectoryA(Scratch.c_str(), nullptr);
+#endif
 
 	Test_Round_Trip();
 	Test_Cuts();
@@ -477,7 +515,11 @@ int main(int argc, char ** argv)
 	char const * const names[] = { "ROUNDTRIP.SAV", "NOISE.SAV", "EMPTY.SAV", "REPLACE.SAV",
 		"LIMITS.SAV", "PLAIN.SAV", "GOOD.SAV", "DAMAGED.SAV" };
 	for (char const * name : names) {
+#ifdef OPENTS_PORTMASTER
+		std::remove(Scratch_Path(name).c_str());
+#else
 		DeleteFileA(Scratch_Path(name).c_str());
+#endif
 	}
 
 	printf("%d checks, %d failures\n", Checks, Failures);

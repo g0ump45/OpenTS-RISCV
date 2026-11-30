@@ -8,9 +8,9 @@ ELF Header:
   Type:                              DYN (Position-Independent Executable file)
   Machine:                           RISC-V
   Version:                           0x1
-  Entry point address:               0x10ecac
+  Entry point address:               0x10f884
   Start of program headers:          64 (bytes into file)
-  Start of section headers:          6426832 (bytes into file)
+  Start of section headers:          6432488 (bytes into file)
   Flags:                             0x5, RVC, double-float ABI
   Size of this header:               64 (bytes)
   Size of program headers:           56 (bytes)
@@ -19,7 +19,7 @@ ELF Header:
   Number of section headers:         35
   Section header string table index: 33
 
-Dynamic section at offset 0x423988 contains 30 entries:
+Dynamic section at offset 0x424b28 contains 30 entries:
   Tag        Type                         Name/Value
  0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
  0x0000000000000001 (NEEDED)             Shared library: [libSDL2-2.0.so.0]
@@ -34,18 +34,18 @@ Dynamic section at offset 0x423988 contains 30 entries:
  0x000000006ffffff9 (RELACOUNT)          12214
  0x0000000000000017 (JMPREL)             0x4eac8
  0x0000000000000002 (PLTRELSZ)           6648 (bytes)
- 0x0000000000000003 (PLTGOT)             0x4311a0
+ 0x0000000000000003 (PLTGOT)             0x432340
  0x0000000000000014 (PLTREL)             RELA
  0x0000000000000006 (SYMTAB)             0x340
  0x000000000000000b (SYMENT)             24 (bytes)
  0x0000000000000005 (STRTAB)             0x2454
  0x000000000000000a (STRSZ)              7188 (bytes)
  0x000000006ffffef5 (GNU_HASH)           0x2408
- 0x0000000000000020 (PREINIT_ARRAY)      0x40e270
+ 0x0000000000000020 (PREINIT_ARRAY)      0x40f410
  0x0000000000000021 (PREINIT_ARRAYSZ)    8 (bytes)
- 0x0000000000000019 (INIT_ARRAY)         0x40e280
+ 0x0000000000000019 (INIT_ARRAY)         0x40f420
  0x000000000000001b (INIT_ARRAYSZ)       792 (bytes)
- 0x000000000000001a (FINI_ARRAY)         0x40e278
+ 0x000000000000001a (FINI_ARRAY)         0x40f418
  0x000000000000001c (FINI_ARRAYSZ)       8 (bytes)
  0x000000006ffffff0 (VERSYM)             0x2020
  0x000000006ffffffe (VERNEED)            0x2288

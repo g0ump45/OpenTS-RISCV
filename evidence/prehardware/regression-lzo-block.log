@@ -1,0 +1,11 @@
+pipe to straw round trip                                         ok
+  24676 bytes in 4 blocks, largest block 8229 bytes, a block's worst case is 8771
+straw to pipe round trip in odd sized pieces                     ok
+a block that will not compress round trips and stays in its buffer ok
+  8192 bytes of random data compressed to 8229
+the straw separates the end of a stream from a cut one           ok
+the straw yields nothing behind a header the compressor cannot write ok
+a corrupted block stays inside a block whether or not it is caught ok
+  20 corruptions rejected, 450 still decoded to their claimed length
+the pipe refuses a block larger than it can accumulate           ok
+0 failures

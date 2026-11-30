@@ -1,16 +1,28 @@
 from pathlib import Path
-import hashlib, shutil, zipfile
+import argparse,hashlib,json,subprocess,sys,zipfile
 
 root = Path(__file__).resolve().parents[1]
+parser=argparse.ArgumentParser(description='Package only a build with a matching green pre-hardware report.')
+parser.add_argument('--report',type=Path,default=root/'evidence/prehardware/report.json')
+args=parser.parse_args()
 binary = root / 'build-riscv64/bin/Game'
 if not binary.is_file():
     raise SystemExit('No built engine; refusing to label an incomplete package as playable')
 raw = binary.read_bytes()
+if not args.report.is_file(): raise SystemExit('Missing pre-hardware report; run the test lab first')
+report=json.loads(args.report.read_text())
+if report.get('automated_gate')!='PASS' or not report.get('eligible_for_hardware_test'):
+    raise SystemExit('Pre-hardware gate is not green; refusing to package')
+if report.get('artifacts_sha256',{}).get('Game')!=hashlib.sha256(raw).hexdigest():
+    raise SystemExit('The report is for a different Game executable; refusing to package')
+current=json.loads(subprocess.check_output([sys.executable,str(root/'scripts/source-fingerprint.py'),'--root',str(root)],text=True))
+if current!=report.get('source_fingerprint'):
+    raise SystemExit('Source changed after the tested build; rebuild and retest before packaging')
 if raw[:6] != b'\x7fELF\x02\x01' or int.from_bytes(raw[18:20], 'little') != 243:
     raise SystemExit('Expected a little-endian ELF64 RISC-V engine')
 dist = root / 'dist'
 dist.mkdir(exist_ok=True)
-path = dist / 'OpenTS-RISCV-experimental-20261130.zip'
+path = dist / 'OpenTS-RISCV-experimental-20261130-prehardware.zip'
 with zipfile.ZipFile(path, 'w', zipfile.ZIP_DEFLATED) as z:
     def add(source, target, executable=False):
         info = zipfile.ZipInfo(target)
@@ -23,14 +35,16 @@ with zipfile.ZipFile(path, 'w', zipfile.ZIP_DEFLATED) as z:
     add(root/'TESTER.md', 'README.md')
     add(root/'evidence/BUILD-INFO.txt', 'opents-riscv/BUILD-INFO.txt')
     add(root/'provenance/riscv-source-manifest.json', 'opents-riscv/riscv-source-manifest.json')
+    add(args.report,'opents-riscv/diagnostics/prehardware-report.json')
     for name in ('LICENSE.md','THIRD_PARTY_NOTICES.md'):
         add(root/name, 'opents-riscv/'+name)
     for p in (root/'thirdparty').rglob('*'):
         if p.is_file() and (p.name in {'LICENSE','COPYING'} or p.parent.name == 'licenses'):
             add(p, 'opents-riscv/licenses/'+p.relative_to(root/'thirdparty').as_posix())
-    for p in (root/'evidence').glob('*'):
-        if p.is_file() and (p.suffix == '.txt' or p.name.startswith('qemu-')):
-            add(p, 'opents-riscv/diagnostics/'+p.name)
+    for name in ('Game-elf.txt','source-integrity.txt'):
+        add(root/'evidence'/name,'opents-riscv/diagnostics/'+name)
+    for p in (root/'evidence/prehardware').glob('*.log'):
+        add(p,'opents-riscv/diagnostics/'+p.name)
     z.writestr('opents-riscv/data/PLACE_GAME_DATA_HERE.txt', 'Supply your own Tiberian Sun data. No game assets are included.\n')
 (dist/'SHA256SUMS.txt').write_text(hashlib.sha256(path.read_bytes()).hexdigest()+'  '+path.name+'\n')
 print(path)
