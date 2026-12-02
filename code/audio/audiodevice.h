@@ -92,3 +92,6 @@ class NullAudioDeviceClass : public AudioDeviceClass
 
 // Creates the miniaudio-backed device. Returns null if the library cannot be set up.
 std::unique_ptr<AudioDeviceClass> Audio_Create_Miniaudio_Device(void);
+#ifdef OPENTS_PORTMASTER
+std::unique_ptr<AudioDeviceClass> Audio_Create_SDL_Device(void);
+#endif

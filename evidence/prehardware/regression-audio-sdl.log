@@ -1,0 +1,6 @@
+SDL audio: driver=dummy requested=256 ms backend-period=1024 frames 21.3 ms at 48000 Hz; bounded SDL queue plus at most 1024 frames; backend buffering additional
+SDL audio: driver=dummy requested=256 ms backend-period=1024 frames 21.3 ms at 48000 Hz; bounded SDL queue plus at most 1024 frames; backend buffering additional
+SDL audio: driver=dummy requested=512 ms backend-period=1024 frames 21.3 ms at 48000 Hz; bounded SDL queue plus at most 1024 frames; backend buffering additional
+SDL audio: driver=dummy requested=512 ms backend-period=1024 frames 21.3 ms at 48000 Hz; bounded SDL queue plus at most 1024 frames; backend buffering additional
+SDL audio: invalid latency; use 256 or 512 ms
+PASS SDL audio queue: both latencies, bounded small-block rendering, stop/restart/reopen, invalid settings

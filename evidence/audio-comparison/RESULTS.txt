@@ -1,0 +1,24 @@
+OpenTS-RISCV audio comparison - 2 December 2026
+
+Exact Batocera v44 userspace/QEMU main gate: 35 PASS, 1 optional UNSUPPORTED.
+SDL audio device adapter: both latency targets, bounded small-block rendering,
+stop/restart/reopen and invalid-setting refusal pass.
+Full game: original audio at 800x480,1280x720,1920x1080; live save/reload;
+SDL 256, SDL 512 and Sound Off gameplay at 1280x720; clean exit all profiles.
+Menu navigation and original movie playback pass.
+Supplemental actual VQA playback/skip/menu restoration: PASS for both SDL profiles.
+The audio movie helper injects Skip earlier because QEMU can present fewer than
+30 frames during real-time audio playback. The earlier helper was stopped and
+corrected; final logs come from clean completed runs.
+Four comparison launchers, arguments/paths with spaces, permission repair and
+existing-save preservation: PASS. Tester log checker: 15 tests PASS.
+ZIP integrity, byte identity to tested Game/launchers, executable metadata and
+absence of game assets/saves/secrets/lab graphics overlays: PASS.
+
+Audio sink: SDL dummy, not a physical sound device. Graphics: lab-only softpipe.
+These results do not establish crackle reduction, HDMI sound/sync, physical
+controller operation or improved real-board frame rate. Hardware comparison
+remains necessary. No public release has been created.
+
+Package SHA256: 5a135ef36815ca7cf7bb1e1a300ae309dcf8a8064953d94f19f7e09d1e064983
+Game SHA256: e4eb369b546fe58e9a28eacfdf43e5c9aff9001e7a5ec90ff79db842664debbc

@@ -1,0 +1,18 @@
+VisionFive 2 hardware feedback received 2 December 2026
+
+Tester logs: startup-20261202-142721-4985.log and startup-20261202-142831-5477.log.
+Both identify riscv64, Batocera 44 (2026/11/22), glibc 2.43, SDL 2.32.10,
+Wayland and OpenGL ES 2 rendering. Both end with Game and Launcher status 0.
+The second starts at 1280x720 and completes a mission loop with average FPS 12.
+Both use the existing miniaudio device: Built-in Audio Stereo, 48000 Hz,
+4 x 1080 frames (90 ms nominal device buffers).
+
+Tester-reported observations: menus/cutscenes/HDMI gameplay display correctly;
+resolution persists across restart; audio is choppy/garbled; video is slow.
+The logs do not establish audio underruns or that audio causes the slowdown.
+
+This update adds optional SDL2 queued audio (256/512 ms queue targets), an
+explicit audio-disabled profile, backend/buffer logging, comparison launchers,
+and automatic restoration of Game executable permission when possible.
+Default launcher retains miniaudio. Controls, scaling, save formats and game
+assets are unchanged. No tester account information or raw incoming logs copied.

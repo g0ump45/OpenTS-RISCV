@@ -4,6 +4,7 @@ import argparse,hashlib,json,subprocess,sys,zipfile
 root = Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser(description='Package only a build with a matching green pre-hardware report.')
 parser.add_argument('--report',type=Path,default=root/'evidence/prehardware/report.json')
+parser.add_argument('--name',default='OpenTS-RISCV-experimental-20261130-prehardware.zip')
 args=parser.parse_args()
 binary = root / 'build-riscv64/bin/Game'
 if not binary.is_file():
@@ -22,7 +23,8 @@ if raw[:6] != b'\x7fELF\x02\x01' or int.from_bytes(raw[18:20], 'little') != 243:
     raise SystemExit('Expected a little-endian ELF64 RISC-V engine')
 dist = root / 'dist'
 dist.mkdir(exist_ok=True)
-path = dist / 'OpenTS-RISCV-experimental-20261130-prehardware.zip'
+if Path(args.name).name != args.name or not args.name.endswith('.zip'): raise SystemExit('Expected a ZIP filename')
+path = dist / args.name
 with zipfile.ZipFile(path, 'w', zipfile.ZIP_DEFLATED) as z:
     def add(source, target, executable=False):
         info = zipfile.ZipInfo(target)
@@ -31,6 +33,10 @@ with zipfile.ZipFile(path, 'w', zipfile.ZIP_DEFLATED) as z:
         info.compress_type = zipfile.ZIP_DEFLATED
         z.writestr(info, source.read_bytes())
     add(root/'packaging/OpenTS-RISCV.sh', 'OpenTS-RISCV.sh', True)
+    for p in (root/'packaging').glob('OpenTS Audio *.sh'):
+        add(p,p.name,True)
+    if (root/'packaging/AUDIO-TEST.txt').is_file():
+        add(root/'packaging/AUDIO-TEST.txt','AUDIO-TEST.txt')
     add(binary, 'opents-riscv/Game', True)
     add(root/'TESTER.md', 'README.md')
     add(root/'evidence/BUILD-INFO.txt', 'opents-riscv/BUILD-INFO.txt')

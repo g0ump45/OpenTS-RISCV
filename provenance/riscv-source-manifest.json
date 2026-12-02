@@ -41,7 +41,7 @@
   },
   {
     "path": "TESTER.md",
-    "sha256": "0605593281980abf77e59e7fd9714b77688504d51f982165a770a7b3a0139fd1"
+    "sha256": "a502b5fc24d043694ceccfc87af489dda33053b3f1b2d5646e50f4c016b7680c"
   },
   {
     "path": "THIRD_PARTY_NOTICES.md",
@@ -649,7 +649,7 @@
   },
   {
     "path": "code/audio/audiodevice.h",
-    "sha256": "e31fbb4b5cb656cf902fe5e1538fdb95ca10c7a624c947117412266d15f81a1e"
+    "sha256": "68eac55c60a22021e1a406578ea157a6c59f07a08eee44c19059defc370dc745"
   },
   {
     "path": "code/audio/audiodevice_ma.cpp",
@@ -660,8 +660,12 @@
     "sha256": "89c887c83c043daa8c663a5686aa87b5cbc23df050d326a0ab044e32883aeb54"
   },
   {
+    "path": "code/audio/audiodevice_sdl.cpp",
+    "sha256": "e13c00f717c4f63bbecf7e06ee7e3d294dc21ac4e8fa31cdd8f9abde9cb632dc"
+  },
+  {
     "path": "code/audio/audioengine.cpp",
-    "sha256": "30450d92032c0a4ea9ed9e2b40b8a562ac548306d7278971ae2306d927f0a2f8"
+    "sha256": "dcf6de66ac75fac4361356037c197d42ec093313197bcb6f4f7aa7b3181e933b"
   },
   {
     "path": "code/audio/audioengine.h",
@@ -4320,8 +4324,28 @@
     "sha256": "dc209e2142c50c130308153d28a399a41a0257c00c8be3da13ed27d2d353fd8e"
   },
   {
+    "path": "packaging/AUDIO-TEST.txt",
+    "sha256": "65761182e3131224fa512da86cdb2a406143862a5ff28da5ffa9fbaa237c03a3"
+  },
+  {
+    "path": "packaging/OpenTS Audio Original.sh",
+    "sha256": "a3b032c5a2889b0a37f0e083836701d955669cfa96468bf0d48a89ebeb99ab1c"
+  },
+  {
+    "path": "packaging/OpenTS Audio SDL 256.sh",
+    "sha256": "d3b019a87bbad3fb35e0b9b026b87bec6816c511bd64e5c2d50cd77d7285fa2c"
+  },
+  {
+    "path": "packaging/OpenTS Audio SDL 512.sh",
+    "sha256": "30b0777072678a70a1a3268a6f9585b02366ba5261ea1680148011d7fc644f68"
+  },
+  {
+    "path": "packaging/OpenTS Audio Sound Off.sh",
+    "sha256": "b17c994ec0ddbcf276bcb299054b6fd7292eb2bd53b8afc2142928c8c9caeec9"
+  },
+  {
     "path": "packaging/OpenTS-RISCV.sh",
-    "sha256": "f315db46efc63302a49f6cd09cccc6cd972e53636b7b73c4a931ac4172bf9ced"
+    "sha256": "f7e25cd88799fd74856b95ab0aec11ec3b5f43df00db2428bb659931dde46696"
   },
   {
     "path": "platform/portmaster/CMakeLists.txt",
@@ -4385,7 +4409,7 @@
   },
   {
     "path": "scripts/package-tester.py",
-    "sha256": "f3b42c94457aa1598e842253ce489e1f1b591eaffdaf2ee31fc855fdfc5f2e82"
+    "sha256": "033d679705ead635861f6b56e0d5421e11be6b9c04bc0cd1bc687b21d3972130"
   },
   {
     "path": "scripts/prehardware-wsl.sh",
@@ -4397,7 +4421,7 @@
   },
   {
     "path": "scripts/run-prehardware.py",
-    "sha256": "28a9f613be35d32f3959b7755e6cfec585a0ada30c0fdd54e1400d48f0f458b5"
+    "sha256": "170e7986e5d9476ab3139caf6c04e913987e07b28f7d4550ab574926b10db326"
   },
   {
     "path": "scripts/run-wsl-build.sh",
@@ -4425,7 +4449,31 @@
   },
   {
     "path": "scripts/write-build-info.py",
-    "sha256": "6004541b2b40bb353d5e9b5f1a4ebe3ccf403cac99e9766015aa978b2bd0e3e9"
+    "sha256": "705ca5e66a6479b180ae1492801a94d58777e0baa2676bdb7a2378b75650d9fe"
+  },
+  {
+    "path": "support/Analyze Tester Log.cmd",
+    "sha256": "7c1579bbe499761f5f4ea9a1e1bfb11a3b1dae2207d6a07dd764a6a4cc5a4868"
+  },
+  {
+    "path": "support/README.md",
+    "sha256": "e46b9797ac3478c12e5f24bb674278fa3fe9f2bea6796cd87560344c868dc3c6"
+  },
+  {
+    "path": "support/analyze_tester_log.py",
+    "sha256": "1bce383532efdcb3ba51b3952851bc8da415f510665247a0e1d9055c2398c2b5"
+  },
+  {
+    "path": "support/test_analyze_tester_log.py",
+    "sha256": "0634e285860df66de7afa41648af6783e75e44902b8370aedd752e07c021dbd6"
+  },
+  {
+    "path": "support/verify-audio-cutscenes.py",
+    "sha256": "8eb7b33be521c5f1932bfa2fee4d7391f016de9074f044f32ce7e1834997c67b"
+  },
+  {
+    "path": "support/verify-audio-launchers.py",
+    "sha256": "c4751f5476cf551b266ac19724e518e5ddeadc7c71b6681c6735e8cd847b3c93"
   },
   {
     "path": "tests/CMakeLists.txt",
@@ -4641,7 +4689,11 @@
   },
   {
     "path": "tests/prehardware/CMakeLists.txt",
-    "sha256": "0f9d48773eed805c8b3285c99ff894daa971f7aed8143c5bdc1dbd1390583016"
+    "sha256": "d3d43603f4572b6e8ecdb28d342f1c864d02763815bb70f1f7cfd28eb37e9c42"
+  },
+  {
+    "path": "tests/prehardware/audio-sdl.cpp",
+    "sha256": "7bc49f7d7c20b1bb171de52812c064f399be94f21d0f6ba4e3206a438d31eb0b"
   },
   {
     "path": "tests/prehardware/chroot-exec.c",

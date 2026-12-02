@@ -2,7 +2,7 @@
   {
     "name": "game-before.bmp",
     "nonblank": true,
-    "sha256": "27621472ac5be3addae7984f73d2c3cd7fd7afe1f4a90d5c656be6a02edf7a5c"
+    "sha256": "0e66fbf25f973c7bb9fe10cf01388c796e9976c4f76cbdb702250589230d65cb"
   },
   {
     "name": "menu-1080.bmp",
@@ -17,6 +17,6 @@
   {
     "name": "game-after.bmp",
     "nonblank": true,
-    "sha256": "c31a3a85055256b66e888eefbeb22393032375adcb1576696367df35c5f8f9b3"
+    "sha256": "64a7bc119c7d6135debf2e628c8fb34b5b8a71b86b237e160a634f68301ff22b"
   }
 ]

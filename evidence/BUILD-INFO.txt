@@ -1,9 +1,9 @@
-OpenTS-RISCV private experimental development build 20261130
+OpenTS-RISCV private experimental audio comparison build 20261202
 Target: riscv64 Linux RV64GC / LP64D; VisionFive 2 / JH7110 hardware validation pending
 Compiler: Clang 18.1.3, GCC 13 cross C++ library, Ubuntu 24.04 RISC-V development sysroot
 Engine save/version stamp: 0.2.0
-Game SHA256: 39f664e8fea3313b0018407fbe0d3592584f3ad606363f8a5aa5ef24d860179a
-RISC-V source manifest SHA256: 6a8c8166bc9a5e5776113f94fadf77511e38978f5cbce95044ccbb2587b35ef0
+Game SHA256: e4eb369b546fe58e9a28eacfdf43e5c9aff9001e7a5ec90ff79db842664debbc
+RISC-V source manifest SHA256: ee23f357542a2883e76923ceefb051f71140554ce222e0640825cbbf1164c388
 Highest required GLIBC: 2.38
 Highest required GLIBCXX: 3.4.31
 No game data, user saves or credentials included.

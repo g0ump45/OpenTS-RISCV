@@ -16,7 +16,7 @@ def highest(prefix):
     versions=set(re.findall(re.escape(prefix)+r'([0-9]+(?:\.[0-9]+)+)',elf))
     return max(versions,key=lambda s:tuple(map(int,s.split('.')))) if versions else 'none found'
 text='\n'.join([
-    'OpenTS-RISCV private experimental development build 20261130',
+    'OpenTS-RISCV private experimental audio comparison build 20261202',
     'Target: riscv64 Linux RV64GC / LP64D; VisionFive 2 / JH7110 hardware validation pending',
     'Compiler: Clang 18.1.3, GCC 13 cross C++ library, Ubuntu 24.04 RISC-V development sysroot',
     'Engine save/version stamp: 0.2.0',

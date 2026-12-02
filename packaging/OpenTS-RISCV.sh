@@ -11,7 +11,7 @@ printf 'OpenTS-RISCV experimental startup %s\n' "$(date -Iseconds)"
 printf 'Architecture: %s\n' "$(uname -m)"
 getconf GNU_LIBC_VERSION || true
 [[ ! -r /usr/share/batocera/batocera.version ]] || cat /usr/share/batocera/batocera.version
-for variable in SDL_VIDEODRIVER SDL_RENDER_DRIVER SDL_AUDIODRIVER DISPLAY WAYLAND_DISPLAY XDG_RUNTIME_DIR OPENTS_LAYOUT; do
+for variable in SDL_VIDEODRIVER SDL_RENDER_DRIVER SDL_AUDIODRIVER DISPLAY WAYLAND_DISPLAY XDG_RUNTIME_DIR OPENTS_LAYOUT OPENTS_AUDIO_BACKEND OPENTS_AUDIO_LATENCY_MS; do
     printf '%s=%s\n' "$variable" "${!variable-}"
 done
 if [[ $(uname -m) != riscv64 ]]; then
@@ -24,7 +24,12 @@ if [[ ${OPENTS_DIAGNOSTICS_ONLY:-0} == 1 ]]; then
     [[ ! -r /proc/asound/cards ]] || cat /proc/asound/cards
     echo 'Diagnostics complete; engine not started.'; exit 0
 fi
-[[ -x "$game_dir/Game" ]] || { echo 'RISC-V Game binary missing or not executable.'; exit 3; }
+[[ -f "$game_dir/Game" ]] || { echo 'RISC-V Game binary missing; expected opents-riscv/Game beside this launcher.'; exit 3; }
+if [[ ! -x "$game_dir/Game" ]]; then
+    echo 'Restoring executable permission on bundled Game.'
+    chmod u+x "$game_dir/Game" || { echo 'Cannot restore Game executable permission.'; exit 3; }
+fi
+[[ -x "$game_dir/Game" ]] || { echo 'Game is not executable; check filesystem mount permissions.'; exit 3; }
 shopt -s nullglob nocaseglob
 archives=("$game_dir"/data/[t]ibsun.mix)
 (( ${#archives[@]} )) || { echo 'Place your Tiberian Sun data in opents-riscv/data with TIBSUN.MIX at its top level.'; exit 4; }

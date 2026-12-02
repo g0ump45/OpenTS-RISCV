@@ -18,6 +18,7 @@
 
 #include <algorithm>
 #include <cstring>
+#include <cstdlib>
 #include <thread>
 
 namespace {
@@ -178,7 +179,19 @@ bool AudioEngineClass::Init(void)
 		return(false);
 	}
 
+#ifdef OPENTS_PORTMASTER
+	const char * backend = std::getenv("OPENTS_AUDIO_BACKEND");
+	if (backend && std::strcmp(backend, "off") == 0) {
+		DebugString("Audio: explicitly disabled for comparison\n");
+		Mixer.Shutdown();
+		return false;
+	}
+	const bool use_sdl = backend && std::strcmp(backend, "sdl") == 0;
+	DebugString("Audio backend selected: %s\n", use_sdl ? "sdl" : "miniaudio");
+	Device = use_sdl ? Audio_Create_SDL_Device() : Audio_Create_Miniaudio_Device();
+#else
 	Device = Audio_Create_Miniaudio_Device();
+#endif
 	if (Device == nullptr || !Device->Open(AUDIO_MIX_RATE, AUDIO_MIX_CHANNELS, AudioMixerClass::Render_Callback, &Mixer) || !Device->Start()) {
 		DebugString("Audio: no output device, sound disabled\n");
 		if (Device != nullptr) {

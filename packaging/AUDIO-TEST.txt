@@ -1,0 +1,29 @@
+OpenTS-RISCV private experimental audio comparison - 2 December 2026
+
+Close the game before installing. Extract over the existing ports installation.
+Keep your opents-riscv/data folder and saves. No game assets are supplied.
+The ZIP includes an updated Game, main launcher and four comparison launchers.
+If launchers do not appear, refresh the Ports game list.
+If extraction loses permissions, mark the .sh files executable. The main launcher
+now restores the Game executable permission when possible.
+
+1. Start "OpenTS Audio SDL 256". Test the same cutscene and mission at 1280x720.
+2. Quit fully. Start "OpenTS Audio SDL 512" and repeat the same test.
+3. Quit fully. Start "OpenTS Audio Sound Off" and compare mission smoothness.
+4. "OpenTS Audio Original" repeats the previous miniaudio path if needed.
+
+For each run, report: launcher name, audio clear/choppy, video smoothness,
+obvious sound delay or cutscene sync problems. Send the newest startup logs
+from /userdata/saves/opents-riscv/logs/ after the comparisons.
+Please also try quitting/reopening and saving/loading in the preferred profile.
+
+256/512 select the target SDL queue duration in milliseconds. The queue may
+overshoot by at most one 1024-frame mixer block. The startup log records the
+backend period; hardware/backend buffering is additional. Bigger buffers may improve crackling but increase sound delay.
+SDL2 is an audio abstraction; its underlying driver may still be ALSA/PulseAudio.
+The log records the driver. We do not force a different system audio service.
+
+The main OpenTS-RISCV launcher keeps original audio by default. The named test
+launchers select their profile for that run only. All profiles share saves and
+settings; none changes Batocera's global audio configuration.
+PC/QEMU tests do not establish audible output or real-board performance.

@@ -1,5 +1,5 @@
 
-OpenTS-RISCV experimental startup 2026-11-30T04:07:06+01:00
+OpenTS-RISCV experimental startup 2026-12-02T23:57:50+01:00
 Architecture: riscv64
 glibc 2.43
 44 2026/11/22 15:28
@@ -8,15 +8,17 @@ SDL_RENDER_DRIVER=software
 SDL_AUDIODRIVER=dummy
 DISPLAY=
 WAYLAND_DISPLAY=wayland-lab
-XDG_RUNTIME_DIR=/.opents-lab/wayland/20261130T030543Z-39f664e8fea3
+XDG_RUNTIME_DIR=/.opents-lab/wayland/20261202T225624Z-e4eb369b546f
 OPENTS_LAYOUT=
+OPENTS_AUDIO_BACKEND=
+OPENTS_AUDIO_LATENCY_MS=
 MillisecondTimerClass low = 1000, high = 0
 OpenTS-RISCV experimental 20261130: startup
-[GameDirs] User directory is /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/user/.
-[GameDirs] Data directory is /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/.
-[GameDirs] Searching /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/INI/.
-[GameDirs] Searching /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/MIX/.
-[GameDirs] Searching /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/Maps/.
+[GameDirs] User directory is /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/user/.
+[GameDirs] Data directory is /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/.
+[GameDirs] Searching /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/INI/.
+[GameDirs] Searching /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/MIX/.
+[GameDirs] Searching /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/Maps/.
 INFO: OpenTS display-test 20261129-ui1 SDL=2.32.10 driver=wayland requested=800x480
 INFO: OpenTS renderer=software flags=0xd display=0 bounds=0,0 2560x1440 initial drawable=2560x1440
 INFO: OpenTS requested layout=custom frame=800x480
@@ -29,6 +31,7 @@ SidebarSurface (168x480)
 HiddenSurface (800x480)
 AlternateSurface (800x480)
 Calc_Confining_Rect(0,0,640,480)
+Audio backend selected: miniaudio
 ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
 ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_card_id returned error: No such file or directory
 ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
@@ -63,12 +66,12 @@ Init_Keys - declarations
 Init_Keys - Load
 Init_Keys - Init fast key
 Bootstrap.....INFO: OpenTS display update: window=640x360 drawable=640x360 viewport=0,0 640x360 frame=800x480 dest=20,0 600x360 flags=0x2026
-[MIX] registered /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/PATCH.MIX count=3 size=606704 data=132
- PATCH.MIX[MIX] registered /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/EXPAND03.MIX count=42 size=466083963 data=514
- EXPAND03.MIX[MIX] registered /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/EXPAND02.MIX count=3 size=88146214 data=46
- EXPAND02.MIX[MIX] registered /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/EXPAND01.MIX count=50 size=36972304 data=692
+[MIX] registered /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/PATCH.MIX count=3 size=606704 data=132
+ PATCH.MIX[MIX] registered /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/EXPAND03.MIX count=42 size=466083963 data=514
+ EXPAND03.MIX[MIX] registered /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/EXPAND02.MIX count=3 size=88146214 data=46
+ EXPAND02.MIX[MIX] registered /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/EXPAND01.MIX count=50 size=36972304 data=692
  EXPAND01.MIX[MIX] registered ECACHE01.MIX count=47 size=2228544 data=17401000
- ECACHE01.MIX[MIX] registered /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/TIBSUN.MIX count=17 size=75094416 data=300
+ ECACHE01.MIX[MIX] registered /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/TIBSUN.MIX count=17 size=75094416 data=300
  TIBSUN.MIX (android early cache) TIBSUN.MIX cached CACHE.MIX[MIX] registered CACHE.MIX count=26 size=168752 data=404
  CACHE.MIX[MIX] registered LOCAL.MIX count=317 size=18040816 data=3900
  LOCAL.MIXWWFontClass: 219 glyphs, 16x16 cell, code page 437 order
@@ -82,17 +85,17 @@ WWFontClass: 255 glyphs, 16x16 cell, Windows-1252 order
  ...OK
 Init Mouse
 Init Secondary Mixfiles.....[MIX] registered CONQUER.MIX count=307 size=5696288 data=3780
- CONQUER.MIX MAPS01.MIX[MIX] registered /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/MAPS01.MIX count=21 size=3667888 data=348
- MAPS02.MIX[MIX] registered /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/MAPS02.MIX count=20 size=3503408 data=332
- maps03.mix[MIX] registered /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/maps03.mix count=18 size=3713824 data=308
-[MIX] registered /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/MULTI.MIX count=39 size=11959744 data=564
+ CONQUER.MIX MAPS01.MIX[MIX] registered /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/MAPS01.MIX count=21 size=3667888 data=348
+ MAPS02.MIX[MIX] registered /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/MAPS02.MIX count=20 size=3503408 data=332
+ maps03.mix[MIX] registered /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/maps03.mix count=18 size=3713824 data=308
+[MIX] registered /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/MULTI.MIX count=39 size=11959744 data=564
  MULTI.MIX[MIX] registered SOUNDS01.MIX count=72 size=989120 data=28230912
  SOUNDS01.MIX[MIX] registered SOUNDS.MIX count=275 size=3220720 data=3396
- SOUNDS.MIX[MIX] registered /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/SCORES.MIX count=20 size=51331936 data=332
- SCORES.MIX[MIX] registered /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/SCORES01.MIX count=8 size=20079392 data=188
- SCORES01.MIX MOVIES01.MIX[MIX] registered /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/MOVIES01.MIX count=41 size=489980368 data=588
- MOVIES02.MIX[MIX] registered /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/MOVIES02.MIX count=36 size=490655856 data=524
- movies03.mix[MIX] registered /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/movies03.mix count=23 size=462369296 data=372
+ SOUNDS.MIX[MIX] registered /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/SCORES.MIX count=20 size=51331936 data=332
+ SCORES.MIX[MIX] registered /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/SCORES01.MIX count=8 size=20079392 data=188
+ SCORES01.MIX MOVIES01.MIX[MIX] registered /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/MOVIES01.MIX count=41 size=489980368 data=588
+ MOVIES02.MIX[MIX] registered /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/MOVIES02.MIX count=36 size=490655856 data=524
+ movies03.mix[MIX] registered /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/movies03.mix count=23 size=462369296 data=372
  ...OK
 Init Campaigns
 === Init_Campaigns ===
@@ -131,7 +134,7 @@ ScoreShuffle is OFF
 Emulated sound card latency default = 9
 --------- Complete -------------------------------
 Init Anim System
-[MIX] registered /.opents-lab/runs/20261130T030543Z-39f664e8fea3/launcher-skirmish-800x480/ports/opents-riscv/data/GMENU.MIX count=52 size=3910736 data=716
+[MIX] registered /.opents-lab/runs/20261202T225624Z-e4eb369b546f/launcher-skirmish-800x480/ports/opents-riscv/data/GMENU.MIX count=52 size=3910736 data=716
 Init Color Remap Tables
 Creating TacticalMap
 Init Bulk Data
@@ -146,7 +149,7 @@ MessageListClass::Set_Width(624)
 Set_View_Dimensions(exit)
 Checking available disk space
 GetDiskFreeSpaceEx failed with error code 0 - Success
-Session one time init. UniqueID is 7d5857e5
+Session one time init. UniqueID is 794717e0
 Reading UI.INI
 UI.INI not found, using the defaults.
 Reading SOUND.INI
@@ -169,7 +172,7 @@ Reading THEME.INI
  Loaded THEME.INI
  Loaded THEME01.INI
 Init random number
-Seed is 0015f69a
+Seed is 0001e65f
 Init Commands
 Game Init Completed.
 Processing sides.
@@ -307,7 +310,7 @@ House Nod deployed object E3
 House Nod deployed object CYBORG
 Finished unit generation. Random number is 50015
 MessageListClass::Init(Width: 624)
-PortMaster mission load: 6395 ms (G_CANYON.MAP)
+PortMaster mission load: 6135 ms (G_CANYON.MAP)
 SoundVolume = 0.700000
 VoiceVolume = 1.000000
 ScoreVolume = 0.500000
@@ -347,7 +350,7 @@ LAB live-save key injected
 
 SAVING GAME [QUICKSAVE_SKIRMISH.SAV - Quick Save: Grand Canyon]
 Calling Put_All()
-Scenario Save: ElapsedTimer = 180
+Scenario Save: ElapsedTimer = 171
 Saving AnimTypes
 Saving Map
 Saving Tunnels
@@ -426,7 +429,7 @@ LAB live-save key injected
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 SMOKE progress: 30 frames
 LAB live-load key injected
-Paused ElapsedTimer = 999
+Paused ElapsedTimer = 1043
 LAB live-load key injected
 
 LOADING GAME [QUICKSAVE_SKIRMISH.SAV]
@@ -444,7 +447,7 @@ BATTLEFS.INI available: 1
 Battle default BATTLE.INI available=1 loaded=1 sections=2
 Battle expansion BATTLEFS.INI available=1 loaded=1 sections=2
 Campaign count after initialization: 4
-Scenario Load: ElapsedTimer = 180
+Scenario Load: ElapsedTimer = 171
 Preparing Mixfiles for Side 00.
      Releasing SIDEC01.MIX
      Releasing SIDENC01.MIX
@@ -479,12 +482,12 @@ Init theater TEMPERATE
 [MIX] registered E01VOX01.MIX count=196 size=6311296 data=19644688
  E01VOX01.MIX     Initializing SPEECH01.MIX
 [MIX] registered SPEECH01.MIX count=209 size=6025632 data=2604
-SWIZZLE ANNOUNCED TARGET ID 0000027A ptr=0x5555578401b0
-SWIZZLE ANNOUNCED TARGET ID 0000027D ptr=0x55555849c0c0
-SWIZZLE ANNOUNCED TARGET ID 000002D7 ptr=0x5555584a09d0
-SWIZZLE ANNOUNCED TARGET ID 000002D9 ptr=0x555559d9d580
-SWIZZLE ANNOUNCED TARGET ID 000002DB ptr=0x55555784a180
-SWIZZLE ANNOUNCED TARGET ID 000002DD ptr=0x55555784a380
+SWIZZLE ANNOUNCED TARGET ID 0000027A ptr=0x55555a080110
+SWIZZLE ANNOUNCED TARGET ID 0000027D ptr=0x555557840900
+SWIZZLE ANNOUNCED TARGET ID 000002D7 ptr=0x55555784a320
+SWIZZLE ANNOUNCED TARGET ID 000002D9 ptr=0x55555784a520
+SWIZZLE ANNOUNCED TARGET ID 000002DB ptr=0x55555784a720
+SWIZZLE ANNOUNCED TARGET ID 000002DD ptr=0x5555584aea60
 Loaded 344 isometric tiles consuming 1675 Kb
 Reading Session.Options
 ANDROID LOAD: before Post_Load_Game
@@ -504,17 +507,15 @@ Demand loading image for Low Bridge
 ANDROID LOAD: after Post_Load_Game
 LOADING GAME [QUICKSAVE_SKIRMISH.SAV] - Complete
 
-Resume ElapsedTimer = 340
+Resume ElapsedTimer = 370
 Demand loading image for CAARMR_A
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 SMOKE progress: 60 frames
 SMOKE: presented 60 frames; quit queued=1
-Game loop finished. Average FPS = 15
+Game loop finished. Average FPS = 14
 MessageListClass::Init(Width: 632)
 Game exit status: 0
 Launcher exit status: 0

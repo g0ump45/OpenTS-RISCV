@@ -1,5 +1,5 @@
 {
-  "run": "20261130T030543Z-39f664e8fea3",
+  "run": "20261202T225624Z-e4eb369b546f",
   "automated_gate": "PASS",
   "eligible_for_hardware_test": true,
   "mode": "Batocera v44 userspace extracted from the exact supplied image; graphical cases explicitly add a lab-only software GPU. No board firmware or Batocera kernel is booted.",
@@ -12,7 +12,7 @@
     "publisher_checksum": "Not provided in the supplied directory listing; local SHA-256 pins the retrieved bytes."
   },
   "artifacts_sha256": {
-    "Game": "39f664e8fea3313b0018407fbe0d3592584f3ad606363f8a5aa5ef24d860179a",
+    "Game": "e4eb369b546fe58e9a28eacfdf43e5c9aff9001e7a5ec90ff79db842664debbc",
     "opents-display-test": "34370de3d82c7b36ba444225d0393f19f50831586871508f0c32863e9c0e8241",
     "opents-ui-presentation-test": "0f4df090f3f01c3f2923ad44f4a30a10d0aa5ebd551c9b50508b4fa2286fabf3",
     "opents-riscv-portability-test": "c69ee7bf970256e67287de0f3a025f81554c715cb9e363aac153d6139792493f",
@@ -23,6 +23,7 @@
     "lab-audio-level": "7ac4baee44339c43b5411e739a5a7348c5617475fbdd1042f8f055cf65ba79a8",
     "lab-audio-mixer": "5024f7a2de960f3af3211db849219e1e0084a8abdbc0483a3a0c5a8211c8657a",
     "lab-audio-ring": "9bb9d58d48bd51b1be67a7a54c47fd1a445d34bf62243f073c5c137a81110438",
+    "lab-audio-sdl": "ad75c95bac250767d8bbdec047f1fb1a34ac2327c09ad55227a41ae3d9d4f520",
     "lab-audio-stream": "9f05fba173438d0d579d56e44588d2e79e14a7e5cdae76d11b9634797c112f06",
     "lab-autosave": "e3f559591f1ba9de7df6d61421d1b9499aea047ba05bd7e9525e2d2d25b45dee",
     "lab-file-case": "903beb0a8ef63948d8cc2f64afa4a070cab87f3804069bff8dd737968e54869f",
@@ -49,7 +50,7 @@
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 0.02,
+      "seconds": 0.03,
       "missing_markers": [],
       "log": "target-library-loader.log",
       "scope": "Batocera userspace / QEMU / host WSL kernel / image libraries only"
@@ -59,7 +60,7 @@
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 0.07,
+      "seconds": 0.11,
       "missing_markers": [],
       "log": "image-sdl-capabilities.log",
       "scope": "Batocera userspace / QEMU / host WSL kernel / image libraries only"
@@ -69,7 +70,7 @@
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 61.02,
+      "seconds": 55.85,
       "missing_markers": [],
       "log": "opents-display-test.log",
       "scope": "Batocera userspace / QEMU / host WSL kernel / explicit lab-only Mesa softpipe overlay"
@@ -79,7 +80,7 @@
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 15.68,
+      "seconds": 14.82,
       "missing_markers": [],
       "log": "opents-ui-presentation-test.log",
       "scope": "Batocera userspace / QEMU / host WSL kernel / explicit lab-only Mesa softpipe overlay"
@@ -109,7 +110,7 @@
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 0.06,
+      "seconds": 0.07,
       "missing_markers": [],
       "log": "regression-audio-decode.log",
       "scope": "Batocera userspace / QEMU / host WSL kernel / image libraries only"
@@ -119,7 +120,7 @@
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 0.17,
+      "seconds": 0.12,
       "missing_markers": [],
       "log": "regression-audio-event.log",
       "scope": "Batocera userspace / QEMU / host WSL kernel / image libraries only"
@@ -149,7 +150,7 @@
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 0.28,
+      "seconds": 0.22,
       "missing_markers": [],
       "log": "regression-audio-mixer.log",
       "scope": "Batocera userspace / QEMU / host WSL kernel / image libraries only"
@@ -159,9 +160,19 @@
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 0.06,
+      "seconds": 0.07,
       "missing_markers": [],
       "log": "regression-audio-ring.log",
+      "scope": "Batocera userspace / QEMU / host WSL kernel / image libraries only"
+    },
+    {
+      "name": "regression-audio-sdl",
+      "status": "PASS",
+      "required": true,
+      "exit": 0,
+      "seconds": 2.3,
+      "missing_markers": [],
+      "log": "regression-audio-sdl.log",
       "scope": "Batocera userspace / QEMU / host WSL kernel / image libraries only"
     },
     {
@@ -169,7 +180,7 @@
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 2.39,
+      "seconds": 2.37,
       "missing_markers": [],
       "log": "regression-audio-stream.log",
       "scope": "Batocera userspace / QEMU / host WSL kernel / image libraries only"
@@ -219,7 +230,7 @@
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 1.88,
+      "seconds": 1.69,
       "missing_markers": [],
       "log": "regression-lcw-block.log",
       "scope": "Batocera userspace / QEMU / host WSL kernel / image libraries only"
@@ -239,7 +250,7 @@
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 0.07,
+      "seconds": 0.03,
       "missing_markers": [],
       "log": "regression-movie-delta.log",
       "scope": "Batocera userspace / QEMU / host WSL kernel / image libraries only"
@@ -249,7 +260,7 @@
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 0.03,
+      "seconds": 0.07,
       "missing_markers": [],
       "log": "regression-priority-queue.log",
       "scope": "Batocera userspace / QEMU / host WSL kernel / image libraries only"
@@ -259,7 +270,7 @@
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 0.33,
+      "seconds": 0.34,
       "missing_markers": [],
       "log": "regression-save.log",
       "scope": "Batocera userspace / QEMU / host WSL kernel / image libraries only"
@@ -269,7 +280,7 @@
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 0.03,
+      "seconds": 0.07,
       "missing_markers": [],
       "log": "regression-utf8.log",
       "scope": "Batocera userspace / QEMU / host WSL kernel / image libraries only"
@@ -279,19 +290,19 @@
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 51.34,
+      "seconds": 52.67,
       "missing_markers": [],
       "log": "launcher-skirmish-800x480.log",
       "scope": "Batocera userspace / QEMU / host WSL kernel / explicit lab-only Mesa softpipe overlay",
-      "live_save_sha256": "a15143667072ab4ab7facf65300b3ec621d1e4111fe17c24afbc1323a2e1519d",
-      "live_save_bytes": 1019650
+      "live_save_sha256": "3f64f8e27018d515a1e1c7d2200a77631a0006b1cbd0541ec995337d5f87169f",
+      "live_save_bytes": 1019672
     },
     {
       "name": "launcher-skirmish-1280x720",
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 52.29,
+      "seconds": 51.39,
       "missing_markers": [],
       "log": "launcher-skirmish-1280x720.log",
       "scope": "Batocera userspace / QEMU / host WSL kernel / explicit lab-only Mesa softpipe overlay"
@@ -301,9 +312,39 @@
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 57.8,
+      "seconds": 54.35,
       "missing_markers": [],
       "log": "launcher-skirmish-1920x1080.log",
+      "scope": "Batocera userspace / QEMU / host WSL kernel / explicit lab-only Mesa softpipe overlay"
+    },
+    {
+      "name": "audio-sdl-256",
+      "status": "PASS",
+      "required": true,
+      "exit": 0,
+      "seconds": 49.93,
+      "missing_markers": [],
+      "log": "audio-sdl-256.log",
+      "scope": "Batocera userspace / QEMU / host WSL kernel / explicit lab-only Mesa softpipe overlay"
+    },
+    {
+      "name": "audio-sdl-512",
+      "status": "PASS",
+      "required": true,
+      "exit": 0,
+      "seconds": 48.43,
+      "missing_markers": [],
+      "log": "audio-sdl-512.log",
+      "scope": "Batocera userspace / QEMU / host WSL kernel / explicit lab-only Mesa softpipe overlay"
+    },
+    {
+      "name": "audio-off-256",
+      "status": "PASS",
+      "required": true,
+      "exit": 0,
+      "seconds": 48.69,
+      "missing_markers": [],
+      "log": "audio-off-256.log",
       "scope": "Batocera userspace / QEMU / host WSL kernel / explicit lab-only Mesa softpipe overlay"
     },
     {
@@ -311,7 +352,7 @@
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 101.47,
+      "seconds": 92.11,
       "missing_markers": [],
       "log": "game-menu-navigation.log",
       "scope": "Batocera userspace / QEMU / host WSL kernel / explicit lab-only Mesa softpipe overlay"
@@ -321,7 +362,7 @@
       "status": "PASS",
       "required": true,
       "exit": 0,
-      "seconds": 48.04,
+      "seconds": 40.45,
       "missing_markers": [],
       "log": "actual-cutscene.log",
       "scope": "Actual WWLOGO playback, aspect ratio, skip and presentation restoration; focused harness exits after assertions. Normal shutdown is tested by the skirmish cases."
@@ -358,7 +399,7 @@
       "name": "packaging-guards",
       "status": "PASS",
       "exit": 0,
-      "seconds": 10.58,
+      "seconds": 8.45,
       "log": "packaging-guards.log",
       "scope": "Host packaging refusal contracts; not a target-runtime test"
     }
@@ -376,8 +417,8 @@
   ],
   "assets_uploaded": false,
   "source_fingerprint": {
-    "files": 1316,
-    "sha256": "fcebddedc8ab096efb78ded8b00c7d9fa7e5d6149ac6c8e55a4c473dda5850d8"
+    "files": 1323,
+    "sha256": "590da6c0de232b4af2b5f3046c959594583f52f5c01ec4d9878cc09af2a8aaee"
   },
   "software_graphics": {
     "purpose": "Lab-only software GPU emulation. Original Batocera system graphics libraries are not overwritten.",

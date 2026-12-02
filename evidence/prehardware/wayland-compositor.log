@@ -1,21 +1,21 @@
-Date: 2026-11-30 GMT
-[03:05:43.867] weston 13.0.0
+Date: 2026-12-02 GMT
+[22:56:24.649] weston 13.0.0
                https://wayland.freedesktop.org
                Bug reports to: https://gitlab.freedesktop.org/wayland/weston/issues/
                Build: 13.0.0
-[03:05:43.867] Command line: /usr/bin/weston --backend=headless-backend.so --renderer=pixman --width=2560 --height=1440 --socket=wayland-lab --idle-time=0 --no-config
-[03:05:43.867] OS: Linux, 6.18.58.1-microsoft-standard-WSL2, #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026, x86_64
-[03:05:43.867] Flight recorder: enabled
-[03:05:43.867] Starting with no config file.
-[03:05:43.867] Output repaint window is 7 ms maximum.
-[03:05:43.867] Loading module '/usr/lib/x86_64-linux-gnu/libweston-13/headless-backend.so'
-[03:05:43.871] Using Pixman renderer
-[03:05:43.871] Registered plugin API 'weston_windowed_output_api_v2' of size 16
-[03:05:43.871] Color manager: no-op
-[03:05:43.871] Output 'headless' attempts EOTF mode: SDR
-[03:05:43.871] Output 'headless' using color profile: stock sRGB color profile
-[03:05:43.871] Output 'headless' enabled with head(s) headless
-[03:05:43.871] Compositor capabilities:
+[22:56:24.649] Command line: /usr/bin/weston --backend=headless-backend.so --renderer=pixman --width=2560 --height=1440 --socket=wayland-lab --idle-time=0 --no-config
+[22:56:24.649] OS: Linux, 6.18.58.1-microsoft-standard-WSL2, #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026, x86_64
+[22:56:24.649] Flight recorder: enabled
+[22:56:24.649] Starting with no config file.
+[22:56:24.650] Output repaint window is 7 ms maximum.
+[22:56:24.650] Loading module '/usr/lib/x86_64-linux-gnu/libweston-13/headless-backend.so'
+[22:56:24.675] Using Pixman renderer
+[22:56:24.675] Registered plugin API 'weston_windowed_output_api_v2' of size 16
+[22:56:24.675] Color manager: no-op
+[22:56:24.675] Output 'headless' attempts EOTF mode: SDR
+[22:56:24.675] Output 'headless' using color profile: stock sRGB color profile
+[22:56:24.675] Output 'headless' enabled with head(s) headless
+[22:56:24.675] Compositor capabilities:
                arbitrary surface rotation: yes
                screen capture uses y-flip: no
                cursor planes: no
@@ -25,9 +25,9 @@ Date: 2026-11-30 GMT
                color operations: no
                presentation clock: CLOCK_MONOTONIC_RAW, id 4
                presentation clock resolution: 0.000000001 s
-[03:05:43.871] Loading module '/usr/lib/x86_64-linux-gnu/weston/desktop-shell.so'
-[03:05:43.871] launching '/usr/libexec/weston-keyboard'
-[03:05:43.872] launching '/usr/libexec/weston-desktop-shell'
+[22:56:24.675] Loading module '/usr/lib/x86_64-linux-gnu/weston/desktop-shell.so'
+[22:56:24.676] launching '/usr/libexec/weston-keyboard'
+[22:56:24.676] launching '/usr/libexec/weston-desktop-shell'
 could not load cursor 'dnd-move'
 could not load cursor 'dnd-copy'
 could not load cursor 'dnd-none'
@@ -35,5 +35,5 @@ could not load cursor 'dnd-move'
 could not load cursor 'dnd-copy'
 could not load cursor 'dnd-none'
 
-Session terminated, killing shell...[03:12:08.471] caught signal 15
+Session terminated, killing shell...[23:04:42.262] caught signal 15
  ...killed.

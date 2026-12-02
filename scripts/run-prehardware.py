@@ -3,7 +3,7 @@
 import argparse, atexit, datetime, hashlib, html, json, os, shutil, signal, stat, subprocess, sys, time
 from pathlib import Path
 
-REGRESSIONS=['audio-cache','audio-decode','audio-event','audio-handle','audio-level','audio-mixer','audio-ring','audio-stream','autosave','file-case','controller','controller-events','lcw-block','lzo-block','movie-delta','priority-queue','save','utf8']
+REGRESSIONS=['audio-cache','audio-decode','audio-event','audio-handle','audio-level','audio-mixer','audio-ring','audio-sdl','audio-stream','autosave','file-case','controller','controller-events','lcw-block','lzo-block','movie-delta','priority-queue','save','utf8']
 PROBES=['opents-display-test','opents-ui-presentation-test','opents-riscv-portability-test']
 
 def sha(path):
@@ -172,6 +172,19 @@ def main():
                 else: row['live_save_sha256']=sha(saves[0]); row['live_save_bytes']=saves[0].stat().st_size
         else:
             results.append({'name':name,'status':'BLOCKED','exit':None,'seconds':0,'log':'','reason':'Static RISC-V binfmt registration is required for the actual Bash launcher and its child commands.'})
+    # Exercise both SDL latency requests and the no-audio comparison through the
+    # actual launcher. The dummy audio sink checks callbacks, not audible output.
+    for backend,latency in [('sdl','256'),('sdl','512'),('off','256')]:
+        name=f'audio-{backend}-{latency}'
+        work=run/name; work.mkdir(); work.chmod(0o777)
+        user=work/'user'; user.mkdir(); user.chmod(0o777)
+        (user/'display.cfg').write_text('custom 1280 720\n'); (user/'display.cfg').chmod(0o666)
+        shutil.copy2(run/'launcher-skirmish-1280x720'/'SPAWN.INI',user/'SPAWN.INI')
+        gwork=guest_run+'/'+name
+        ports=guest_run+'/launcher-skirmish-1280x720/ports'
+        markers=['Game loop finished','Game exit status: 0',f'SMOKE: presented {args.frames} frames; quit queued=1']
+        markers+=['SDL audio: driver=dummy requested='+latency+' ms','Audio: SDL2/dummy'] if backend=='sdl' else ['Audio: explicitly disabled for comparison']
+        execute(name,['/bin/bash',ports+'/OpenTS-RISCV.sh','-SPAWN'],markers,environment={'LD_PRELOAD':guest_bin+'render-smoke.so','OPENTS_USER_DIR':gwork+'/user','OPENTS_LAB_FRAME_LIMIT':str(args.frames),'OPENTS_AUDIO_BACKEND':backend,'OPENTS_AUDIO_LATENCY_MS':latency},cwd=gwork,graphics=True)
     # Full game UI driver; captures stay local because they contain game artwork.
     name='game-menu-navigation'; work=run/name; work.mkdir(); work.chmod(0o777)
     user=work/'user'; user.mkdir(); user.chmod(0o777)

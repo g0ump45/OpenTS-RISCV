@@ -1,0 +1,2 @@
+PASS four audio launchers: profiles, quoted paths/arguments, Bash syntax; Game permission repair; existing save preserved
+Command: python3 support/verify-audio-launchers.py (Ubuntu-24.04 WSL host)

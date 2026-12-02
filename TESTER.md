@@ -1,5 +1,7 @@
 # OpenTS-RISCV private experimental test
 
+Audio comparison package (2 December 2026): follow `AUDIO-TEST.txt` for the four named SDL 256, SDL 512, Sound Off and Original launchers. Close the game, extract over the existing Ports installation, and keep the existing data and saves. The main launcher keeps original audio by default and attempts to restore the bundled Game executable permission if extraction lost it.
+
 Target: Batocera v44 stable, riscv64, JH7110 / VisionFive 2. This is an experimental port. The pre-hardware report distinguishes exact-image CPU/library checks, lab software-graphics checks and the physical hardware checks still needed.
 
 Extract into `/userdata/roms/ports/` so `OpenTS-RISCV.sh` is beside `opents-riscv/`. Ensure the launcher and Game have execute permission. Supply your own Tiberian Sun files in `opents-riscv/data/`, with TIBSUN.MIX directly inside it. No proprietary assets are included.
