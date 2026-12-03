@@ -1,0 +1,4 @@
+Fixed movie clock reproduction on RISC-V/QEMU:
+After fix: progressed=20, starved=40, later=60
+Same consumed-position/repeated-buffer sequence as clock-before.txt; playback remains monotonic.
+The exact-image audio-stream regression also tests cold starvation, recovery, latency and pause/resume.

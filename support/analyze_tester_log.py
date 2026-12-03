@@ -53,6 +53,8 @@ def analyze(text):
         add('graphics_driver', 'warning', 'The graphics stack reported a driver-loading or EGL problem.', 'Check the original graphics messages; the PC software-rendering results do not establish the board driver is working.')
     if re.search(r'Unable to read scenario|Scenario ini load failed|Load_Scenario_File[^\n]*not available', text, re.I):
         add('scenario', 'error', 'The requested map could not be loaded, even if the process returned zero.', 'Check the complete game-data set and archive filenames; return the original log.')
+    if re.search(r'Sidebar movie[^\n]*stopped after 8 seconds', text):
+        add('sidebar_stall', 'error', 'A minimap movie stalled and the recovery guard ended it.', 'Return the startup log and identify the mission and transmission; radar restoration alone does not mean the clip played correctly.')
     if re.search(r'Audio: no output device|sound disabled|Audio: stream did not stop in time', text, re.I):
         add('audio', 'warning', 'The audio device or stream reported a problem.', 'Ask whether sound was audible and whether it stopped or lagged; include the original log.')
     if re.search(r'SDL audio (?:init|open) failed|SDL audio: invalid latency', text, re.I):

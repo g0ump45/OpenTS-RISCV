@@ -688,18 +688,33 @@ bool VQAClass::Advance_Frame(bool & finished)
 #endif
 		DebugString("VQAClass::Advance_Frame() - Ready\n");
 		IsAdvanceReady = true;
+#ifdef OPENTS_PORTMASTER
+		LastAdvanceTime = Get_Game_Time();
+#endif
 	}
 
 	if (IsPaused == true) {
 		if (!Session.Play && SpecialDialog == SDLG_NONE && GameInFocus == true) {
 			IsPaused = false;
 			DebugString("VQAClass::Advance_Frame() - Unpause\n");
+#ifdef OPENTS_PORTMASTER
+			LastAdvanceTime = Get_Game_Time();
+#endif
 		}
 	}
 
 	if (GameInFocus == true && !IsPaused) {
 		int res = VQA_Play(Handle, VQAMODE_WALK, 0);
+#ifdef OPENTS_PORTMASTER
+		if (res >= VQAERR_OK && res % 30 == 0) {
+			auto* p = (VQAHandleP*)Handle;
+			DebugString("Sidebar movie %s: frame=%d/%d audio_flags=%lu time=%lu\n",Filename,res,TotalFrames,(unsigned long)p->Audio.Flags,VQA_GetTime(p));
+		}
+#endif
 		if (res >= VQAERR_OK) {
+#ifdef OPENTS_PORTMASTER
+			if (res + 1 > CurrentFrame) LastAdvanceTime = Get_Game_Time();
+#endif
 			if (SurfaceDrawCallback) {
 				SurfaceDrawCallback();
 			}
@@ -709,8 +724,14 @@ bool VQAClass::Advance_Frame(bool & finished)
 
 		if ((res >= VQAERR_SLEEPING && res <= VQAERR_NOBUFFER) || res == VQAERR_NONE) {
 			finished = false;
+#ifdef OPENTS_PORTMASTER
+			if (Get_Game_Time() - LastAdvanceTime > 8000) {
+				DebugString("Sidebar movie %s: stopped after 8 seconds without a new frame; restoring radar.\n", Filename);
+				finished = true;
+			}
+#endif
 		} else {
-#ifdef __ANDROID__
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
 			VQAHandleP const * player = (VQAHandleP *)Handle;
 			DebugString("Sidebar movie %s stopped: result=%d frame=%d/%d elapsed=%.3f seconds\n", Filename, res, CurrentFrame, TotalFrames, double(player->EndTime - player->StartTime) / VQA_TIMETICKS);
 #endif
@@ -720,6 +741,9 @@ bool VQAClass::Advance_Frame(bool & finished)
 		return(false);
 	}
 
+#ifdef OPENTS_PORTMASTER
+	LastAdvanceTime = Get_Game_Time(); // Focus loss and intentional pauses are not stalls.
+#endif
 	if (!_state) {
 		Pause_VQA();
 		_state = true;
@@ -755,6 +779,9 @@ void VQAClass::Pause_VQA(void)
 void VQAClass::Resume_VQA(void)
 {
 	IsPaused = false;
+#ifdef OPENTS_PORTMASTER
+	LastAdvanceTime = Get_Game_Time();
+#endif
 }
 
 

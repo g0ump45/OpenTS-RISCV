@@ -2377,7 +2377,9 @@ void RadarClass::Play_Movie(void)
 	if (FullRedraw == true) {
 		Draw_Shape(*SidebarSurface, *SidebarDrawer, (ShapeSet const *)RadarAnim, MAX_RADAR_FRAMES, Point2D(RadX, RadY), SidebarSurface->Get_Rect());
 		LastDrawRect = Rect(RadX, RadY, RadWidth, RadHeight);
+#ifndef OPENTS_PORTMASTER
 		DebugString("Radar: Movie full redrawn\n");
+#endif
 	}
 
 	if (!needs_volume_adjustment && IngameVQ.Count() > 0) {

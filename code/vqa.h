@@ -118,6 +118,9 @@ class VQAClass
 		int Event3Frame;
 		bool IsPaused;
 		bool IsAdvanceReady;
+#ifdef OPENTS_PORTMASTER
+		unsigned int LastAdvanceTime = 0;
+#endif
 
 	public:
 		VQAClass(char const * filename, int flags, VQA_SURF_LOCK_CALLBACK surface_lock, VQA_SURF_UNLOCK_CALLBACK surface_unlock, VQA_SURF_DRAW_CALLBACK surface_draw, VQA_IDLE_CALLBACK idle = NULL, int frame_rate = -1, int draw_rate = -1);
@@ -130,6 +133,7 @@ class VQAClass
 		int Play_VQA(int last_frame_to_play, bool breakout);
 		void Play_VQA_Frame(int frame_number);
 		bool Advance_Frame(bool &);
+		int Get_Current_Frame() const { return CurrentFrame; }
 		void Pause_VQA(void);
 		void Resume_VQA(void);
 		void Close_And_Free_VQA(void);

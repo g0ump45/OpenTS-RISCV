@@ -146,6 +146,7 @@ extern void __cdecl UnVQ_Nop(uint8_t *codebook, uint8_t *pointers,
 
 long VQA_Open(char const *filename, VQAConfigPublic *_config, VQAHandle **handle)
 {
+	std::lock_guard<std::recursive_mutex> lock(Audio_Movie_Mutex());
 	VQAHandle   *vqa;
 	VQAHandleP  *vqap;
 	VQAHeader   *header;
@@ -723,6 +724,7 @@ long VQA_Open(char const *filename, VQAConfigPublic *_config, VQAHandle **handle
 
 void VQA_Close(VQAHandle *vqa)
 {
+	std::lock_guard<std::recursive_mutex> lock(Audio_Movie_Mutex());
 	VQAHandleP *vqap;
 	VQAConfig *config;
 	VQAAudio *audio;
@@ -783,6 +785,7 @@ void VQA_Close(VQAHandle *vqa)
 
 long VQA_Play(VQAHandle *vqa, long mode, int flags)
 {
+	std::lock_guard<std::recursive_mutex> lock(Audio_Movie_Mutex());
 	VQAHandleP *vqabuf;
 	VQAConfig *config;
 	VQADrawer *drawer;
@@ -1139,6 +1142,7 @@ long VQA_Play(VQAHandle *vqa, long mode, int flags)
 ****************************************************************************/
 long VQA_SeekFrame(VQAHandle *vqa, long framenum, long fromwhere)
 {
+	std::lock_guard<std::recursive_mutex> lock(Audio_Movie_Mutex());
 	VQAHandleP   *vqap;
 	VQALoader    *loader;
 	VQAHeader    *header;
@@ -1504,6 +1508,7 @@ int VQA_GetLoopCount(VQAHandleP *vqap)
 
 void VQA_Reset(VQAHandle *vqa)
 {
+	std::lock_guard<std::recursive_mutex> lock(Audio_Movie_Mutex());
 	VQAHandleP *vqap;
 	VQAAudio *audio;
 	VQAHeader *header;

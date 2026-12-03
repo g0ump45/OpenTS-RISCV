@@ -451,15 +451,19 @@ void Test_Movie_Clock(void)
 	Check(clock.Ticks(4410 + latency, 0, 108) == 17, "the wall clock never runs the count backwards");
 	Check(clock.Ticks(8820 + latency, 0, 120) == 24, "a new position resets the count from the sound");
 	Check(clock.Ticks(8820 + latency, 1, 130) == 34, "a repeated block is taken off, so the sound seems to stand still");
-	Check(clock.Ticks(13230 + latency, 1, 140) == 24, "later frames minus the repeated block");
+	Check(clock.Ticks(13230 + latency, 1, 140) == 34, "recovered audio never rewinds video");
 
 	clock.Pause();
-	Check(clock.Is_Paused() && clock.Ticks(20000, 1, 200) == 24, "paused clock holds");
+	Check(clock.Is_Paused() && clock.Ticks(20000, 1, 200) == 34, "paused clock holds");
 	clock.Resume(260);
-	Check(clock.Ticks(13230 + latency, 1, 265) == 29, "the pause is left out of the count");
+	Check(clock.Ticks(13230 + latency, 1, 265) == 39, "the pause is left out of the count");
 	Check(clock.Pause_Adjust() == 120, "pause adjust is the wall time lost");
 	clock.Resume(300);
-	Check(clock.Ticks(13230 + latency, 1, 270) == 34, "resume while running changes nothing");
+	Check(clock.Ticks(13230 + latency, 1, 270) == 44, "resume while running changes nothing");
+	Check(clock.Ticks(13230 + latency, 20, 280) == 54, "zero heard after starvation cannot freeze or rewind the picture");
+	clock.Reset(rate,block,latency,60);
+	Check(clock.Ticks(0,0,1000)==0,"cold clock begins at zero");
+	Check(clock.Ticks(latency,10,1020)>0,"cold repeated-buffer starvation recovers after the device latency grace period");
 }
 
 } // namespace

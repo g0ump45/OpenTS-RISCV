@@ -55,3 +55,24 @@ sudo python3 scripts/run-prehardware.py \
 The automated gate qualifies a build for real-hardware testing; it is not a claim that every game path has been exercised. The live quick-save/reload case covers one fresh skirmish, not historical ARM64/Android saved games or every saved scenario. Campaign progression, representative actual cutscenes and visual review of the captures need additional manual evidence. Synthetic controller events prove event delivery, not every engine action or physical mapping.
 
 The lab cannot reproduce the board's GPU/KMS/HDMI drivers, physical controller deadzones/hotplug, audio-device quality/synchronization, suspend/resume or long-session behavior. Those remain explicit hardware checks. EmulationStation/board startup integration is not established by booting this userspace. Nothing in the runner creates a public release or sends files to a tester.
+
+## Minimap cutscene coverage (3 December 2026)
+
+`support/verify-sidebar.py --label after-fix --stall` runs the same built Game
+against the image's libraries with SDL 256, SDL 512 and sound off. An opt-in
+engine probe queues the actual privately owned GDI01_SB movie twice through
+the radar path at 1024x576. Each clip must reach at least frame 110 of 116,
+produce changing decoded pixels, complete normally, clear the queue and leave
+movie mode. Sound-on cases must submit non-silent decoded PCM from both clips.
+The probe also delays a game frame for two seconds while audio keeps running.
+Images remain under `.local/sidebar-visuals`; reports and text logs are shareable.
+This is not audible HDMI output validation or proof of the exact board failure.
+
+The main launcher defaults to SDL 256. A new display.cfg uses 1024x576; existing
+settings are preserved. The legacy audio and comparison shortcuts remain.
+Packaging additionally refuses a missing, failing or mismatched sidebar report.
+The movie clock has regression checks for zero-position starvation, monotonic
+recovery and pause/resume. Shared VQA loader/feeder bookkeeping is synchronized;
+the feeder uses try-lock so closing a movie cannot deadlock while detaching it.
+An eight-second no-frame guard closes a stalled sidebar clip and restores the
+radar; a recovered/aborted clip is reported as a failure by the log checker.

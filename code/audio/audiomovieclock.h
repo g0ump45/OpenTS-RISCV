@@ -35,6 +35,8 @@ class AudioMovieClockClass
 			TickCount = 0;
 			PauseAdjust = 0;
 			Paused = false;
+			WallReady = false;
+			OriginWall = 0;
 		}
 
 		// consumed: frames the mixer has taken; repeated: blocks the player fed
@@ -47,17 +49,31 @@ class AudioMovieClockClass
 			unsigned long t = wall - PauseAdjust;
 			uint32_t behind = Latency + repeated * BlockFrames;
 			uint32_t heard = consumed > behind ? consumed - behind : 0;
+			if (!WallReady) {
+				OriginWall = LastWall = t;
+				WallReady = true;
+			}
 
-			if (heard > 0 && heard <= LastPosition) {
+			// Starvation can increase the repeated-buffer debt beyond all frames
+			// consumed so far. Zero must still use the wall-clock fallback; resetting
+			// to zero here deadlocks WALK playback and prevents the loader refilling.
+			if (heard <= LastPosition) {
 				if (t > LastWall) {
-					TickCount += t - LastWall;
-					LastWall = t;
+					if (LastPosition > 0) {
+						TickCount += t - LastWall;
+					} else {
+						unsigned long grace = ((uint64_t)Latency * TickRate + Rate - 1) / Rate;
+						unsigned long elapsed = t - OriginWall;
+						unsigned long fallback = elapsed > grace ? elapsed - grace : 0;
+						if (fallback > TickCount) TickCount = fallback;
+					}
 				}
 			} else {
 				LastPosition = heard;
-				LastWall = t;
-				TickCount = (unsigned long)((uint64_t)heard * TickRate / Rate);
+				unsigned long audio = (unsigned long)((uint64_t)heard * TickRate / Rate);
+				if (audio > TickCount) TickCount = audio;
 			}
+			if (t > LastWall) LastWall = t;
 			return(TickCount);
 		}
 
@@ -85,4 +101,6 @@ class AudioMovieClockClass
 		unsigned long TickCount;
 		unsigned long PauseAdjust;
 		bool Paused;
+		bool WallReady;
+		unsigned long OriginWall;
 };

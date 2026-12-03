@@ -189,6 +189,10 @@ bool InMainLoop = false;
  *=============================================================================================*/
 bool Main_Loop(void)
 {
+#if defined(OPENTS_PORTMASTER) && defined(OPENTS_PREHARDWARE_TESTS)
+	extern void Lab_Sidebar_Tick();
+	Lab_Sidebar_Tick();
+#endif
 	KeyNumType	input;					// Player input.
 	int x;
 	int y;

@@ -1,0 +1,4 @@
+Old movie clock reproduction on RISC-V/QEMU:
+Before fix: progressed=20, starved=0, later=0
+A repeated-buffer debt larger than the consumed position rewinds playback to zero and keeps it there.
+The ordinary engine playback and two-second-delay baseline did not reproduce the tester freeze; these are distinct checks.

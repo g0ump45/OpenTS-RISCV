@@ -8,9 +8,9 @@ ELF Header:
   Type:                              DYN (Position-Independent Executable file)
   Machine:                           RISC-V
   Version:                           0x1
-  Entry point address:               0x110320
+  Entry point address:               0x110aa4
   Start of program headers:          64 (bytes into file)
-  Start of section headers:          6442368 (bytes into file)
+  Start of section headers:          6450432 (bytes into file)
   Flags:                             0x5, RVC, double-float ABI
   Size of this header:               64 (bytes)
   Size of program headers:           56 (bytes)
@@ -19,7 +19,7 @@ ELF Header:
   Number of section headers:         35
   Section header string table index: 33
 
-Dynamic section at offset 0x426110 contains 30 entries:
+Dynamic section at offset 0x427200 contains 30 entries:
   Tag        Type                         Name/Value
  0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
  0x0000000000000001 (NEEDED)             Shared library: [libSDL2-2.0.so.0]
@@ -28,32 +28,32 @@ Dynamic section at offset 0x426110 contains 30 entries:
  0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
  0x000000006ffffffb (FLAGS_1)            Flags: PIE
  0x0000000000000015 (DEBUG)              0x0
- 0x0000000000000007 (RELA)               0x41e8
+ 0x0000000000000007 (RELA)               0x42d8
  0x0000000000000008 (RELASZ)             306360 (bytes)
  0x0000000000000009 (RELAENT)            24 (bytes)
  0x000000006ffffff9 (RELACOUNT)          12235
- 0x0000000000000017 (JMPREL)             0x4eea0
- 0x0000000000000002 (PLTRELSZ)           6840 (bytes)
- 0x0000000000000003 (PLTGOT)             0x433928
+ 0x0000000000000017 (JMPREL)             0x4ef90
+ 0x0000000000000002 (PLTRELSZ)           6960 (bytes)
+ 0x0000000000000003 (PLTGOT)             0x434a40
  0x0000000000000014 (PLTREL)             RELA
  0x0000000000000006 (SYMTAB)             0x340
  0x000000000000000b (SYMENT)             24 (bytes)
- 0x0000000000000005 (STRTAB)             0x2524
- 0x000000000000000a (STRSZ)              7360 (bytes)
- 0x000000006ffffef5 (GNU_HASH)           0x24d8
- 0x0000000000000020 (PREINIT_ARRAY)      0x410920
+ 0x0000000000000005 (STRTAB)             0x25ac
+ 0x000000000000000a (STRSZ)              7463 (bytes)
+ 0x000000006ffffef5 (GNU_HASH)           0x2560
+ 0x0000000000000020 (PREINIT_ARRAY)      0x411a10
  0x0000000000000021 (PREINIT_ARRAYSZ)    8 (bytes)
- 0x0000000000000019 (INIT_ARRAY)         0x410930
+ 0x0000000000000019 (INIT_ARRAY)         0x411a20
  0x000000000000001b (INIT_ARRAYSZ)       792 (bytes)
- 0x000000000000001a (FINI_ARRAY)         0x410928
+ 0x000000000000001a (FINI_ARRAY)         0x411a18
  0x000000000000001c (FINI_ARRAYSZ)       8 (bytes)
- 0x000000006ffffff0 (VERSYM)             0x20e0
- 0x000000006ffffffe (VERNEED)            0x2358
+ 0x000000006ffffff0 (VERSYM)             0x2158
+ 0x000000006ffffffe (VERNEED)            0x23dc
  0x000000006fffffff (VERNEEDNUM)         4
  0x0000000000000000 (NULL)               0x0
 
-Version symbols section '.gnu.version' contains 316 entries:
- Addr: 0x00000000000020e0  Offset: 0x000020e0  Link: 4 (.dynsym)
+Version symbols section '.gnu.version' contains 321 entries:
+ Addr: 0x0000000000002158  Offset: 0x00002158  Link: 4 (.dynsym)
   000:   0 (*local*)       2 (GLIBC_2.34)    1 (*global*)      1 (*global*)   
   004:   3 (GLIBC_2.27)    4 (CXXABI_1.3)    3 (GLIBC_2.27)    4 (CXXABI_1.3) 
   008:   3 (GLIBC_2.27)    5 (GLIBCXX_3.4)   5 (GLIBCXX_3.4)   3 (GLIBC_2.27) 
@@ -71,71 +71,73 @@ Version symbols section '.gnu.version' contains 316 entries:
   038:   b (GLIBCXX_3.4.22)    1 (*global*)      4 (CXXABI_1.3)    5 (GLIBCXX_3.4)
   03c:   1 (*global*)      1 (*global*)      3 (GLIBC_2.27)    3 (GLIBC_2.27) 
   040:   b (GLIBCXX_3.4.22)    b (GLIBCXX_3.4.22)    5 (GLIBCXX_3.4)   8 (GLIBC_2.27) 
-  044:   8 (GLIBC_2.27)    c (GLIBCXX_3.4.18)    4 (CXXABI_1.3)    d (GLIBCXX_3.4.29) 
-  048:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    e (GLIBCXX_3.4.31)    8 (GLIBC_2.27) 
-  04c:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    8 (GLIBC_2.27)    3 (GLIBC_2.27) 
-  050:   9 (GLIBC_2.38)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
-  054:   8 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
-  058:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
-  05c:   3 (GLIBC_2.27)    8 (GLIBC_2.27)    8 (GLIBC_2.27)    8 (GLIBC_2.27) 
-  060:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    f (GLIBCXX_3.4.20) 
-  064:   3 (GLIBC_2.27)   10 (GLIBCXX_3.4.21)   11 (GLIBCXX_3.4.26)   11 (GLIBCXX_3.4.26) 
-  068:  12 (GLIBC_2.33)    3 (GLIBC_2.27)   11 (GLIBCXX_3.4.26)   11 (GLIBCXX_3.4.26) 
-  06c:   5 (GLIBCXX_3.4)   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
-  070:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
-  074:  13 (CXXABI_1.3.5)   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
-  078:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    5 (GLIBCXX_3.4)
-  07c:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
-  080:   3 (GLIBC_2.27)    a (GLIBCXX_3.4.11)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
-  084:   3 (GLIBC_2.27)    4 (CXXABI_1.3)    5 (GLIBCXX_3.4)   5 (GLIBCXX_3.4)
-  088:   8 (GLIBC_2.27)    8 (GLIBC_2.27)    8 (GLIBC_2.27)    3 (GLIBC_2.27) 
+  044:   8 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    a (GLIBCXX_3.4.11) 
+  048:   2 (GLIBC_2.34)    c (GLIBCXX_3.4.18)    4 (CXXABI_1.3)    d (GLIBCXX_3.4.29) 
+  04c:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    e (GLIBCXX_3.4.31)    8 (GLIBC_2.27) 
+  050:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    8 (GLIBC_2.27)    3 (GLIBC_2.27) 
+  054:   9 (GLIBC_2.38)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
+  058:   8 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
+  05c:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
+  060:   3 (GLIBC_2.27)    8 (GLIBC_2.27)    8 (GLIBC_2.27)    8 (GLIBC_2.27) 
+  064:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    f (GLIBCXX_3.4.20) 
+  068:   3 (GLIBC_2.27)   10 (GLIBCXX_3.4.21)   11 (GLIBCXX_3.4.26)   11 (GLIBCXX_3.4.26) 
+  06c:  12 (GLIBC_2.33)    3 (GLIBC_2.27)   11 (GLIBCXX_3.4.26)   11 (GLIBCXX_3.4.26) 
+  070:   5 (GLIBCXX_3.4)   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
+  074:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
+  078:  13 (CXXABI_1.3.5)   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
+  07c:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    5 (GLIBCXX_3.4)
+  080:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
+  084:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    4 (CXXABI_1.3)    5 (GLIBCXX_3.4)
+  088:   5 (GLIBCXX_3.4)   8 (GLIBC_2.27)    8 (GLIBC_2.27)    8 (GLIBC_2.27) 
   08c:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
   090:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
   094:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
-  098:   3 (GLIBC_2.27)   10 (GLIBCXX_3.4.21)    a (GLIBCXX_3.4.11)   10 (GLIBCXX_3.4.21) 
-  09c:  10 (GLIBCXX_3.4.21)   10 (GLIBCXX_3.4.21)    5 (GLIBCXX_3.4)  10 (GLIBCXX_3.4.21) 
-  0a0:  10 (GLIBCXX_3.4.21)    5 (GLIBCXX_3.4)   5 (GLIBCXX_3.4)   5 (GLIBCXX_3.4)
-  0a4:   5 (GLIBCXX_3.4)   5 (GLIBCXX_3.4)   5 (GLIBCXX_3.4)  10 (GLIBCXX_3.4.21) 
-  0a8:  10 (GLIBCXX_3.4.21)   14 (GLIBCXX_3.4.9)   5 (GLIBCXX_3.4)   5 (GLIBCXX_3.4)
-  0ac:   5 (GLIBCXX_3.4)   5 (GLIBCXX_3.4)  11 (GLIBCXX_3.4.26)    9 (GLIBC_2.38) 
-  0b0:   3 (GLIBC_2.27)    1 (*global*)      1 (*global*)      1 (*global*)   
+  098:   3 (GLIBC_2.27)    3 (GLIBC_2.27)   10 (GLIBCXX_3.4.21)    a (GLIBCXX_3.4.11) 
+  09c:  10 (GLIBCXX_3.4.21)   10 (GLIBCXX_3.4.21)   10 (GLIBCXX_3.4.21)    5 (GLIBCXX_3.4)
+  0a0:  10 (GLIBCXX_3.4.21)   10 (GLIBCXX_3.4.21)    5 (GLIBCXX_3.4)   5 (GLIBCXX_3.4)
+  0a4:   5 (GLIBCXX_3.4)   5 (GLIBCXX_3.4)   5 (GLIBCXX_3.4)   5 (GLIBCXX_3.4)
+  0a8:  10 (GLIBCXX_3.4.21)   10 (GLIBCXX_3.4.21)   14 (GLIBCXX_3.4.9)   5 (GLIBCXX_3.4)
+  0ac:   5 (GLIBCXX_3.4)   5 (GLIBCXX_3.4)   5 (GLIBCXX_3.4)  11 (GLIBCXX_3.4.26) 
+  0b0:   9 (GLIBC_2.38)    3 (GLIBC_2.27)    1 (*global*)      1 (*global*)   
   0b4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
   0b8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
   0bc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
   0c0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
-  0c4:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    1 (*global*)   
-  0c8:   1 (*global*)      1 (*global*)      3 (GLIBC_2.27)   15 (GLIBC_2.32) 
-  0cc:   2 (GLIBC_2.34)    3 (GLIBC_2.27)    2 (GLIBC_2.34)    3 (GLIBC_2.27) 
-  0d0:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    1 (*global*)   
-  0d4:   1 (*global*)      1 (*global*)      8 (GLIBC_2.27)    5 (GLIBCXX_3.4)
-  0d8:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
-  0dc:   5 (GLIBCXX_3.4)   3 (GLIBC_2.27)   11 (GLIBCXX_3.4.26)   11 (GLIBCXX_3.4.26) 
-  0e0:   3 (GLIBC_2.27)    8 (GLIBC_2.27)   11 (GLIBCXX_3.4.26)   11 (GLIBCXX_3.4.26) 
+  0c4:   1 (*global*)      3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
+  0c8:   1 (*global*)      1 (*global*)      1 (*global*)      3 (GLIBC_2.27) 
+  0cc:  15 (GLIBC_2.32)    2 (GLIBC_2.34)    3 (GLIBC_2.27)    2 (GLIBC_2.34) 
+  0d0:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
+  0d4:   1 (*global*)      1 (*global*)      1 (*global*)      8 (GLIBC_2.27) 
+  0d8:   5 (GLIBCXX_3.4)   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
+  0dc:   3 (GLIBC_2.27)    5 (GLIBCXX_3.4)   3 (GLIBC_2.27)   11 (GLIBCXX_3.4.26) 
+  0e0:  11 (GLIBCXX_3.4.26)    3 (GLIBC_2.27)    8 (GLIBC_2.27)   11 (GLIBCXX_3.4.26) 
   0e4:  11 (GLIBCXX_3.4.26)   11 (GLIBCXX_3.4.26)   11 (GLIBCXX_3.4.26)   11 (GLIBCXX_3.4.26) 
-  0e8:  15 (GLIBC_2.32)   11 (GLIBCXX_3.4.26)   10 (GLIBCXX_3.4.21)    c (GLIBCXX_3.4.18) 
-  0ec:   c (GLIBCXX_3.4.18)    3 (GLIBC_2.27)    5 (GLIBCXX_3.4)   5 (GLIBCXX_3.4)
-  0f0:   5 (GLIBCXX_3.4)  10 (GLIBCXX_3.4.21)    5 (GLIBCXX_3.4)  10 (GLIBCXX_3.4.21) 
-  0f4:  11 (GLIBCXX_3.4.26)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
-  0f8:  12 (GLIBC_2.33)    1 (*global*)      1 (*global*)      1 (*global*)   
-  0fc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0e8:  11 (GLIBCXX_3.4.26)   15 (GLIBC_2.32)   11 (GLIBCXX_3.4.26)   10 (GLIBCXX_3.4.21) 
+  0ec:   c (GLIBCXX_3.4.18)    c (GLIBCXX_3.4.18)    3 (GLIBC_2.27)    5 (GLIBCXX_3.4)
+  0f0:   5 (GLIBCXX_3.4)   5 (GLIBCXX_3.4)  10 (GLIBCXX_3.4.21)    5 (GLIBCXX_3.4)
+  0f4:  10 (GLIBCXX_3.4.21)   11 (GLIBCXX_3.4.26)    1 (*global*)      1 (*global*)   
+  0f8:   1 (*global*)      1 (*global*)      3 (GLIBC_2.27)    3 (GLIBC_2.27) 
+  0fc:   3 (GLIBC_2.27)   12 (GLIBC_2.33)    1 (*global*)      1 (*global*)   
   100:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
   104:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
   108:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
   10c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
   110:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
-  114:   1 (*global*)      3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
-  118:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
-  11c:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    2 (GLIBC_2.34)    2 (GLIBC_2.34) 
-  120:   2 (GLIBC_2.34)    2 (GLIBC_2.34)    8 (GLIBC_2.27)    3 (GLIBC_2.27) 
-  124:   3 (GLIBC_2.27)    8 (GLIBC_2.27)    3 (GLIBC_2.27)    2 (GLIBC_2.34) 
-  128:   3 (GLIBC_2.27)    2 (GLIBC_2.34)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
-  12c:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
-  130:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    1 (*global*)   
-  134:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  114:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  118:   1 (*global*)      1 (*global*)      3 (GLIBC_2.27)    3 (GLIBC_2.27) 
+  11c:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
+  120:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    2 (GLIBC_2.34) 
+  124:   2 (GLIBC_2.34)    2 (GLIBC_2.34)    2 (GLIBC_2.34)    8 (GLIBC_2.27) 
+  128:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    8 (GLIBC_2.27)    3 (GLIBC_2.27) 
+  12c:   2 (GLIBC_2.34)    3 (GLIBC_2.27)    2 (GLIBC_2.34)    3 (GLIBC_2.27) 
+  130:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
+  134:   3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27)    3 (GLIBC_2.27) 
   138:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  13c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  140:   1 (*global*)   
 
 Version needs section '.gnu.version_r' contains 4 entries:
- Addr: 0x0000000000002358  Offset: 0x00002358  Link: 8 (.dynstr)
+ Addr: 0x00000000000023dc  Offset: 0x000023dc  Link: 8 (.dynstr)
   000000: Version: 1  File: libm.so.6  Cnt: 1
   0x0040:   Name: GLIBC_2.27  Flags: none  Version: 8
   0x0010: Version: 1  File: libstdc++.so.6  Cnt: 13

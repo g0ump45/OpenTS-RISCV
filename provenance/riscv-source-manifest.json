@@ -29,7 +29,7 @@
   },
   {
     "path": "PREHARDWARE.md",
-    "sha256": "b9a630ea3435cc12aefdcbaf5d99e36f32d1f7ffc559bc4f074f7b3f9dca5247"
+    "sha256": "343ad91fc5e1e855bbac1c0c966fb71094ebc131ab0281da7a02605894b815f6"
   },
   {
     "path": "README.md",
@@ -37,11 +37,11 @@
   },
   {
     "path": "Run Pre-Hardware Tests.cmd",
-    "sha256": "6f8150454873ddb1acba7197334cffeffc84f28c33cbb9ccc1846cd67db08754"
+    "sha256": "72cda53cbbda4f5a1f0a56fc7be3dfc5914c7b55be58233754686b5433c9998f"
   },
   {
     "path": "TESTER.md",
-    "sha256": "a502b5fc24d043694ceccfc87af489dda33053b3f1b2d5646e50f4c016b7680c"
+    "sha256": "da928c411af63e1a14870b08ae2d03ab70b71e7ee6f54a53ea686085668ff93d"
   },
   {
     "path": "THIRD_PARTY_NOTICES.md",
@@ -69,7 +69,7 @@
   },
   {
     "path": "code/CMakeLists.txt",
-    "sha256": "8d41f30223a1d326dc01ac2e8b40c32831b0823ac86ad822a0c80fed9be7a3b5"
+    "sha256": "71643908e14e3e4d43818ce7fc953ca72011efbb2861b4daa1920e9394110cac"
   },
   {
     "path": "code/CMakeLists_android_lib.txt",
@@ -701,15 +701,15 @@
   },
   {
     "path": "code/audio/audiomovie.cpp",
-    "sha256": "56e6127ea7c6089554ec1367b680c39275a2f64daf63f8109bd28e3fef5b2580"
+    "sha256": "fdf468aa5982c4cc81f9ae54ea97605a69a3deeb8839c70238e52e1193f7be09"
   },
   {
     "path": "code/audio/audiomovie.h",
-    "sha256": "0f847b565b1253d494a88dee3293c54e1b12ff47dab29dcb7f2d5f64fc8662a0"
+    "sha256": "b93c6989a841a4f3e2982bf54a249cf0af9a6a5cdad6a8b9b215cd2e4f8f6259"
   },
   {
     "path": "code/audio/audiomovieclock.h",
-    "sha256": "5c4225b1773dab1a44a64e5d42400f6181044328e3fd7830364f59d2a9e22b36"
+    "sha256": "c0dfea579ffd2edadae523c3ded4d25b9bd82bfbc83e8ae5eb15709f854cca22"
   },
   {
     "path": "code/audio/audioring.h",
@@ -2089,7 +2089,7 @@
   },
   {
     "path": "code/mainloop.cpp",
-    "sha256": "b9a5d1169cf73214a37de66773c029e6b4b239408730dc6556c6e5e07fb93829"
+    "sha256": "c7c00353355c424a77139bb9bc74bcb2a86aaced9827e435cebd152990cf3cfc"
   },
   {
     "path": "code/mainloop.h",
@@ -2825,7 +2825,7 @@
   },
   {
     "path": "code/radar.cpp",
-    "sha256": "f984e6508ec2873289a5682ec068e16ca3ce9f8d9cbe296bb47b408f82e0bb48"
+    "sha256": "69a3d3bb2051d0f2a83f2d39d8a44304bdbc6ce876cca1f7b1ed743158a34786"
   },
   {
     "path": "code/radar.h",
@@ -3957,11 +3957,11 @@
   },
   {
     "path": "code/vqa.cpp",
-    "sha256": "fd9bad6205f24cbee6f05c755cb9a9d38c369692e067aa02bcef871fe9880b28"
+    "sha256": "084941e842a3bf6575b2e26cd27bcffce84f16284a409cb743f1e6c527fe55fa"
   },
   {
     "path": "code/vqa.h",
-    "sha256": "fa38ba1aa8ac43e3056fb84a3dafc082a782d5ad58d359e9f4656a40f0e6bdfb"
+    "sha256": "178aa26ec53fc620c8216562c4fdea526603f993bdf7c01eecfc9392d2f93705"
   },
   {
     "path": "code/vqalib/CMakeLists.txt",
@@ -4005,7 +4005,7 @@
   },
   {
     "path": "code/vqalib/task.cpp",
-    "sha256": "b15d22dae4cc9581c73495db42e0a318ecf6550830216f0dff70116334d34568"
+    "sha256": "361e7229f36806061ebca64bd32a2ea914564fe615d5d1c10c066c38802ea072"
   },
   {
     "path": "code/vqalib/timer.cpp",
@@ -4325,7 +4325,7 @@
   },
   {
     "path": "packaging/AUDIO-TEST.txt",
-    "sha256": "65761182e3131224fa512da86cdb2a406143862a5ff28da5ffa9fbaa237c03a3"
+    "sha256": "b84e9e8c16d7cfc5b6a98ded2e64c180728cea2fb59d5b9f854a8e2656daea59"
   },
   {
     "path": "packaging/OpenTS Audio Original.sh",
@@ -4345,7 +4345,7 @@
   },
   {
     "path": "packaging/OpenTS-RISCV.sh",
-    "sha256": "f7e25cd88799fd74856b95ab0aec11ec3b5f43df00db2428bb659931dde46696"
+    "sha256": "f0b80214ae5493fc5cc6bb139e7e99c2eb4d0759eae56012bbcdb7c248147ca0"
   },
   {
     "path": "platform/portmaster/CMakeLists.txt",
@@ -4409,7 +4409,7 @@
   },
   {
     "path": "scripts/package-tester.py",
-    "sha256": "033d679705ead635861f6b56e0d5421e11be6b9c04bc0cd1bc687b21d3972130"
+    "sha256": "75a465c72889a39026ec02d89ceaf6ff566b10b58c9b95fa3e17f54184f4a6a5"
   },
   {
     "path": "scripts/prehardware-wsl.sh",
@@ -4461,19 +4461,31 @@
   },
   {
     "path": "support/analyze_tester_log.py",
-    "sha256": "1bce383532efdcb3ba51b3952851bc8da415f510665247a0e1d9055c2398c2b5"
+    "sha256": "816179da185e1a5bc3a7d2d18444e0d3557690847b4ece9328011d8f5fe4df63"
+  },
+  {
+    "path": "support/run-complete-gate.sh",
+    "sha256": "2330ee626500d31274e92f336bf338f5d3838aabc7b3042bf03f379a6d6b4619"
   },
   {
     "path": "support/test_analyze_tester_log.py",
-    "sha256": "0634e285860df66de7afa41648af6783e75e44902b8370aedd752e07c021dbd6"
+    "sha256": "0df4b55cf381ebf10a86cdeac78ea73a1042bbd149ed1997d7a73b0e74017803"
   },
   {
     "path": "support/verify-audio-cutscenes.py",
-    "sha256": "8eb7b33be521c5f1932bfa2fee4d7391f016de9074f044f32ce7e1834997c67b"
+    "sha256": "1712bdc35e97bf3a1dbea0ebdee1c90f6c45a80a09a8a3596ccfd7bb337e2109"
   },
   {
     "path": "support/verify-audio-launchers.py",
-    "sha256": "c4751f5476cf551b266ac19724e518e5ddeadc7c71b6681c6735e8cd847b3c93"
+    "sha256": "635d6e4d661909bbc9612fa16deb29b5f5da04b475cd67ae69c36ae0a75dcf98"
+  },
+  {
+    "path": "support/verify-sidebar-package.py",
+    "sha256": "2dc2a1058698a85826c1886615c17828c8b0d6eb1c1d0b3c1bd36f620be0a1c0"
+  },
+  {
+    "path": "support/verify-sidebar.py",
+    "sha256": "6d821155f9859ac3104b0ab5deb2883f3341041699a0c6db8e5b43a1ee311c53"
   },
   {
     "path": "tests/CMakeLists.txt",
@@ -4557,7 +4569,7 @@
   },
   {
     "path": "tests/audiostream/audiostream.cpp",
-    "sha256": "2f048748081cfa34d969cfbc1c84071fe345a148bd994e846abe188e0ee8f9cd"
+    "sha256": "bf0404aefc1ba35b13763448a3be7c788b50af7ea9bd74aa86ded0e320b795d4"
   },
   {
     "path": "tests/autosave/CMakeLists.txt",
@@ -4726,6 +4738,10 @@
   {
     "path": "tests/prehardware/runtime-probe.c",
     "sha256": "a76a6a9faea49b14a250a058360a5d7d14b74b4797217084f6defbf0b2d31554"
+  },
+  {
+    "path": "tests/prehardware/sidebar-engine.cpp",
+    "sha256": "df828f066e6859e04015b7ec87ebd17d14727fa7ffc5f102de7eb8f449bc7d03"
   },
   {
     "path": "tests/prehardware/ui-smoke.c",

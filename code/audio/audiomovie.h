@@ -6,6 +6,11 @@
 #pragma once
 
 #include "vqaplay.h"
+#include <mutex>
+
+// VQA loading and feeder callbacks share legacy audio-buffer bookkeeping.
+// The feeder must try this lock, never wait while the game is detaching it.
+std::recursive_mutex & Audio_Movie_Mutex();
 
 #ifndef AHANDLEINITPARAMS_DEFINED
 #define AHANDLEINITPARAMS_DEFINED

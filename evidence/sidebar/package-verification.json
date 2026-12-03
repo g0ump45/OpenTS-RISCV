@@ -1,0 +1,11 @@
+{
+  "name": "OpenTS-RISCV-experimental-20261203-minimap-fix.zip",
+  "bytes": 2710591,
+  "entries": 60,
+  "sha256": "da3a1fe1c450710134f33429e1c7e7cab13c74820174cb121ae0cfb911d31ff7",
+  "Game_sha256": "c7126a8c40f21a5ea81969674e0707ee0b41148edc9b6b64da75a570b060e30d",
+  "integrity": "PASS",
+  "tested_binary_and_launcher_identity": "PASS",
+  "executable_metadata": "PASS",
+  "proprietary_assets_or_private_saves": "none"
+}

@@ -20,8 +20,15 @@ with tempfile.TemporaryDirectory(prefix='audio launchers with spaces ') as direc
     binary=game/'Game'; binary.write_text('#!/bin/sh\nexit 7\n'); binary.chmod(0o644)
     saves=root/'saves'; saves.mkdir(); sentinel=saves/'keep.sav'; sentinel.write_bytes(b'keep')
     env=os.environ|{'PATH':str(tools)+':'+os.environ['PATH'],'OPENTS_USER_DIR':str(saves)}
+    env.pop('OPENTS_AUDIO_BACKEND',None);env.pop('OPENTS_AUDIO_LATENCY_MS',None)
     result=subprocess.run(['bash',str(stub)],env=env)
     assert result.returncode==7 and os.access(binary,os.X_OK)
     assert sentinel.read_bytes()==b'keep'
     assert any('Restoring executable permission' in p.read_text() for p in (saves/'logs').glob('*'))
+    logs='\n'.join(p.read_text() for p in (saves/'logs').glob('*'))
+    assert 'OPENTS_AUDIO_BACKEND=sdl' in logs and 'OPENTS_AUDIO_LATENCY_MS=256' in logs
+    display=saves/'display.cfg'; assert display.read_text()=='custom 1024 576\n'
+    display.write_text('custom 800 480\n')
+    assert subprocess.run(['bash',str(stub)],env=env).returncode==7
+    assert display.read_text()=='custom 800 480\n'
 print('PASS four audio launchers: profiles, quoted paths/arguments, Bash syntax; Game permission repair; existing save preserved')

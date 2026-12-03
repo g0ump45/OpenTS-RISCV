@@ -1,0 +1,14 @@
+{
+  "Game_sha256": "d87c0c8494755b2ec26189d2cbc1fc6a9960435e04cba02543caa56f9ed9ae89",
+  "scope": "Real mission clip queued twice through the engine radar path at 1024x576; exact Batocera SDL, dummy audio and explicit lab softpipe graphics. No physical output quality claim.",
+  "results": [
+    {
+      "profile": "sdl256",
+      "status": "PASS",
+      "exit": 0,
+      "missing": [],
+      "seconds": 162.24,
+      "log": "sdl256.log"
+    }
+  ]
+}

@@ -1,11 +1,13 @@
-OpenTS-RISCV private experimental audio comparison build 20261202
+OpenTS-RISCV private experimental minimap cutscene build 20261203
 Target: riscv64 Linux RV64GC / LP64D; VisionFive 2 / JH7110 hardware validation pending
 Compiler: Clang 18.1.3, GCC 13 cross C++ library, Ubuntu 24.04 RISC-V development sysroot
 Engine save/version stamp: 0.2.0
-Game SHA256: e4eb369b546fe58e9a28eacfdf43e5c9aff9001e7a5ec90ff79db842664debbc
-RISC-V source manifest SHA256: ee23f357542a2883e76923ceefb051f71140554ce222e0640825cbbf1164c388
+Game SHA256: c7126a8c40f21a5ea81969674e0707ee0b41148edc9b6b64da75a570b060e30d
+RISC-V source manifest SHA256: c51a4a831757dd1736ed83f02391c53a9b425f7a51e585e743ad470a9a42b87e
 Highest required GLIBC: 2.38
 Highest required GLIBCXX: 3.4.31
 No game data, user saves or credentials included.
 Tester target: Batocera v44 stable JH7110 image dated 2026-11-22; see prehardware report for runtime and software-GPU scope.
 QEMU tests use software rendering and do not verify physical GPU, audio or controllers.
+Recommended: SDL 256 ms queue and 1024x576; existing display settings preserved.
+Minimap playback: monotonic clock, synchronized loader/feeder state, bounded stall recovery.

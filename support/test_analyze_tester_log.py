@@ -64,5 +64,8 @@ class TesterLogTests(unittest.TestCase):
     def test_audio_off_is_explicit(self):
         self.assertTrue(analyze('Audio: explicitly disabled for comparison\nGame exit status: 0')['facts']['audio_disabled_for_comparison'])
 
+    def test_sidebar_recovery_is_not_successful_playback(self):
+        self.assertEqual(analyze('Sidebar movie GDI01_SB.VQA: stopped after 8 seconds without a new frame; restoring radar.\nGame exit status: 0')['status'],'FAILED')
+
 
 if __name__=='__main__': unittest.main()

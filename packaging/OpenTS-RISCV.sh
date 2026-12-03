@@ -3,6 +3,8 @@ set -euo pipefail
 port_dir=$(cd -- "$(dirname -- "$0")" && pwd)
 game_dir="$port_dir/opents-riscv"
 save_dir="${OPENTS_USER_DIR:-/userdata/saves/opents-riscv}"
+export OPENTS_AUDIO_BACKEND="${OPENTS_AUDIO_BACKEND:-sdl}"
+export OPENTS_AUDIO_LATENCY_MS="${OPENTS_AUDIO_LATENCY_MS:-256}"
 mkdir -p "$save_dir/logs"
 log="$save_dir/logs/startup-$(date +%Y%m%d-%H%M%S)-$$.log"
 exec >"$log" 2>&1
@@ -33,6 +35,10 @@ fi
 shopt -s nullglob nocaseglob
 archives=("$game_dir"/data/[t]ibsun.mix)
 (( ${#archives[@]} )) || { echo 'Place your Tiberian Sun data in opents-riscv/data with TIBSUN.MIX at its top level.'; exit 4; }
+if [[ ! -e "$save_dir/display.cfg" ]]; then
+    printf 'custom 1024 576\n' > "$save_dir/display.cfg"
+    echo 'Created recommended display setting: 1024x576. Existing settings are preserved.'
+fi
 [[ ! -d "$game_dir/lib" ]] || export LD_LIBRARY_PATH="$game_dir/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 cd "$save_dir"
 set +e

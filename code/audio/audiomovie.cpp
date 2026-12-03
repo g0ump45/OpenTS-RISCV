@@ -17,6 +17,13 @@
 #include "vqaplayp.h"
 
 #include <cstring>
+#include <cstdlib>
+
+std::recursive_mutex & Audio_Movie_Mutex()
+{
+	static std::recursive_mutex mutex;
+	return mutex;
+}
 
 namespace {
 
@@ -40,6 +47,8 @@ class MovieSinkClass : public AudioStreamProducerClass
 	public:
 		bool Fill(AudioStreamClass & stream) override
 		{
+			std::unique_lock<std::recursive_mutex> lock(Audio_Movie_Mutex(), std::try_to_lock);
+			if (!lock.owns_lock()) return true;
 			(void)stream;
 			if (!Started || Paused) {
 				return(true);
@@ -81,6 +90,17 @@ class MovieSinkClass : public AudioStreamProducerClass
 			if (frames == 0) {
 				return(VQAERR_AUDIO);
 			}
+			if (Probe && !ObservedSound) {
+				auto* pcm = static_cast<unsigned char const*>(buffer);
+				unsigned char silence = Bits == 8 ? 128 : 0;
+				for (long i=0; i<nbytes; ++i) {
+					if (pcm[i]!=silence) {
+						ObservedSound=true;
+						DebugString("LAB_SIDEBAR_AUDIO non-silent decoded PCM submitted\n");
+						break;
+					}
+				}
+			}
 			unsigned tail = (PendingHead + PendingCount) % MAX_PENDING_BLOCKS;
 			Pending[tail].Buffer = buffer;
 			Pending[tail].End = Stream->Frames_Pushed();
@@ -95,6 +115,8 @@ class MovieSinkClass : public AudioStreamProducerClass
 		}
 
 		bool Used = false;
+		bool Probe = false;
+		bool ObservedSound = false;
 		bool Started = false;
 		bool Paused = false;
 		int Slot = -1;
@@ -177,6 +199,8 @@ long Open_Audio_Handler(VQAHandleP * vqap, AhandleInitParams * params, long nbyt
 	_sink.Started = false;
 	_sink.Paused = false;
 	_sink.Used = true;
+	_sink.Probe = std::getenv("OPENTS_LAB_SIDEBAR") != nullptr;
+	_sink.ObservedSound = false;
 
 	vqap->AudioHandleIndex = 0;
 	config->LatencyAdjustment = 0;
@@ -290,6 +314,7 @@ unsigned long __cdecl Simple_Timer_Callback_Audio_Handler(VQAHandle *)
 
 unsigned long __cdecl Timer_Callback_Audio_Handler(VQAHandle * vqa)
 {
+	std::lock_guard<std::recursive_mutex> lock(Audio_Movie_Mutex());
 	VQAHandleP * vqap = (VQAHandleP *)vqa;
 	if (!_sink.Used || _sink.Owner != vqa) {
         return((unsigned long)((uint64_t)Movie_Time_100() * vqap->Config.RefreshRate / VQA_TIMETICKS));

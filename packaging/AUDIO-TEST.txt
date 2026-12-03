@@ -1,4 +1,4 @@
-OpenTS-RISCV private experimental audio comparison - 2 December 2026
+OpenTS-RISCV private experimental audio comparison - 3 December 2026
 
 Close the game before installing. Extract over the existing ports installation.
 Keep your opents-riscv/data folder and saves. No game assets are supplied.
@@ -23,7 +23,9 @@ backend period; hardware/backend buffering is additional. Bigger buffers may imp
 SDL2 is an audio abstraction; its underlying driver may still be ALSA/PulseAudio.
 The log records the driver. We do not force a different system audio service.
 
-The main OpenTS-RISCV launcher keeps original audio by default. The named test
-launchers select their profile for that run only. All profiles share saves and
+Recommended: SDL 256 and 1024x576. The main OpenTS-RISCV launcher now defaults
+to SDL 256. Fresh settings start at 1024x576; an existing display choice is
+preserved. Set 1024x576 in Options if your existing setting differs. The named
+test launchers select their audio profile for that run only. All profiles share saves and
 settings; none changes Batocera's global audio configuration.
 PC/QEMU tests do not establish audible output or real-board performance.

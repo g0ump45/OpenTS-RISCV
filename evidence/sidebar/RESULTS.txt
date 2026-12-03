@@ -1,0 +1,49 @@
+OpenTS-RISCV minimap cutscene update - 3 December 2026
+
+Changes:
+- Movie clock remains monotonic when repeated-buffer debt exceeds consumed audio.
+- Shared VQA loader/feeder bookkeeping is protected by a recursive mutex. The
+  feeder tries the lock instead of blocking, so detach/close can finish safely.
+- An eight-second no-new-frame guard restores radar after a stalled clip;
+  intentional pause/focus loss is excluded from that guard.
+- Repetitive movie-redraw logging is suppressed on PortMaster.
+- Main launcher defaults to SDL 256. New settings use 1024x576; existing display
+  settings and saves are preserved. Audio comparison launchers remain available.
+- One-click pre-hardware launcher now includes sidebar and SDL fullscreen probes.
+
+Actual validation:
+- Old clock reproduction on RISC-V/QEMU: progressed=20, starved=0, later=0.
+- Fixed clock, same input sequence: progressed=20, starved=40, later=60.
+- Exact Batocera v44 image userspace main gate: 35 PASS, 1 optional UNSUPPORTED
+  (the image lacks SDL virtual joystick support).
+- Real GDI01_SB.VQA queued twice through the actual engine radar path with SDL
+  256, SDL 512 and sound off at 1024x576. Each clip reached 116/116 frames and
+  changed decoded pixels 116 times. Sound-on profiles submitted non-silent PCM
+  from both clips. Queue drained, movie mode cleared, restored-pane capture made.
+  A two-second late game frame was injected during each clip. No recovery aborts.
+- SDL fullscreen VQA playback/skip/menu restoration passed for 256 and 512.
+- Live skirmish save/load, 800x480/1280x720/1920x1080 gameplay, menus, controller
+  events, audio codecs/mixer/streams and existing portable regressions passed.
+- Launchers: fresh recommended defaults, existing display preservation,
+  permission restoration, quoted paths/arguments and save preservation passed.
+- Log checker: 16 tests passed, including treating watchdog recovery as a failed
+  clip rather than successful playback.
+- Package refuses missing, mismatched or failed sidebar reports. ZIP integrity,
+  executable metadata and identity to the tested Game/launchers passed.
+- Actual clip and restored-pane captures were visually checked; images stay local.
+
+Limits and findings:
+Ordinary engine playback and a two-second-delay baseline also completed before
+these fixes; they did not reproduce the exact tester failure. The clock defect
+was reproduced independently, and unsynchronized shared state was identified by
+code inspection. These fixes therefore still need the tester's original mission
+and hardware conditions to confirm resolution of the reported freeze.
+Audio output used SDL dummy; graphics used an explicit lab-only software layer.
+These checks do not prove HDMI sound quality/sync, physical controller behavior,
+real-board FPS improvement, campaign-wide correctness or perfect performance.
+No game assets, screenshots, saves, credentials or test interposer libraries are
+included in the ZIP or uploaded. Original ARM64/Android projects are untouched.
+Private experimental repository only; no public release created.
+
+ZIP SHA256: da3a1fe1c450710134f33429e1c7e7cab13c74820174cb121ae0cfb911d31ff7
+Game SHA256: c7126a8c40f21a5ea81969674e0707ee0b41148edc9b6b64da75a570b060e30d

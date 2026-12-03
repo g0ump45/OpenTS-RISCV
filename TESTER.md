@@ -1,15 +1,36 @@
-# OpenTS-RISCV private experimental test
+# OpenTS-RISCV private minimap cutscene test - 3 December 2026
 
-Audio comparison package (2 December 2026): follow `AUDIO-TEST.txt` for the four named SDL 256, SDL 512, Sound Off and Original launchers. Close the game, extract over the existing Ports installation, and keep the existing data and saves. The main launcher keeps original audio by default and attempts to restore the bundled Game executable permission if extraction lost it.
+Close the game and extract this ZIP into `/userdata/roms/ports/`, replacing the
+supplied files. Keep your existing `opents-riscv/data/` and saves. No game assets
+are included. The `Game` executable belongs directly in `opents-riscv/`.
 
-Target: Batocera v44 stable, riscv64, JH7110 / VisionFive 2. This is an experimental port. The pre-hardware report distinguishes exact-image CPU/library checks, lab software-graphics checks and the physical hardware checks still needed.
+If permissions need restoring, run in Batocera's terminal or through SSH:
 
-Extract into `/userdata/roms/ports/` so `OpenTS-RISCV.sh` is beside `opents-riscv/`. Ensure the launcher and Game have execute permission. Supply your own Tiberian Sun files in `opents-riscv/data/`, with TIBSUN.MIX directly inside it. No proprietary assets are included.
+```sh
+chmod +x /userdata/roms/ports/OpenTS*.sh
+chmod +x /userdata/roms/ports/opents-riscv
+chmod +x /userdata/roms/ports/opents-riscv/Game
+```
 
-The launcher uses `/userdata/saves/opents-riscv` for settings and saves. Existing ARM64/Android saves are never moved or overwritten. To test an existing save, copy it into this new directory; cross-port save loading still needs testing. The engine save stamp remains 0.2.0.
+Refresh the Ports game list and start **OpenTS-RISCV**. The main launcher now uses
+SDL audio with the recommended 256 ms queue. Keep **1024 x 576** in Options.
+Fresh settings use that resolution; an existing display setting is preserved.
+The named SDL 256 / SDL 512 / Original / Sound Off launchers remain available
+for comparison and share the same data, settings and saves.
 
-Run the launcher from Ports. Return the new file under `/userdata/saves/opents-riscv/logs/`, your Batocera version, display resolution, controller model, and whether menus, cutscenes, a skirmish, audio and save/reload work. Logs include display session variables; review them before sharing. Do not send proprietary data or saves by default.
+Replay the same mission where the minimap movie froze. Please check:
 
-For a renderer comparison, launch once with `SDL_RENDER_DRIVER=software`. Set `OPENTS_DIAGNOSTICS_ONLY=1` to gather startup information without running the engine. Neither option changes global Batocera settings.
+- The minimap movie continues animating and its speech can be heard.
+- It finishes and the radar/minimap returns, with no frozen image left behind.
+- A later transmission also plays correctly.
+- Opening/closing Options during a transmission resumes playback correctly.
+- Saving/loading and quitting/reopening still work.
 
-The development runtime is Ubuntu RISC-V, not a Batocera SDK. This executable requires GLIBC 2.38 and GLIBCXX 3.4.31, as well as SDL2. The package does not replace Batocera's system libraries or bundle its own libc. If startup reports missing libraries or GLIBC/GLIBCXX versions, return that log: a rebuild against the matching Batocera SDK is needed. QEMU cannot establish compatibility with the board's GPU, physical controllers or audio device.
+Return the new startup logs from `/userdata/saves/opents-riscv/logs/`, noting the
+mission, any remaining sound delay/choppiness, and whether the minimap problem
+is gone. Do not send game assets or saves unless specifically needed.
+
+Target: Batocera v44 JH7110 / VisionFive 2. Private experimental build, no public
+release. Exact-image/QEMU checks cannot establish real HDMI audio quality,
+physical controller behavior or real-board performance. Existing ARM64/Android
+projects are separate; the save/version stamp remains 0.2.0.

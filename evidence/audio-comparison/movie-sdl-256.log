@@ -1,6 +1,6 @@
 MillisecondTimerClass low = 1000, high = 0
 OpenTS-RISCV experimental 20261130: startup
-[GameDirs] User directory is /.opents-lab/runs/20261202T225624Z-e4eb369b546f/movie-sdl-256/user/.
+[GameDirs] User directory is /.opents-lab/runs/20261203T193421Z-c7126a8c40f2/movie-sdl-256/user/.
 [GameDirs] Data directory is /.opents-lab/data/.
 [GameDirs] Searching /.opents-lab/data/INI/.
 [GameDirs] Searching /.opents-lab/data/MIX/.
