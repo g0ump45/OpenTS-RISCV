@@ -88,6 +88,9 @@
 #include "light.h"
 #include "logic.h"
 #include "movie.h"
+#ifdef OPENTS_PORTMASTER
+#include "movies.h"
+#endif
 #include "overlay.h"
 #include "overtype.h"
 #include "ovrlight.h"
@@ -1050,6 +1053,11 @@ bool Save_Game(const char *file_name, char const * descr)
 
 	SaveFileClass file;
 	info.Save(file);
+#ifdef OPENTS_PORTMASTER
+	if (!Movie_Save_Resume_Fields(file)) {
+		DebugString("Save: invalid sidebar movie resume state\n");return false;
+	}
+#endif
 
 	DebugString("Calling Put_All()\n");
 	SaveStreamClass stream(file.Content, SaveStreamClass::MODE_SAVE);
@@ -1137,6 +1145,11 @@ bool Load_Game(const char *file_name)
 	if (info.Get_Internal_Version() != ExpectedGameVersion) {
 		return(false);
 	}
+#ifdef OPENTS_PORTMASTER
+	if (!Movie_Validate_Resume_Fields(file)) {
+		DebugString("Load: invalid sidebar movie metadata; current game preserved\n");return false;
+	}
+#endif
 
 	// The queued VQA handles point into the current sidebar. The load below replaces it.
 	if (Has_Ingame_Movies()) {
@@ -1198,6 +1211,9 @@ bool Load_Game(const char *file_name)
 	Sync_Report_Reset();
 	SaveManager.Autosave.Schedule(Frame);
 	DebugString("LOADING GAME [%s] - Complete\n\n", file_name);
+#ifdef OPENTS_PORTMASTER
+	Movie_Restore_Resume_Fields(file);
+#endif
 	return(true);
 }
 

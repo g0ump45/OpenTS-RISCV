@@ -67,5 +67,8 @@ class TesterLogTests(unittest.TestCase):
     def test_sidebar_recovery_is_not_successful_playback(self):
         self.assertEqual(analyze('Sidebar movie GDI01_SB.VQA: stopped after 8 seconds without a new frame; restoring radar.\nGame exit status: 0')['status'],'FAILED')
 
+    def test_failed_movie_restore_is_not_clean_load(self):
+        self.assertEqual(analyze('Sidebar restore: invalid frame for GDI01_SB.VQA\nGame exit status: 0')['status'],'FAILED')
+
 
 if __name__=='__main__': unittest.main()

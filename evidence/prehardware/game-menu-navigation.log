@@ -1,6 +1,6 @@
 MillisecondTimerClass low = 1000, high = 0
 OpenTS-RISCV experimental 20261130: startup
-[GameDirs] User directory is /.opents-lab/runs/20261203T193421Z-c7126a8c40f2/game-menu-navigation/user/.
+[GameDirs] User directory is /.opents-lab/runs/20261204T213316Z-2956d3017c54/game-menu-navigation/user/.
 [GameDirs] Data directory is /.opents-lab/data/.
 [GameDirs] Searching /.opents-lab/data/INI/.
 [GameDirs] Searching /.opents-lab/data/MIX/.
@@ -135,7 +135,7 @@ MessageListClass::Set_Width(1744)
 Set_View_Dimensions(exit)
 Checking available disk space
 GetDiskFreeSpaceEx failed with error code 0 - Success
-Session one time init. UniqueID is 7f4c57e3
+Session one time init. UniqueID is 93cd17e1
 Reading UI.INI
 UI.INI not found, using the defaults.
 Reading SOUND.INI
@@ -158,7 +158,7 @@ Reading THEME.INI
  Loaded THEME.INI
  Loaded THEME01.INI
 Init random number
-Seed is 000dfe4e
+Seed is 00065037
 Init Commands
 Game Init Completed.
 Processing sides.
@@ -297,7 +297,7 @@ House Nod deployed object E3
 House Nod deployed object CYBORG
 Finished unit generation. Random number is 50015
 MessageListClass::Init(Width: 1744)
-PortMaster mission load: 6835 ms (G_CANYON.MAP)
+PortMaster mission load: 6334 ms (G_CANYON.MAP)
 SoundVolume = 0.700000
 VoiceVolume = 1.000000
 ScoreVolume = 0.500000
@@ -335,7 +335,7 @@ IsTSpread = 1
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 [UI smoke] Captured frame 12 640x360
 Adding event OPTIONS
-Paused ElapsedTimer = 553
+Paused ElapsedTimer = 504
 PortMaster presentation: mode=2 source=640,0 640x480 game=1920x1080.
 PortMaster presentation: mode=0 source=0,0 1920x1080 game=1920x1080.
 PortMaster presentation: mode=2 source=640,0 640x480 game=1920x1080.
@@ -353,7 +353,7 @@ PortMaster presentation: mode=0 source=0,0 1920x1080 game=1920x1080.
 Saving game settings
 PortMaster presentation: mode=2 source=640,0 640x480 game=1920x1080.
 PortMaster presentation: mode=0 source=0,0 1920x1080 game=1920x1080.
-Resume ElapsedTimer = 553
+Resume ElapsedTimer = 504
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 [UI smoke] Captured frame 70 640x360
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108

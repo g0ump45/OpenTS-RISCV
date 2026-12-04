@@ -13,6 +13,8 @@
 #include "movies.h"
 #ifdef OPENTS_PORTMASTER
 #include "portmaster_presentation.h"
+#include "movie_resume.h"
+#include <deque>
 #endif
 
 #include "_map.h"
@@ -393,6 +395,53 @@ void Movie_Blit_Ingame(void)
 	if (handle->HasIngameFrame) {
 		SidebarSurface->Blit_From(handle->StretchRect, *handle->IngameFrame, handle->InitialRect);
 	}
+}
+
+namespace { std::deque<SidebarMovieState> RestoredMovies; }
+void Movie_Clear_Restore_Queue() { RestoredMovies.clear(); }
+bool Movie_Save_Resume_Fields(SaveFileClass& file) {
+	std::vector<SidebarMovieState> states;
+	for(int i=0;i<IngameVQ.Count();++i) {
+		auto* handle=IngameVQ[i];if (!handle || !handle->VQA) continue;
+		SidebarMovieState state;
+		std::strncpy(state.Filename,handle->VQA->Get_Filename(),sizeof(state.Filename)-1);
+		state.Frame=handle->VQA->Get_Current_Frame();state.Volume=handle->VQA->Get_Volume();
+		if (!MovieResumeFields::Valid(state))return false;
+		states.push_back(state);
+	}
+	states.insert(states.end(),RestoredMovies.begin(),RestoredMovies.end());
+	if (states.size()>MovieResumeFields::MaxMovies)return false;
+	MovieResumeFields::Write(file,states);
+	DebugString("Sidebar save: recorded %u movie(s)\n",(unsigned)states.size());
+	return true;
+}
+bool Movie_Validate_Resume_Fields(SaveFileClass const& file) {
+	std::vector<SidebarMovieState> states;return MovieResumeFields::Read(file,states);
+}
+bool Movie_Restore_Next() {
+	while(!RestoredMovies.empty()) {
+		auto state=RestoredMovies.front();RestoredMovies.pop_front();
+		auto* movie=Movie_Create(state.Filename,SidebarSurface,Rect(),Rect(),state.Volume,false);
+		if (!movie) { DebugString("Sidebar restore: cannot open %s\n",state.Filename);continue; }
+		Movie_Queue_Ingame(movie);
+		auto* previous=CurrentVQ;CurrentVQ=movie;
+		bool restored=movie->VQA->Resume_At_Frame(state.Frame);
+		CurrentVQ=previous;
+		if (!restored) {
+			IngameVQ.Delete(movie);
+			DebugString("Sidebar restore: invalid frame for %s\n",state.Filename);Movie_Destroy(movie);delete movie;continue;
+		}
+		DebugString("Sidebar restore: queued %s at frame %d\n",state.Filename,state.Frame);
+		return true;
+	}
+	return false;
+}
+void Movie_Restore_Resume_Fields(SaveFileClass const& file) {
+	std::vector<SidebarMovieState> states;
+	RestoredMovies.clear();
+	if (!MovieResumeFields::Read(file,states))return;
+	RestoredMovies.insert(RestoredMovies.end(),states.begin(),states.end());
+	if (Movie_Restore_Next())Map.Restore_Movie_Mode();
 }
 #endif
 

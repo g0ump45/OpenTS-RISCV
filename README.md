@@ -2,6 +2,8 @@
 
 Private experimental RISC-V Linux port of the latest local OpenTS-A PortMaster source, targeting Batocera on StarFive JH7110 / VisionFive 2. No public release is authorized.
 
+Latest update (4 December): new minimap-movie saves resume after loading; GDI/Nod loading text is centered correctly at 1024x576; movie audio avoids unnecessary repeated source blocks. SDL 256 and 1024x576 remain recommended. See TESTER.md and evidence/SAVE-LOAD-RESULTS-20261204.md.
+
 ## Test builds before hardware
 
 Double-click **Run Pre-Hardware Tests.cmd** on the prepared PC. It rebuilds the current source, runs the pre-hardware gate and writes a local HTML report at `.local/prehardware-latest/report.html`. See [PREHARDWARE.md](PREHARDWARE.md) for setup, coverage and limits. The latest shareable results are in [evidence/prehardware/report.json](evidence/prehardware/report.json); screenshots and game files remain local.

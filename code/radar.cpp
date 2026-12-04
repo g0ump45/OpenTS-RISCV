@@ -2028,8 +2028,14 @@ bool RadarClass::Is_Radar_Active(void)
  * HISTORY:                                                                                    *
  *   12/11/1994 JLB : Created.                                                                 *
  *=============================================================================================*/
+#ifdef OPENTS_PORTMASTER
+namespace { bool MovieNeedsVolumeAdjustment=true; }
+#endif
 void RadarClass::Radar_Activate(int control)
 {
+#ifdef OPENTS_PORTMASTER
+	if (control==RMODE_MOVIE && RadarMode!=RMODE_MOVIE)MovieNeedsVolumeAdjustment=true;
+#endif
 	if (RadarMode == control) {
 		return;
 	}
@@ -2142,6 +2148,14 @@ bool RadarClass::Is_Playing_Movie(void)
 {
 	return(RadarMode == RMODE_MOVIE && RadarState == RSTATE_ACTIVE);
 }
+#ifdef OPENTS_PORTMASTER
+void RadarClass::Restore_Movie_Mode() {
+	if (RadarMode!=RMODE_MOVIE)SuspendedRadarMode=RadarMode;
+	RadarMode=RMODE_MOVIE;RadarState=RSTATE_ACTIVE;RadarAnimFrame=MAX_RADAR_FRAMES;
+	MovieNeedsVolumeAdjustment=true;
+	FullRedraw=IsToRedraw=true;
+}
+#endif
 
 
 /// <summary>
@@ -2363,7 +2377,11 @@ void RadarClass::Render_Radar(void)
 /// mode.</remarks>
 void RadarClass::Play_Movie(void)
 {
+#ifdef OPENTS_PORTMASTER
+	bool& needs_volume_adjustment=MovieNeedsVolumeAdjustment;
+#else
 	static bool needs_volume_adjustment = true;
+#endif
 
 	VQHandle * handle = NULL;
 
@@ -2402,6 +2420,9 @@ void RadarClass::Play_Movie(void)
 		IngameVQ.Delete(handle);
 		delete handle;
 
+#ifdef OPENTS_PORTMASTER
+		if (IngameVQ.Count()==0)Movie_Restore_Next();
+#endif
 		if (IngameVQ.Count() == 0) {
 			DebugString("Radar: Movie done.\n");
 			AudioEngine.Set_Duck(AUDIO_GROUP_SFX, 1.0f, 250);

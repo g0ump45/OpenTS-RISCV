@@ -11,6 +11,7 @@
 
 #include "progress.h"
 #include "debug.h"
+#include "dbgprint.h"
 #include <cstdio>
 
 #include "_convert.h"
@@ -34,6 +35,10 @@
 #include "windlg.h"
 
 #include <algorithm>
+#ifdef OPENTS_PREHARDWARE_TESTS
+#include <SDL.h>
+#include <cstdlib>
+#endif
 
 
 ProgressScreenClass Progress;
@@ -271,6 +276,15 @@ void ProgressScreenClass::Display_Progress(Point2D xpt)
 										Fancy_Text_Print(Fetch_String(_progress_messages[j].Text), *HiddenSurface, HiddenSurface->Get_Rect(), Pos + Point2D(0, 10 * j), Fetch_Scheme_By_Name("Green"), 0, TextPrintType(TPF_NOSHADOW|TPF_EFNT));
 										Sound_Effect(VocClass::From_Name("Notify"), 0.4f);
 										Percentage = _progress_messages[j].Progress;
+#ifdef OPENTS_PREHARDWARE_TESTS
+										if (std::getenv("OPENTS_LAB_LOADING")) {
+											DebugString("LAB_LOADING background=%s text=(%d,%d) line=%d canvas=%dx%d\n",Background,Pos.X,Pos.Y,j,HiddenSurface->Get_Width(),HiddenSurface->Get_Height());
+											auto* pixels=HiddenSurface->Lock();
+											auto* image=SDL_CreateRGBSurfaceWithFormatFrom(pixels,HiddenSurface->Get_Width(),HiddenSurface->Get_Height(),16,HiddenSurface->Stride(),SDL_PIXELFORMAT_RGB565);
+											if (image) { char name[96];std::snprintf(name,sizeof(name),"loading-%s-%d.bmp",Background,j);SDL_SaveBMP(image,name);SDL_FreeSurface(image); }
+											HiddenSurface->Unlock();
+											}
+#endif
 										if (surface == HiddenSurface) {
 											Update_Visible_Surface();
 										}

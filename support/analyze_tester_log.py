@@ -55,6 +55,8 @@ def analyze(text):
         add('scenario', 'error', 'The requested map could not be loaded, even if the process returned zero.', 'Check the complete game-data set and archive filenames; return the original log.')
     if re.search(r'Sidebar movie[^\n]*stopped after 8 seconds', text):
         add('sidebar_stall', 'error', 'A minimap movie stalled and the recovery guard ended it.', 'Return the startup log and identify the mission and transmission; radar restoration alone does not mean the clip played correctly.')
+    if re.search(r'Sidebar restore: (?:cannot open|invalid frame)|Sidebar seek failed|Load: invalid sidebar movie',text):
+        add('movie_resume','error','A saved minimap movie could not be restored.','Return the startup log and say whether this save was created with the new build; keep the original save unchanged.')
     if re.search(r'Audio: no output device|sound disabled|Audio: stream did not stop in time', text, re.I):
         add('audio', 'warning', 'The audio device or stream reported a problem.', 'Ask whether sound was audible and whether it stopped or lagged; include the original log.')
     if re.search(r'SDL audio (?:init|open) failed|SDL audio: invalid latency', text, re.I):

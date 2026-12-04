@@ -6,6 +6,7 @@ parser=argparse.ArgumentParser(description='Package only a build with a matching
 parser.add_argument('--report',type=Path,default=root/'evidence/prehardware/report.json')
 parser.add_argument('--name',default='OpenTS-RISCV-experimental-20261130-prehardware.zip')
 parser.add_argument('--sidebar-report',type=Path,default=root/'evidence/sidebar/after-fix/report.json')
+parser.add_argument('--resume-report',type=Path,default=root/'evidence/resume-loading/report.json')
 args=parser.parse_args()
 binary = root / 'build-riscv64/bin/Game'
 if not binary.is_file():
@@ -24,6 +25,10 @@ if not args.sidebar_report.is_file(): raise SystemExit('Missing sidebar integrat
 sidebar=json.loads(args.sidebar_report.read_text())
 if sidebar.get('Game_sha256')!=hashlib.sha256(raw).hexdigest() or len(sidebar.get('results',[]))<3 or any(r.get('status')!='PASS' for r in sidebar['results']):
     raise SystemExit('Sidebar integration report is not a passing match for this Game; refusing to package')
+if not args.resume_report.is_file():raise SystemExit('Missing movie resume/loading-screen report; refusing to package')
+resume=json.loads(args.resume_report.read_text())
+if resume.get('Game_sha256')!=hashlib.sha256(raw).hexdigest() or len(resume.get('results',[]))<5 or any(r.get('status')!='PASS' for r in resume['results']):
+    raise SystemExit('Movie resume/loading-screen report is not a passing match for this Game; refusing to package')
 if raw[:6] != b'\x7fELF\x02\x01' or int.from_bytes(raw[18:20], 'little') != 243:
     raise SystemExit('Expected a little-endian ELF64 RISC-V engine')
 dist = root / 'dist'
@@ -48,6 +53,7 @@ with zipfile.ZipFile(path, 'w', zipfile.ZIP_DEFLATED) as z:
     add(root/'provenance/riscv-source-manifest.json', 'opents-riscv/riscv-source-manifest.json')
     add(args.report,'opents-riscv/diagnostics/prehardware-report.json')
     add(args.sidebar_report,'opents-riscv/diagnostics/sidebar-report.json')
+    add(args.resume_report,'opents-riscv/diagnostics/resume-loading-report.json')
     for name in ('LICENSE.md','THIRD_PARTY_NOTICES.md'):
         add(root/name, 'opents-riscv/'+name)
     for p in (root/'thirdparty').rglob('*'):

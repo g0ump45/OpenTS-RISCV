@@ -168,6 +168,9 @@ class RadarClass: public DisplayClass
 
 		void Toggle_Radar(bool on);
 		bool Is_Playing_Movie(void);
+#ifdef OPENTS_PORTMASTER
+		void Restore_Movie_Mode();
+#endif
 		void Redraw_Radar(bool complete);
 
 		void Render_Radar(void);

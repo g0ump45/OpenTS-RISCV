@@ -1,6 +1,6 @@
 {
-  "Game_sha256": "c7126a8c40f21a5ea81969674e0707ee0b41148edc9b6b64da75a570b060e30d",
-  "base_gate_run": "20261203T193421Z-c7126a8c40f2",
+  "Game_sha256": "2956d3017c54229de79f4ea3a4d906ea98c13e2aa5efe4f5e1e1b5f69ea54276",
+  "base_gate_run": "20261204T213316Z-2956d3017c54",
   "scope": "Actual VQA playback/skip/menu restoration with SDL queued audio and dummy sink in exact Batocera userspace; no audible output or board performance validation. Harness exits after assertions.",
   "results": [
     {

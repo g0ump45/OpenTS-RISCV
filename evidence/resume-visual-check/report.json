@@ -1,0 +1,22 @@
+{
+  "Game_sha256": "7688ca5176bbe9e17dbca6cb5071ae9ffac9e389c9e600a3f792090c185f9380",
+  "scope": "Real save during movie, fresh-process load/resume, old-build save compatibility and GDI/Nod loading text at 1024x576. Batocera userspace/QEMU, dummy audio, lab-only softpipe graphics.",
+  "results": [
+    {
+      "profile": "save",
+      "status": "PASS",
+      "exit": 0,
+      "missing": [],
+      "seconds": 26.01,
+      "log": "save.log"
+    },
+    {
+      "profile": "load",
+      "status": "PASS",
+      "exit": 0,
+      "missing": [],
+      "seconds": 21.76,
+      "log": "load.log"
+    }
+  ]
+}

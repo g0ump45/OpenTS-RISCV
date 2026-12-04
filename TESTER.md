@@ -1,10 +1,8 @@
-# OpenTS-RISCV private minimap cutscene test - 3 December 2026
+# OpenTS-RISCV save/load and loading-screen test - 4 December 2026
 
-Close the game and extract this ZIP into `/userdata/roms/ports/`, replacing the
-supplied files. Keep your existing `opents-riscv/data/` and saves. No game assets
-are included. The `Game` executable belongs directly in `opents-riscv/`.
-
-If permissions need restoring, run in Batocera's terminal or through SSH:
+Private experimental Batocera v44 / VisionFive 2 build. No game assets included.
+Close the game and extract into `/userdata/roms/ports/`, replacing the supplied
+files. Keep your data and saves. If permissions need restoring, use:
 
 ```sh
 chmod +x /userdata/roms/ports/OpenTS*.sh
@@ -12,25 +10,22 @@ chmod +x /userdata/roms/ports/opents-riscv
 chmod +x /userdata/roms/ports/opents-riscv/Game
 ```
 
-Refresh the Ports game list and start **OpenTS-RISCV**. The main launcher now uses
-SDL audio with the recommended 256 ms queue. Keep **1024 x 576** in Options.
-Fresh settings use that resolution; an existing display setting is preserved.
-The named SDL 256 / SDL 512 / Original / Sound Off launchers remain available
-for comparison and share the same data, settings and saves.
+Refresh Ports and launch **OpenTS-RISCV**. Keep **SDL 256** and **1024 x 576**.
+The main launcher defaults to SDL 256; existing display settings are preserved.
 
-Replay the same mission where the minimap movie froze. Please check:
+1. Start a GDI and a Nod mission. Check the green loading text sits inside its
+   black display area on both loading screens.
+2. During a minimap transmission, create a NEW save with this build.
+3. Quit to the main menu, load that save, and check the movie resumes near the
+   saved point with animation and speech, then finishes and restores the radar.
+4. Also quit/reopen the game and load the same save again.
+5. Check Options pause/resume, later transmissions, ordinary saves and audio.
+   Compare remaining stutter against the previous build at the same settings.
 
-- The minimap movie continues animating and its speech can be heard.
-- It finishes and the radar/minimap returns, with no frozen image left behind.
-- A later transmission also plays correctly.
-- Opening/closing Options during a transmission resumes playback correctly.
-- Saving/loading and quitting/reopening still work.
+Older saves should still load, but older mid-cutscene saves never recorded the
+movie name/frame, so this build cannot recover that missing information. Keep
+original saves; use a new filename for this test.
 
-Return the new startup logs from `/userdata/saves/opents-riscv/logs/`, noting the
-mission, any remaining sound delay/choppiness, and whether the minimap problem
-is gone. Do not send game assets or saves unless specifically needed.
-
-Target: Batocera v44 JH7110 / VisionFive 2. Private experimental build, no public
-release. Exact-image/QEMU checks cannot establish real HDMI audio quality,
-physical controller behavior or real-board performance. Existing ARM64/Android
-projects are separate; the save/version stamp remains 0.2.0.
+Return the newest logs in `/userdata/saves/opents-riscv/logs/`, naming the mission
+and any remaining movie, loading-text or audio problems. Do not send game assets
+or saves unless needed for investigation. No public release is authorized.

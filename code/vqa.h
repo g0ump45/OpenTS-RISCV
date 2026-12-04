@@ -134,6 +134,9 @@ class VQAClass
 		void Play_VQA_Frame(int frame_number);
 		bool Advance_Frame(bool &);
 		int Get_Current_Frame() const { return CurrentFrame; }
+		char const* Get_Filename() const { return Filename; }
+		int Get_Volume() const { return Config.Volume; }
+		bool Resume_At_Frame(int frame);
 		void Pause_VQA(void);
 		void Resume_VQA(void);
 		void Close_And_Free_VQA(void);

@@ -1,0 +1,12 @@
+{
+  "package": "OpenTS-RISCV-experimental-20261204-save-load-text-fix.zip",
+  "bytes": 2725041,
+  "entries": 62,
+  "sha256": "899da74d0fc18293a76dc3d68f59b8b934adc9f2c5b4351ca5497ded0cc891e6",
+  "Game_sha256": "2956d3017c54229de79f4ea3a4d906ea98c13e2aa5efe4f5e1e1b5f69ea54276",
+  "crc": "PASS",
+  "executable_permissions": "PASS",
+  "asset_secret_extension_scan": "PASS",
+  "matching_integration_reports": "PASS",
+  "tester_instructions": "PASS"
+}

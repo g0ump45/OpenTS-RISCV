@@ -15,5 +15,6 @@ finish() {
 trap finish EXIT
 bash ./scripts/prehardware-wsl.sh
 python3 ./support/verify-sidebar.py --label after-fix --stall
+python3 ./support/verify-resume-loading.py
 python3 ./support/verify-audio-cutscenes.py
 complete=1

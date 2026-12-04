@@ -1,6 +1,6 @@
 MillisecondTimerClass low = 1000, high = 0
 OpenTS-RISCV experimental 20261130: startup
-[GameDirs] User directory is /.opents-lab/runs/20261203T193421Z-c7126a8c40f2/movie-sdl-512/user/.
+[GameDirs] User directory is /.opents-lab/runs/20261204T213316Z-2956d3017c54/movie-sdl-512/user/.
 [GameDirs] Data directory is /.opents-lab/data/.
 [GameDirs] Searching /.opents-lab/data/INI/.
 [GameDirs] Searching /.opents-lab/data/MIX/.
@@ -98,7 +98,7 @@ Playing startup movies.
 VQA WWLOGO.VQA: opened 640x400, 130 frames at 15 fps with audio.
 PortMaster presentation: mode=3 source=320,160 640x400 game=1280x720.
 [Movie smoke] source=0,0 640x400 destination=32,0 576x360
-VQA WWLOGO.VQA: playback ended at frame 45/130 (status -10, skipped).
+VQA WWLOGO.VQA: playback ended at frame 49/130 (status -10, skipped).
 PortMaster presentation: mode=0 source=0,0 1280x720 game=1280x720.
-[MIX] registered /.opents-lab/data/GMENU.MIX count=52 size=3910736 data=716
+Movie audio: repeat_blocks=0 underruns=2461
 [Movie smoke] PASS actual movie scaling, skip, and return to menu

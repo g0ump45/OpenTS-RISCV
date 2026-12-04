@@ -236,6 +236,9 @@ void Play_Ingame_Movie(VQType vq)
 /// </summary>
 void Stop_Ingame_Movie(void)
 {
+#ifdef OPENTS_PORTMASTER
+	Movie_Clear_Restore_Queue();
+#endif
 	if (!Has_Ingame_Movies()) return;
 
 	for (int i = 0; i < IngameVQ.Count(); i++) {

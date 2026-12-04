@@ -65,6 +65,11 @@ class MovieSinkClass : public AudioStreamProducerClass
 					break;
 				}
 				unsigned before = PendingCount;
+				// Do not manufacture repeated blocks while buffered PCM is still
+				// playing. Retry next service pass when the loader has fresh data.
+				auto* owner=static_cast<VQAHandleP*>(static_cast<void*>(Owner));
+				if (!(owner->Audio.Flags & VQAAUDF_ISENDOFFILE) &&
+					owner->Audio.IsLoaded[owner->Audio.Block1]==0) break;
 				FillCallback(Owner);
 				if (PendingCount == before) {
 					// Nothing was loaded: the track is over or the loader is behind.
@@ -276,6 +281,7 @@ long Stop_Audio_Handler(VQAHandleP * vqap)
 	if (_sink.Used && _sink.Started) {
 		AudioEngine.Feeder_Ref().Detach((unsigned)_sink.Slot);
 		AudioEngine.Events().Stop(_sink.Handle);
+		DebugString("Movie audio: repeat_blocks=%d underruns=%u\n",vqap->RepeatedBuffers,_sink.Stream->Underruns.load());
 		if (!AudioEngine.Wait_Finished(_sink.Handle, STOP_WAIT_MS)) {
 			DebugString("Ahandle: movie voice did not stop in time\n");
 		}

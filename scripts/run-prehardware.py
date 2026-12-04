@@ -3,7 +3,7 @@
 import argparse, atexit, datetime, hashlib, html, json, os, shutil, signal, stat, subprocess, sys, time
 from pathlib import Path
 
-REGRESSIONS=['audio-cache','audio-decode','audio-event','audio-handle','audio-level','audio-mixer','audio-ring','audio-sdl','audio-stream','autosave','file-case','controller','controller-events','lcw-block','lzo-block','movie-delta','priority-queue','save','utf8']
+REGRESSIONS=['audio-cache','audio-decode','audio-event','audio-handle','audio-level','audio-mixer','audio-ring','audio-sdl','audio-stream','autosave','file-case','controller','controller-events','lcw-block','lzo-block','movie-delta','movie-save','priority-queue','save','utf8']
 PROBES=['opents-display-test','opents-ui-presentation-test','opents-riscv-portability-test']
 
 def sha(path):

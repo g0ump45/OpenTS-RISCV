@@ -1743,6 +1743,10 @@ char const * Pick_Load_Background_Name(Point2D & pos)
 		pos += Point2D(-4, 3);
 	}
 
+#ifdef OPENTS_PORTMASTER
+	// LOAD400 art is centered too, including wide modes below 600 pixels tall.
+	pos += Point2D((VisibleRect.Width-640)/2,(VisibleRect.Height-400)/2);
+#endif
 	return(_backgrounds[choice]);
 }
 

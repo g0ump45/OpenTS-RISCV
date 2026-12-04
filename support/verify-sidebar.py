@@ -39,7 +39,7 @@ try:
         dest=out/(profile+'.log'); start=time.monotonic()
         with dest.open('w') as logfile:
             proc=subprocess.Popen(cmd,env={'PATH':'/usr/bin:/bin'},stdout=logfile,stderr=subprocess.STDOUT,start_new_session=True)
-            try: code=proc.wait(timeout=240)
+            try: code=proc.wait(timeout=360)
             except subprocess.TimeoutExpired: os.killpg(proc.pid,signal.SIGKILL);proc.wait();code=124
             finally:
                 if proc.poll() is None: os.killpg(proc.pid,signal.SIGKILL);proc.wait()

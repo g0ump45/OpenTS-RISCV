@@ -46,6 +46,7 @@ DynamicVectorClass<VQHandle *> IngameVQ;
 intptr_t __cdecl VQAMixFileHandler(VQAHandle * vqa, long action, void * buffer, long nbytes);
 intptr_t __cdecl VQACCFileHandler(VQAHandle * vqa, long action, void * buffer, long nbytes);
 intptr_t __cdecl VQAEventHandler(VQAHandle * vqa, long action, void * buffer, long nbytes);
+long VQA_LoadFrame(VQAHandleP *vqa,long flags);
 intptr_t __cdecl VQAMemoryHandler(VQAHandle * vqa, long action, void * buffer, long nbytes);
 
 bool VQA_Message_Handler(void)
@@ -473,6 +474,52 @@ void VQAClass::Seek_To_Frame(int frame)
 	}
 }
 
+bool VQAClass::Resume_At_Frame(int frame)
+{
+	std::lock_guard<std::recursive_mutex> lock(Audio_Movie_Mutex());
+	if (!Handle || frame<0 || frame>=TotalFrames) return false;
+	auto* before=(VQAHandleP*)Handle;
+	// Delta movies retain unchanged pixels from earlier frames. Build that
+	// history privately, without playing the old soundtrack or presenting it.
+	long options=before->Config.OptionFlags;
+	before->Config.OptionFlags=(options|VQAOPTF_STEP)&~VQAOPTF_AUDIO;
+	for(int i=0;i<frame;++i) {
+		bool ended=false;
+		if (!Advance_Frame(ended) || ended) {before->Config.OptionFlags=options;return false;}
+	}
+	before->Config.OptionFlags=options;
+	// Keep the decoder/codebooks exactly as rebuilt. Reconstruct only the audio
+	// leading up to the loader cursor; seeking the visual codebooks again loses
+	// the delta reconstruction and can corrupt the first resumed frame.
+	if(options&VQAOPTF_AUDIO) {
+		auto loader=before->Loader;
+		auto flags=before->Flags;
+		VQAFrameNode audio_frame{};audio_frame.Next=audio_frame.Prev=&audio_frame;audio_frame.Codebook=loader.FullCB;
+		auto& audio=before->Audio;
+		std::memset(audio.IsLoaded,0,audio.NumAudBlocks*sizeof(*audio.IsLoaded));
+		std::memset(audio.BlockRepeats,0,audio.NumAudBlocks*sizeof(*audio.BlockRepeats));
+		audio.AudBufPos=audio.BufferPosition=audio.PlayPosition=audio.TempBufLen=0;
+		audio.Block1=0;audio.Block2=-1;
+		audio.Flags&=~(VQAAUDF_ISPLAYING|VQAAUDF_ISDONE|VQAAUDF_ISENDOFFILE|VQAAUDF_ISREPEATING|VQAAUDF_ISSTARVED|VQAAUDF_ISPAUSED);
+		audio.BufferOffset=(uint64_t)frame*before->SampleRate*before->Channels*(before->BitsPerSample/8)/before->Config.FrameRate;
+		VQA_sosCODECInitStream(&audio.ADPCM_Info);
+		if(before->Config.StreamHandler(Handle,VQACMD_SEEK,(void*)SEEK_SET,VQAFRAME_OFFSET(before->Foff[0])))return false;
+		before->Loader.CurFrame=&audio_frame;before->Loader.CurFrameNum=0;before->Flags&=~VQADATF_LSLEEP;
+		for(long i=0;i<loader.CurFrameNum;++i) {
+			long result=VQA_LoadFrame(before,VQALOADF_NOPAL|VQALOADF_NOPTR|VQALOADF_NOPCB|VQALOADF_NOFCB|VQALOADF_NOLFR);
+			if(result!=VQAERR_NONE){before->Loader=loader;before->Flags=flags;return false;}
+		}
+		before->Loader=loader;before->Flags=flags;
+	}
+	before->Flags&=~(VQADATF_PRIMED|VQADATF_LDONE|VQADATF_DDONE|VQADATF_LSLEEP|VQADATF_PAUSED|VQADATF_AUDIOSYNC|VQADATF_REFILLED|VQADATF_FRAMESTALL);
+	before->Audio.Block1=0;before->Audio.Block2=-1;before->Audio.BufferPosition=0;before->RepeatedBuffers=0;
+	CurrentFrame=frame;
+	IsAdvanceReady=false;
+	IsPaused=false;
+	DebugString("Sidebar movie %s: restoring saved frame %d/%d\n",Filename,frame,TotalFrames);
+	return true;
+}
+
 
 bool VQAClass::Seek_To_Stored_Frame(void)
 {
@@ -890,6 +937,16 @@ long VQAClass::CCFileHandler(long action, void * buffer, long nbytes)
 {
 	long error = 1;
 	unsigned char tmp;
+#ifdef OPENTS_PORTMASTER
+	auto seek=[&](long offset,int origin) {
+		long long target=offset;
+		if(origin==SEEK_CUR)target+=FileHandle.Seek(0,SEEK_CUR);
+		else if(origin==SEEK_END)target+=FileHandle.Size();
+		else if(origin!=SEEK_SET)return 1;
+		if(target<0 || target>FileHandle.Size())return 1;
+		return FileHandle.Seek((int)target,SEEK_SET)==target ? 0:1;
+	};
+#endif
 
 	/*
 	**	Perform the action specified by the stream command.
@@ -939,17 +996,29 @@ long VQAClass::CCFileHandler(long action, void * buffer, long nbytes)
 		**	VQAERR_SEEK.
 		*/
 		case VQACMD_SEEK:
+#ifdef OPENTS_PORTMASTER
+			error=seek(nbytes,(int)(intptr_t)buffer);
+#else
 			error = (FileHandle.Seek(nbytes, (int)(intptr_t)buffer) == 0);
+#endif
 			break;
 
 		case VQACMD_SEEKPEEK:
 			if (nbytes > 0) {
+#ifdef OPENTS_PORTMASTER
+				error=seek(nbytes-sizeof(tmp),(int)(intptr_t)buffer);
+#else
 				error = FileHandle.Seek(nbytes - sizeof(tmp), (int)(intptr_t)buffer) == 0;
+#endif
 				if (error == 0) {
 					error = FileHandle.Read(&tmp, sizeof(tmp)) != sizeof(tmp);
 				}
 			} else {
+#ifdef OPENTS_PORTMASTER
+				error=seek(nbytes,(int)(intptr_t)buffer);
+#else
 				error = FileHandle.Seek(nbytes, (int)(intptr_t)buffer) == 0;
+#endif
 				if (error == 0) {
 					error = FileHandle.Read(&tmp, sizeof(tmp)) != sizeof(tmp);
 					if (error == 0) {
@@ -1008,6 +1077,11 @@ intptr_t __cdecl VQACCFileHandler(VQAHandle * vqa, long action, void * buffer, l
 
 long VQAClass::MixFileHandler(long action, void * buffer, long nbytes)
 {
+#ifdef OPENTS_PORTMASTER
+	// CCFile provides the member's size and archive-relative seek origin.
+	// Opening the parent MIX and seeking directly used archive offsets instead.
+	return CCFileHandler(action,buffer,nbytes);
+#endif
 	long error = 1;
 	unsigned char tmp;
 

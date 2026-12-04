@@ -125,6 +125,11 @@ long CopyAudio(VQAHandleP *vqap)
 		return(VQAERR_NONE);
 	}
 
+	// A resumed soundtrack can discard several complete decoded chunks.
+	// Subtract before pointer arithmetic, rather than underflowing the length.
+	if(audio->BufferOffset>=audio->TempBufLen) {
+		audio->BufferOffset-=audio->TempBufLen;audio->TempBufLen=0;return VQAERR_NONE;
+	}
 	tempbuf = audio->TempBuf + audio->BufferOffset;
 	tempbuflen = audio->TempBufLen - audio->BufferOffset;
 

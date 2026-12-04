@@ -36,6 +36,12 @@ void Movie_Queue_Ingame(VQHandle * handle);
 void Movie_Update_Visible_Surface(void);
 #ifdef OPENTS_PORTMASTER
 void Movie_Blit_Ingame(void);
+class SaveFileClass;
+bool Movie_Save_Resume_Fields(SaveFileClass& file);
+bool Movie_Validate_Resume_Fields(SaveFileClass const& file);
+void Movie_Restore_Resume_Fields(SaveFileClass const& file);
+bool Movie_Restore_Next();
+void Movie_Clear_Restore_Queue();
 #endif
 
 

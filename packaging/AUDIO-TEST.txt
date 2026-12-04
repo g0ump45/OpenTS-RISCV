@@ -1,4 +1,4 @@
-OpenTS-RISCV private experimental audio comparison - 3 December 2026
+OpenTS-RISCV private experimental audio comparison - 4 December 2026
 
 Close the game before installing. Extract over the existing ports installation.
 Keep your opents-riscv/data folder and saves. No game assets are supplied.
@@ -29,3 +29,7 @@ preserved. Set 1024x576 in Options if your existing setting differs. The named
 test launchers select their audio profile for that run only. All profiles share saves and
 settings; none changes Batocera's global audio configuration.
 PC/QEMU tests do not establish audible output or real-board performance.
+
+This build also restores minimap movies from NEW mid-cutscene saves. Older
+saves do not contain movie positions. See README.md for the save/load and
+loading-screen checks. Audio buffering remains SDL 256 by recommendation.

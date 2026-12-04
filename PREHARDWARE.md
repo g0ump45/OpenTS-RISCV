@@ -76,3 +76,21 @@ recovery and pause/resume. Shared VQA loader/feeder bookkeeping is synchronized;
 the feeder uses try-lock so closing a movie cannot deadlock while detaching it.
 An eight-second no-frame guard closes a stalled sidebar clip and restores the
 radar; a recovered/aborted clip is reported as a failure by the log checker.
+
+## Save/load and loading text coverage (4 December 2026)
+
+`support/verify-resume-loading.py` saves during the actual sidebar movie at frame
+35, then starts a fresh Game process and loads that save. It requires a populated
+restored image, non-silent decoded PCM, advancement through frame 116 and radar
+restoration. It also loads a save made by the previous build and checks GDI and
+Nod loading text coordinates at 1024x576. Private captures allow visual review;
+game images and saves are excluded from uploads. Packaging requires all five
+cases to pass for the exact executable being packaged.
+
+New saves include optional movie filename, frame and volume fields without
+changing the existing world-save format. Old saves remain readable; older
+mid-movie saves lack the metadata needed to reconstruct their missing movie.
+The loader silently rebuilds delta frames and the audio decoder's history before
+resuming. The audio feeder also waits for fresh source blocks instead of eagerly
+filling queued audio with repeated blocks. Emulator underrun counters and dummy
+audio output cannot establish audible smoothness on the board.
