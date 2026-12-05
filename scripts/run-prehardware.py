@@ -3,7 +3,7 @@
 import argparse, atexit, datetime, hashlib, html, json, os, shutil, signal, stat, subprocess, sys, time
 from pathlib import Path
 
-REGRESSIONS=['audio-cache','audio-decode','audio-event','audio-handle','audio-level','audio-mixer','audio-ring','audio-sdl','audio-stream','autosave','file-case','controller','controller-events','lcw-block','lzo-block','movie-delta','movie-save','priority-queue','save','utf8']
+REGRESSIONS=['network-timing','hardware-text','lobby','shortcuts','language-resources','audio-cache','audio-decode','audio-event','audio-handle','audio-level','audio-mixer','audio-ring','audio-sdl','audio-stream','autosave','file-case','controller','controller-events','lcw-block','lzo-block','movie-delta','movie-save','priority-queue','save','utf8']
 PROBES=['opents-display-test','opents-ui-presentation-test','opents-riscv-portability-test']
 
 def sha(path):
@@ -74,6 +74,11 @@ def main():
     (stage/'chroot-exec').chmod(0o755)
     bins=run/'bin'; bins.mkdir()
     artifacts={}
+    helper_dir=bins/'support';helper_dir.mkdir()
+    for name in ('opents-platform.py','opents_setup.py','setup-manifests.json'):
+        shutil.copy2(source/'packaging'/name,helper_dir/name)
+        (helper_dir/name).chmod(0o644)
+        artifacts['support/'+name]=sha(helper_dir/name)
     required={'Game':game}|{name:build/'portmaster'/name for name in PROBES}|{'lab-'+name:build/'lab-bin'/('lab-'+name) for name in REGRESSIONS}
     required['lab-runtime-probe']=build/'lab-bin/lab-runtime-probe'
     for name,path in required.items():

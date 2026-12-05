@@ -38,6 +38,7 @@ if(OPENTS_PORTMASTER)
     list(FILTER OPENTS_SRC EXCLUDE REGEX "\\.rc$")
     list(APPEND OPENTS_SRC
         "${CMAKE_CURRENT_SOURCE_DIR}/android_language.cpp"
+        "${CMAKE_CURRENT_SOURCE_DIR}/android_controls.cpp"
         "${CMAKE_CURRENT_SOURCE_DIR}/android_options.cpp"
         "${CMAKE_CURRENT_SOURCE_DIR}/android_lan.cpp"
         "${CMAKE_CURRENT_SOURCE_DIR}/android_lan_game.cpp"
@@ -59,6 +60,7 @@ elseif(OPENTS_PORTMASTER)
     if(OPENTS_PREHARDWARE_TESTS)
         target_compile_definitions(OpenTS PRIVATE OPENTS_PREHARDWARE_TESTS)
         target_sources(OpenTS PRIVATE "${PROJECT_SOURCE_DIR}/tests/prehardware/sidebar-engine.cpp")
+        target_sources(OpenTS PRIVATE "${PROJECT_SOURCE_DIR}/tests/prehardware/touch-engine.cpp")
     endif()
 else()
     add_executable(OpenTS WIN32 ${OPENTS_SRC})

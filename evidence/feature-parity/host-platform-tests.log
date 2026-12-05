@@ -1,0 +1,19 @@
+test_cancel_prevents_replacing_data (__main__.Services.test_cancel_prevents_replacing_data) ... ok
+test_commit_rolls_back_if_copy_fails (__main__.Services.test_commit_rolls_back_if_copy_fails) ... ok
+test_import_policy_and_root_precedence (__main__.Services.test_import_policy_and_root_precedence) ... ok
+test_import_rejects_traversal_and_symlink (__main__.Services.test_import_rejects_traversal_and_symlink) ... ok
+test_import_zip_preserves_settings_saves_and_binary (__main__.Services.test_import_zip_preserves_settings_saves_and_binary) ... ok
+test_libarchive_allowlist (__main__.Services.test_libarchive_allowlist) ... ok
+test_profiles_saved_guest_selection_and_no_key_in_list (__main__.Services.test_profiles_saved_guest_selection_and_no_key_in_list) ... ok
+test_raw_lzma_offsets_crc_and_corruption (__main__.Services.test_raw_lzma_offsets_crc_and_corruption) ... ok
+test_report_is_a_local_draft (__main__.Services.test_report_is_a_local_draft) ... ok
+test_room_filter_protocol_capacity_and_address (__main__.Services.test_room_filter_protocol_capacity_and_address) ... ok
+test_sha_size_and_localized_zip (__main__.Services.test_sha_size_and_localized_zip) ... ok
+test_update_install_preserves_data_and_saves (__main__.Services.test_update_install_preserves_data_and_saves) ... ok
+test_websocket_handshake_and_binary_roundtrip (__main__.Services.test_websocket_handshake_and_binary_roundtrip) ... ok
+test_websocket_rejects_invalid_server_frames (__main__.Services.test_websocket_rejects_invalid_server_frames) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.145s
+
+OK

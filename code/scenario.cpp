@@ -58,6 +58,7 @@
  * - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - */
 
 #include "always.h"
+#include "_rand.h"
 
 #ifdef OPENTS_PORTMASTER
 #include "gametime.h"
@@ -1839,6 +1840,15 @@ ScenarioState Read_Scenario_INI(CCINIClass const & ini, bool is_mapgen)
 
 	DebugString("Clearing old scenario\n");
 	Clear_Scenario();
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	// Teardown can consume random numbers from the previous match.
+	// Start building Android network scenarios from the agreed lobby seed.
+	if (Android_LAN_Active() && !Session.LoadGame && !Session.Play) {
+		Scen->RandomNumber = Seed;
+		NonCriticalRandomNumber = Seed;
+		DebugString("Android network scenario seed reset: %08x\n", unsigned(Seed));
+	}
+#endif
 
 	// A generated map has no file to hold.
 	if (is_mapgen) {
@@ -2009,6 +2019,13 @@ ScenarioState Read_Scenario_INI(CCINIClass const & ini, bool is_mapgen)
 	if (Session.Type != GAME_NORMAL && !Session.Options.BridgeDestruction) {
 		Special.IsDestroyBridges = Session.Options.BridgeDestruction;
 	}
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	if (Android_LAN_Active() && !Session.LoadGame && !Session.Play) {
+		Special.IsHarvesterImmune = Session.Options.HarvTruce;
+		Special.IsDestroyBridges = Session.Options.BridgeDestruction;
+		Special.IsFogOfWar = Session.Options.FogOfWar;
+	}
+#endif
 	Special.Apply_To_Game();
 
 	Call_Back();

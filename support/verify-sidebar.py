@@ -6,10 +6,12 @@ parser=argparse.ArgumentParser()
 parser.add_argument('--label',default='sidebar')
 parser.add_argument('--profiles',default='sdl256,sdl512,off')
 parser.add_argument('--stall',action='store_true')
+parser.add_argument('--build',type=Path,default=Path('/opt/opents-riscv-parity-20261205/source/build-riscv64'))
+parser.add_argument('--gdb-port',type=int)
 args=parser.parse_args()
 project=Path(__file__).resolve().parents[1]
 lab=Path('/opt/opents-riscv-20261130/batocera44'); root=lab/'rootfs'
-build=Path('/opt/opents-riscv-20261130/source/build-riscv64')
+build=args.build
 sha=hashlib.sha256((build/'bin/Game').read_bytes()).hexdigest()
 guest='/.opents-lab'; stage=root/'.opents-lab'
 run=stage/('sb-'+sha[:12]); run.mkdir(exist_ok=True); run.chmod(0o755)
@@ -34,6 +36,7 @@ try:
         env={'LD_LIBRARY_PATH':guest+'/graphics','LIBGL_DRIVERS_PATH':guest+'/graphics/dri','LIBGL_ALWAYS_SOFTWARE':'1','GALLIUM_DRIVER':'softpipe','__EGL_VENDOR_LIBRARY_FILENAMES':guest+'/graphics/50_mesa.json','OPENTS_LAB_SMALL_WINDOW':'1','LD_PRELOAD':g+'/render-smoke.so','OPENTS_AUDIO_BACKEND':'off' if profile=='off' else 'sdl','OPENTS_AUDIO_LATENCY_MS':'512' if profile=='sdl512' else '256','OPENTS_LAB_FRAME_LIMIT':'240','OPENTS_LAB_SIDEBAR':'1','SDL_VIDEODRIVER':'wayland','SDL_RENDER_DRIVER':'software','SDL_AUDIODRIVER':'dummy','XDG_RUNTIME_DIR':g+'/wl','WAYLAND_DISPLAY':'sb','SDL_VIDEO_WAYLAND_ALLOW_LIBDECOR':'0','LC_ALL':'C'}
         if args.stall:env['OPENTS_LAB_SIDEBAR_STALL']='1'
         cmd=['/usr/sbin/chroot','--userspec=65534:65534',str(root),guest+'/chroot-exec',g+'/'+name,guest+'/qemu-riscv64','-cpu','sifive-u54']
+        if args.gdb_port:cmd+=['-g',str(args.gdb_port)]
         for k,v in env.items():cmd+=['-E',k+'='+v]
         cmd += [g+'/Game','-DATADIR='+guest+'/data','-USERDIR='+g+'/'+name+'/user','-SPAWN']
         dest=out/(profile+'.log'); start=time.monotonic()

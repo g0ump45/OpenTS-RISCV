@@ -1,5 +1,5 @@
 {
-  "Game_sha256": "2956d3017c54229de79f4ea3a4d906ea98c13e2aa5efe4f5e1e1b5f69ea54276",
+  "Game_sha256": "2d5e8adce19864efca5661c680eb6890c5a946c337103dfd8d3d687abf85e455",
   "scope": "Real mission clip queued twice through the engine radar path at 1024x576; exact Batocera SDL, dummy audio and explicit lab softpipe graphics. No physical output quality claim.",
   "results": [
     {
@@ -7,7 +7,7 @@
       "status": "PASS",
       "exit": 0,
       "missing": [],
-      "seconds": 164.82,
+      "seconds": 178.64,
       "log": "sdl256.log"
     },
     {
@@ -15,7 +15,7 @@
       "status": "PASS",
       "exit": 0,
       "missing": [],
-      "seconds": 201.73,
+      "seconds": 188.92,
       "log": "sdl512.log"
     },
     {
@@ -23,9 +23,8 @@
       "status": "PASS",
       "exit": 0,
       "missing": [],
-      "seconds": 166.92,
+      "seconds": 187.1,
       "log": "off.log"
     }
-  ],
-  "retry_note": "Original SDL512 run reached both movie/radar assertions but timed out after 240 seconds during extra gameplay renders. Preserved in ../timeout-20261204. Same Game passed all assertions and shutdown with a 360-second allowance; receipt in ../extended-sdl512."
+  ]
 }

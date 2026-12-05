@@ -12,6 +12,9 @@
  ******************************************************************************/
 
 #include "always.h"
+#ifdef OPENTS_PORTMASTER
+#include "portmaster_text_input.h"
+#endif
 #include "android_compat.h"
 #include "win.h"
 
@@ -148,6 +151,11 @@ Point2D WWKeyboardClass::Get_Mouse_Position(void) const
 
 int WWKeyboardClass::To_ASCII(unsigned short key)
 {
+#ifdef OPENTS_PORTMASTER
+    extern bool PortMaster_Caps_Lock();
+    if(key&WWKEY_RLS_BIT)return 0;
+    return PortMaster_Translate_ASCII(key&255,(key&WWKEY_SHIFT_BIT)!=0,PortMaster_Caps_Lock());
+#endif
 	if (key & WWKEY_RLS_BIT) {
 		return(0);
 	}

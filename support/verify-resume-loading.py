@@ -10,7 +10,7 @@ parser.add_argument('--fixture',type=Path)
 args=parser.parse_args()
 project=Path(__file__).resolve().parents[1]
 lab=Path('/opt/opents-riscv-20261130/batocera44'); root=lab/'rootfs'
-build=Path('/opt/opents-riscv-20261130/source/build-riscv64')
+build=Path('/opt/opents-riscv-parity-20261205/source/build-riscv64')
 sha=hashlib.sha256((build/'bin/Game').read_bytes()).hexdigest()
 guest='/.opents-lab'; stage=root/'.opents-lab'
 run=stage/('rs-'+sha[:12]); run.mkdir(exist_ok=True); run.chmod(0o755)

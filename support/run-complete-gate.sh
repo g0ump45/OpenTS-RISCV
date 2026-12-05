@@ -13,8 +13,13 @@ finish() {
     return "$status"
 }
 trap finish EXIT
+# A fresh checkout has no ignored local binary for the packaging refusal tests.
+bash ./scripts/build-prehardware.sh
+mkdir -p build-riscv64/bin
+cp /opt/opents-riscv-parity-20261205/source/build-riscv64/bin/Game build-riscv64/bin/Game
 bash ./scripts/prehardware-wsl.sh
 python3 ./support/verify-sidebar.py --label after-fix --stall
 python3 ./support/verify-resume-loading.py
 python3 ./support/verify-audio-cutscenes.py
+python3 ./support/verify-parity.py
 complete=1

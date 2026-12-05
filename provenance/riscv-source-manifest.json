@@ -29,11 +29,11 @@
   },
   {
     "path": "PREHARDWARE.md",
-    "sha256": "7fdd22e1cd380bb59ea5a04b9ff9833ddd007bb42c654b32138397cc3b08ebf3"
+    "sha256": "ac5f5b6fd51c3b0c3c92dcdb9a370e65c6222e5ef656e3674ffc64813b93a668"
   },
   {
     "path": "README.md",
-    "sha256": "6e3c1e55d95d4d42e0be2eb030630ac221c802a6f76c6bbb4df9fd084329d58a"
+    "sha256": "8bb9646b859fb0941d7d190d5a27888ac707af16c5a2dae477f5eb2e15644bb3"
   },
   {
     "path": "Run Pre-Hardware Tests.cmd",
@@ -41,7 +41,7 @@
   },
   {
     "path": "TESTER.md",
-    "sha256": "df3ff48c66f633adeaea80ec710162d4cef28db11fc25bd7630d54dab9ad1f1e"
+    "sha256": "b3d597dee21d5ea1d363b60f27d41fcd7f2757d2440590cb4a43843fc4f600c7"
   },
   {
     "path": "THIRD_PARTY_NOTICES.md",
@@ -69,7 +69,7 @@
   },
   {
     "path": "code/CMakeLists.txt",
-    "sha256": "71643908e14e3e4d43818ce7fc953ca72011efbb2861b4daa1920e9394110cac"
+    "sha256": "5f33f9b8caa43ca7dc0109a914c39b36b786115575a5505eb7ac1d8e67c95705"
   },
   {
     "path": "code/CMakeLists_android_lib.txt",
@@ -513,31 +513,31 @@
   },
   {
     "path": "code/android_controls.cpp",
-    "sha256": "e6a6da856cb930aa3813604a37c4f624e044508d9f4553d18dd81b7096ff49a1"
+    "sha256": "6b32587ba1a536252335b0462815f2735c1b64064ef80a6781cd47febbff7a23"
   },
   {
     "path": "code/android_controls.h",
-    "sha256": "19cabded422557484ae8f7fd2e21ddb7888e16c771d2cb708eefd1aadf44720e"
+    "sha256": "8cdfd8301b24adb019a9b0a341b0250475972ee5d781465394a6edc7be5c729a"
   },
   {
     "path": "code/android_lan.cpp",
-    "sha256": "0ab1b48ce63b641229af20f1226763f20339bbb48b396c6a901708a50b8f6c2f"
+    "sha256": "29cfcf3dc95980175965c09a4396495c5fd59e2b5172521bce2cb30efafc5dfe"
   },
   {
     "path": "code/android_lan.h",
-    "sha256": "89f02d6710ec4ef2d9c10f815e159f03f47e6273113328aa5687a29abbaf7b84"
+    "sha256": "a3a52f4cf8bf0a435d97b93f61d3139bf97274a3dce57405a7d0b98304021c01"
   },
   {
     "path": "code/android_lan_game.cpp",
-    "sha256": "91a4679bda235737d2993b9729c298947a3f857da3346f86ff63a52c1a6964a6"
+    "sha256": "ae5465219021770e134edf4df3a0dcd0bec787917707a56fd2d67143edb98611"
   },
   {
     "path": "code/android_lan_game.h",
-    "sha256": "e89acadfe57ff11c4ef4fa346a1278da7e5bca8502d4f6b337c4bd4f81ad2512"
+    "sha256": "f944ab266767a70dd12487750e9da5f341f7793c095c8b524e15cd852c748a5d"
   },
   {
     "path": "code/android_language.cpp",
-    "sha256": "a352e689e99b79e56191be422affbad8e60dc6feb9969e9e564b87b4ed239b36"
+    "sha256": "b6b4185621ff2f84af4d5b74080db72b82da1bc119a4ed70650357409ee902ff"
   },
   {
     "path": "code/android_link_stubs.cpp",
@@ -552,16 +552,28 @@
     "sha256": "ea07071cf7daed9165ad6710f3a477d6493a3c01767c6445242bfe4877f5dac6"
   },
   {
+    "path": "code/android_objectives.h",
+    "sha256": "a289ea1823e8ae64fa5f40c74dee7a4a898ca32cb81fa0971ea7b9a8f4437639"
+  },
+  {
     "path": "code/android_options.cpp",
-    "sha256": "51c87430900a357789afe614258f7e36145ea8a72ad002cd4c587822f1b68d06"
+    "sha256": "4ba89188569063ae039e23e448dcaa4689728645b6fed29a5a1306af9c34aad9"
   },
   {
     "path": "code/android_options.h",
-    "sha256": "869e260df714e606bf18168b79b1526d8d287a2bdf4fc36463c591f72bb86c15"
+    "sha256": "240fa58bdddab5c047a3b00098ed2a2abbd19a1bd56de60e6648363a5ae93260"
   },
   {
     "path": "code/android_ownerdraw.cpp",
     "sha256": "ba8bec44aba12b9d70f70edfbbb0f14557df3b3a63fbd9d93c3d2b9980bd06e7"
+  },
+  {
+    "path": "code/android_relay_socket.h",
+    "sha256": "41c706b51fb886bc965c4ecfd7cb5951b07e2dfb33327783217c3653cd087aa8"
+  },
+  {
+    "path": "code/android_shortcuts.h",
+    "sha256": "06112588836bdb5420c53bc62bdb8009bcf7ede6c0646308c0f2874a20148b63"
   },
   {
     "path": "code/android_stubs.cpp",
@@ -581,7 +593,7 @@
   },
   {
     "path": "code/android_video.h",
-    "sha256": "e5da7bf9c7cd90661e7fcb9676ee92987e0a148ee882fab653617f465606ec65"
+    "sha256": "51deb8db59f70e53dd6bc8122e1d101d91bdb08c4810e75b2724717b7cd5b0f5"
   },
   {
     "path": "code/anim.cpp",
@@ -673,7 +685,7 @@
   },
   {
     "path": "code/audio/audioevent.cpp",
-    "sha256": "3ac0daf236e3508d990dd9a3109d1096c928a262fc92594874a02fffa0be6914"
+    "sha256": "f5aec951ed35a507d661e796e9f6f9899e2099afd3925a0d3954b6ace3cc5ac0"
   },
   {
     "path": "code/audio/audioevent.h",
@@ -693,7 +705,7 @@
   },
   {
     "path": "code/audio/audiomixer.cpp",
-    "sha256": "e3253dde600c7051fe4cf21fd77160d2d47bb61260d03da2c0c71e28851e8886"
+    "sha256": "0d8441c25217287266b4bb53504e21ca48472206ac4626551f1f7c1c6630e698"
   },
   {
     "path": "code/audio/audiomixer.h",
@@ -1037,11 +1049,11 @@
   },
   {
     "path": "code/chat.cpp",
-    "sha256": "babc760911f554c3be6d3183e2d812441aed70a6e7dd98a8048b6657b31deabd"
+    "sha256": "a18c8e53615c90ab6baaef838f94907ed6cc2eb19c9b4e7f1c2ecb5ef09f8e89"
   },
   {
     "path": "code/chat.h",
-    "sha256": "90642195cb6078cfd0f54e598aa5957f4eb19f61a3019220fac549e22e748e40"
+    "sha256": "4170a41d55bf338ac18492365c00e408f4726583382ecd51aa96a9dd719cef26"
   },
   {
     "path": "code/chat.hh",
@@ -1149,7 +1161,7 @@
   },
   {
     "path": "code/conquer.cpp",
-    "sha256": "7f63a68b5f70b428350a36a0f6ca5833bccdfc543d22b6bb31972107083458c5"
+    "sha256": "f681b34fcb92a266fbab6c2577dafc68d4bedc3c56208db05a33614bca5327b3"
   },
   {
     "path": "code/conquer.h",
@@ -1341,7 +1353,7 @@
   },
   {
     "path": "code/display.cpp",
-    "sha256": "eaaca1b54d01a444099409f623b8e706aefc945149d65deeebbcf2138c6af2cd"
+    "sha256": "e8811ed6c1a06cb4891c7358c57074aa7fa28bb1d62378a28966d4b164dcd1c0"
   },
   {
     "path": "code/display.h",
@@ -1705,7 +1717,7 @@
   },
   {
     "path": "code/gscreen.cpp",
-    "sha256": "b4f9df5cb45b5b100139e89d61bbad942bb3ccabb638f16530f981207ff70310"
+    "sha256": "5dcaf0187dd21af2caaa07703d252180592d0e3f7949cdd02ced155ed8d91475"
   },
   {
     "path": "code/gscreen.h",
@@ -1717,7 +1729,7 @@
   },
   {
     "path": "code/house.cpp",
-    "sha256": "11fd56d677c600d0e354e58c86aa2b58a6c2c0994f32808eadabb94aed561fea"
+    "sha256": "966fedaef8e26f196a9d4356514f445b7a1acd3ec98352723f48d8b2c547fe5e"
   },
   {
     "path": "code/house.h",
@@ -1881,11 +1893,11 @@
   },
   {
     "path": "code/ipxmgr.cpp",
-    "sha256": "4a78023781508ae69a1f7f20dd63a3d44224a54e22e0904b336316d6862a79bd"
+    "sha256": "7af277a6794436bfa7b4e66dd03fd9263d5c950b6665746b79ea90eebe1cd9ce"
   },
   {
     "path": "code/ipxmgr.h",
-    "sha256": "acd7c2eaaf64c653b52f83bd787ca505bee90d0a28e6e9b118d95b003e05492f"
+    "sha256": "ed29119aa46cbe0fae68746959b7d7d3356174293ede70265fdf36b9926be0ac"
   },
   {
     "path": "code/isotile.cpp",
@@ -1921,7 +1933,7 @@
   },
   {
     "path": "code/keyboard.cpp",
-    "sha256": "7fb3db8ef283588e48ceefc3efee4ed5b810a8888bdac78969544edc32e5e1ca"
+    "sha256": "f985105277dc2e07b3f210256655e7479d553d36c1f269efd8b8151ce55815b8"
   },
   {
     "path": "code/keyboard.h",
@@ -1942,6 +1954,14 @@
   {
     "path": "code/language/language.h",
     "sha256": "437ded55b23671e687ef5b5d778c5b45bc4b01d83c53ba74b2a6266356b351f9"
+  },
+  {
+    "path": "code/language_resources.cpp",
+    "sha256": "54a9abeee9bf3b8660782a049380fe9ca743c4aaac32072eae636b53899566d0"
+  },
+  {
+    "path": "code/language_resources.h",
+    "sha256": "c9bc6203cfd2c35a47b4a6e03485ef148676fc87b41b3fa819dbc80d2a762dbd"
   },
   {
     "path": "code/laser.cpp",
@@ -2089,7 +2109,7 @@
   },
   {
     "path": "code/mainloop.cpp",
-    "sha256": "c7c00353355c424a77139bb9bc74bcb2a86aaced9827e435cebd152990cf3cfc"
+    "sha256": "58040180159cadd8904b386dde26aeab653b1e284b601ae638d48cae88c5e7cd"
   },
   {
     "path": "code/mainloop.h",
@@ -2493,11 +2513,11 @@
   },
   {
     "path": "code/nettiming.cpp",
-    "sha256": "c90d1314b0e2129a197bcbe35496a35958a83271e9264ca7f780a6f27e2ef03d"
+    "sha256": "7e9710458e4b32074ed7c1f58064b8bd8f0689464b6d50d20a4446585e1046d2"
   },
   {
     "path": "code/nettiming.h",
-    "sha256": "003673e72f9ffbb3fbfe3951e84ceddf9d588218f2727aca2a05d47a7d50d62b"
+    "sha256": "1cdedba3a59045045c0cc4863fd8f44a37e7c2bea68a19b458ee03d1326fef1b"
   },
   {
     "path": "code/network_lifecycle.cpp",
@@ -2521,7 +2541,7 @@
   },
   {
     "path": "code/object.cpp",
-    "sha256": "89df31a57c920b989c9242bece1baca2799c926c172ce36b8eb55504071337c9"
+    "sha256": "6eaf9391cc60968e8835589574b95035b55b76363756b8c8cf7b71360b203839"
   },
   {
     "path": "code/object.h",
@@ -2721,11 +2741,11 @@
   },
   {
     "path": "code/portmaster_input.cpp",
-    "sha256": "3735bac621b3eabb964c45b8cc1147f67973f4719f0ddec073c27b7ff512c19a"
+    "sha256": "0471e5e8d00b853e0a9ad792009c26f1096ba839bbe303a84c14108128903d00"
   },
   {
     "path": "code/portmaster_input.h",
-    "sha256": "4c3a4c41f0848f8cf2876052badc96de8b197497954766ad53b736c0fc2e9ac5"
+    "sha256": "c8afca415f8ca46e57c7c9acbddd3774045bd9087de9e6a3715d4c5316675f74"
   },
   {
     "path": "code/portmaster_legacy.cpp",
@@ -2733,7 +2753,7 @@
   },
   {
     "path": "code/portmaster_main.cpp",
-    "sha256": "fd9183b27e6c91aa8a886828970973bcc45e023b27043d037e8d6b74d8fe136d"
+    "sha256": "5a48b833350274ae7d79f79a35007e890eeb3ceb76db99d6fd94abcf4e383315"
   },
   {
     "path": "code/portmaster_menu.h",
@@ -2744,8 +2764,28 @@
     "sha256": "a7e3b2af023199e5763433329d608617bfdaeb9afae8a5289cd9a9b7b851b3f3"
   },
   {
+    "path": "code/portmaster_services.cpp",
+    "sha256": "bc523076473db3f4e988c8b66948963698f1bf8241d9ae3ff639d135556b0e12"
+  },
+  {
+    "path": "code/portmaster_services.h",
+    "sha256": "2b3df92aa1677b1b8d3ffd35f0b223172f4160f5dcfd686e2fbf3e413c9464ce"
+  },
+  {
+    "path": "code/portmaster_text_input.h",
+    "sha256": "8c203a8be3d2215fa914fe1135eb2218fa6f4d49b87b5fe322a6e6fa5ee7e5f3"
+  },
+  {
+    "path": "code/portmaster_touch.cpp",
+    "sha256": "a1dd4a1fd88f79eefab3f1ea2313d5f4d298eb15ac3dd8ff64c7b9b66185989f"
+  },
+  {
+    "path": "code/portmaster_touch.h",
+    "sha256": "0e4c895255064c2ebb9b4d79de6496e09ced5447aeaa56b0ecd943d5e64ef4d8"
+  },
+  {
     "path": "code/portmaster_video.cpp",
-    "sha256": "a2f2d86e9d561449c51cad0be7dbd1308f35f1d0f1a1eb221ee9621d94d3777d"
+    "sha256": "0b78e77c56e971cfc50f41f7285e314a47b81e849947ac1b0cf5df14167a8c4a"
   },
   {
     "path": "code/power.cpp",
@@ -2821,7 +2861,7 @@
   },
   {
     "path": "code/queue.cpp",
-    "sha256": "a34f314089ecc5f65f5a99030430244b9609132032f9999b703578f34993aeb0"
+    "sha256": "2e00cfe9f595805b8fab19303524f5431aac15045019f1f7e380423521fd803c"
   },
   {
     "path": "code/queue.h",
@@ -3009,7 +3049,7 @@
   },
   {
     "path": "code/scenario.cpp",
-    "sha256": "56698f654bf0586cff5481f48ee585e1e6033d0c51fbfaebc94b566bbba5dd7b"
+    "sha256": "1702cc7e2d1673a82b13defc525f8804a11eee80c5fd098961b3e3b9d5df99a4"
   },
   {
     "path": "code/scenario.h",
@@ -3057,7 +3097,7 @@
   },
   {
     "path": "code/scroll.cpp",
-    "sha256": "59c402246c2abd7eb9431b0f7697414dc1f70c841223a3209177b7a2a511c237"
+    "sha256": "702356f7e9ea16c4602fe6f904019246d211921b6c8626920b3b2439e3e5ef1c"
   },
   {
     "path": "code/scroll.h",
@@ -3269,7 +3309,7 @@
   },
   {
     "path": "code/special.hh",
-    "sha256": "ceec0cc08392ee4432c24ce4bb68a696dca777bb8a100e64369db17732dc87c6"
+    "sha256": "338d42a4610b21979fb43d243635bd1658b7ae56323cb35fc8947d99ca296fb5"
   },
   {
     "path": "code/speed.hh",
@@ -3445,7 +3485,7 @@
   },
   {
     "path": "code/tactical.cpp",
-    "sha256": "ed1de18b48c9116a8700d64582d4844300d4aa34570ae47cb41fbba416d59713"
+    "sha256": "ec82d9e49efbff25579360b2bda04830f11f05b7f8e2a219fb3c686f98107336"
   },
   {
     "path": "code/tactical.h",
@@ -3521,7 +3561,7 @@
   },
   {
     "path": "code/techno.cpp",
-    "sha256": "c063f27e7af2a6b31936eb2e74065b27f9c800bf1af31d9a48a7e6a8bf25155f"
+    "sha256": "8990d7378bb4be9679b8a53fa98357d5c5e23d4ddb9bee0333f283e648d726a2"
   },
   {
     "path": "code/techno.h",
@@ -3709,7 +3749,7 @@
   },
   {
     "path": "code/tutorial.cpp",
-    "sha256": "007c3cbb8fb3eeb936f18b46daf28a0f8667e96385ae9aada362c74e373168cc"
+    "sha256": "7092b633f7618fbc7d8f19c56d7117521612a9956730cf2bcef87b5bf5a4853d"
   },
   {
     "path": "code/tutorial.h",
@@ -3745,7 +3785,7 @@
   },
   {
     "path": "code/unit.cpp",
-    "sha256": "ed07c2f1401727df500c5defc44d6248857bdb905f0fe401c845958316a28be8"
+    "sha256": "5a016f67f8e645b94244132fcf9037589643cdbffe16e40947e54d6c0cd70d90"
   },
   {
     "path": "code/unit.h",
@@ -4349,7 +4389,19 @@
   },
   {
     "path": "packaging/OpenTS-RISCV.sh",
-    "sha256": "f0b80214ae5493fc5cc6bb139e7e99c2eb4d0759eae56012bbcdb7c248147ca0"
+    "sha256": "3359756569f1a7e2ec50c00f65dd22f867692750104edecb4b28a9eb1edc4e59"
+  },
+  {
+    "path": "packaging/opents-platform.py",
+    "sha256": "ef5da9b1e848ac6abe9f298a31fb5bad108f2ad4eccebf3e7aed526b21cc106d"
+  },
+  {
+    "path": "packaging/opents_setup.py",
+    "sha256": "fb0e53aa628ff33ce6f553759cb23928b7982a8ed053722eabb0e2db99c77a4b"
+  },
+  {
+    "path": "packaging/setup-manifests.json",
+    "sha256": "a729248ebea55a6181f33afb515ae9bfb100e7e2fdd410abb10fc3b62ea1b047"
   },
   {
     "path": "platform/portmaster/CMakeLists.txt",
@@ -4405,7 +4457,7 @@
   },
   {
     "path": "scripts/build-prehardware.sh",
-    "sha256": "c7af2f1c1b0e83c3198f26b29599ead16740c540a27fe5b694dd607971fcbe94"
+    "sha256": "8d980657ce170cde19c59b950a736d5b1fd9220f8d8b91b9dc28dc93334a0eba"
   },
   {
     "path": "scripts/build-riscv64.sh",
@@ -4413,11 +4465,11 @@
   },
   {
     "path": "scripts/package-tester.py",
-    "sha256": "5e8cff44f08c5b9b1618267516ae7fab19574495762cf65ec17c6b553d89ec95"
+    "sha256": "4d92478bdd6343399855856ffcb8c158747d04d6527ca710606f169e8617516f"
   },
   {
     "path": "scripts/prehardware-wsl.sh",
-    "sha256": "c919bd71fb756bf3431de716fc3ce2341d132831a68c6306e47e21b325d59398"
+    "sha256": "8d458b67a043cb34876a7a636c34edbbaec384761f64ad35881eda96bcfa8c55"
   },
   {
     "path": "scripts/prepare-software-graphics.py",
@@ -4425,7 +4477,7 @@
   },
   {
     "path": "scripts/run-prehardware.py",
-    "sha256": "5e59b5f87b1e0a22f13488e10d86c8d8cfedb7064d9a005bc39936ddbc8ae904"
+    "sha256": "8bda6bfe4ba224f021a205566b46854fe4c2e5ffb94a2bfb6c1daa938388543b"
   },
   {
     "path": "scripts/run-wsl-build.sh",
@@ -4434,6 +4486,10 @@
   {
     "path": "scripts/source-fingerprint.py",
     "sha256": "e7d299c42f34dadf3e204a9b70dd1c218bd617b747932dcde37a3c3e3db87871"
+  },
+  {
+    "path": "scripts/sync-build-source.py",
+    "sha256": "3e18eaa6bd8ef76da87c1d50d3969a6ddb1474ad97590616682710bb25a92adf"
   },
   {
     "path": "scripts/test-engine-qemu.sh",
@@ -4464,12 +4520,40 @@
     "sha256": "e46b9797ac3478c12e5f24bb674278fa3fe9f2bea6796cd87560344c868dc3c6"
   },
   {
+    "path": "support/add-native-feature-menus.py",
+    "sha256": "be3abf441ccdcb7f973caa13847b17e26cb9c39ebc936211a998528ec03a61ae"
+  },
+  {
+    "path": "support/add-parity-tests.py",
+    "sha256": "b82cf73f1ec68c28a42b6c37f7433940892292e8149bbe4420de7e4afc4e86cf"
+  },
+  {
     "path": "support/analyze_tester_log.py",
     "sha256": "17ddde89cbeeccf22dd665db4e31a02f7f3917a1929e2d1ecd540a4784e9654a"
   },
   {
+    "path": "support/export-setup-manifests.py",
+    "sha256": "b2e39f18f7a7a4e3cca0d452964bd971659187d2c6750d8c65abbf44f9f38141"
+  },
+  {
+    "path": "support/finish-native-integration.py",
+    "sha256": "435eb92b0b4ef006084b6541178b56c0ba316ecfa0598ab27af91cdee3608543"
+  },
+  {
+    "path": "support/import-android-parity.py",
+    "sha256": "c9ce732ea6b8baa6254b0f499d80aa1f50a92ff186aba1328722f1548f926440"
+  },
+  {
+    "path": "support/integrate-android-parity.py",
+    "sha256": "9b5617647af8d3f831b434a28ce704c9853f47d908fbfe460da227d0f65b324b"
+  },
+  {
+    "path": "support/retry-bootstrap-gate.py",
+    "sha256": "67e1bbf135509f328fb0a63aeecb51a42c5bbf3fad7e3ffb678710a3dea62810"
+  },
+  {
     "path": "support/run-complete-gate.sh",
-    "sha256": "b423d7a25545c84edbe3b06c1eb249529208653fff5e704ce6c5cadb07117860"
+    "sha256": "9ea7b743d22dc5512a7aaf5c9347524cba0e5823d4fab0dc0a7b3628a694f25f"
   },
   {
     "path": "support/test_analyze_tester_log.py",
@@ -4484,8 +4568,16 @@
     "sha256": "635d6e4d661909bbc9612fa16deb29b5f5da04b475cd67ae69c36ae0a75dcf98"
   },
   {
+    "path": "support/verify-parity-package.py",
+    "sha256": "cf99c2f47ffc63a60dfb04e2a639f19c701a442978769bb362cc48e024db3cbb"
+  },
+  {
+    "path": "support/verify-parity.py",
+    "sha256": "79c127860527627fd1f4568498f94027c061ba3a365b8e65dbb8f906bd8bfd35"
+  },
+  {
     "path": "support/verify-resume-loading.py",
-    "sha256": "32058eae3787fdd6dad395b0c4358a7ab27590af919b7d357c6c76e1df8e1941"
+    "sha256": "ce89beb54807d7c09a4ac370488372de236ab5feb8c8cf2618a9c96f08896d94"
   },
   {
     "path": "support/verify-resume-package.py",
@@ -4497,7 +4589,11 @@
   },
   {
     "path": "support/verify-sidebar.py",
-    "sha256": "6d821155f9859ac3104b0ab5deb2883f3341041699a0c6db8e5b43a1ee311c53"
+    "sha256": "4b1cb8d4f74fa7364c94bf469f17bf97db56871e0077663e78bef8bac5e4cbdb"
+  },
+  {
+    "path": "support/wire-touch-parity.py",
+    "sha256": "3d8ee51c34d57fe6ac8d67d37914779f2b6fe11f2916839c65577333b55e6048"
   },
   {
     "path": "tests/CMakeLists.txt",
@@ -4513,11 +4609,15 @@
   },
   {
     "path": "tests/android_lan_probe_test.cpp",
-    "sha256": "b64ba3611b8c2cb2ff0929f39987037caf88a0a30e93f00562c4ed0ca9082f04"
+    "sha256": "134ecddabf707c6c435ffa0e2c00093e9801e6ed0b87b195f3c6b5fb8b0493ff"
   },
   {
     "path": "tests/android_nettime_test.cpp",
     "sha256": "ddd22abf959fb2e7d89bf94c296b8e5c4d291bc8e652fa3313c8c1e88c49c7ea"
+  },
+  {
+    "path": "tests/android_shortcuts_test.cpp",
+    "sha256": "e74273413afd96203a31b61de7e546cc1c459b7b2d9315ce6d86046d6d7a45a2"
   },
   {
     "path": "tests/auddecode/CMakeLists.txt",
@@ -4644,6 +4744,10 @@
     "sha256": "712f7c66826ccbb6a0ba3650fa72d9a6d10314833caa005c3864904c81628c42"
   },
   {
+    "path": "tests/language_resources/LanguageResourcesTest.cpp",
+    "sha256": "c2225fa23a3ecc1ae444fb6c132c8076dda7e55e73850e9982eeaa48ab222214"
+  },
+  {
     "path": "tests/lcwblock/CMakeLists.txt",
     "sha256": "c21f7e0388ccd4897b6360a4ab6342c3c61d94b9f74da98febe21e46f2166b18"
   },
@@ -4701,7 +4805,7 @@
   },
   {
     "path": "tests/nettiming/nettiming.cpp",
-    "sha256": "642440d0e5a37478d0ac4f94c0eb5c41286f6180c4843bbf211ffa3f714fedb6"
+    "sha256": "53fb79210d04dd91c7d952bc2af565ef70c1c3c21e5a83d975a9738a3c04ba18"
   },
   {
     "path": "tests/portmaster/display_settings_test.cpp",
@@ -4713,7 +4817,7 @@
   },
   {
     "path": "tests/prehardware/CMakeLists.txt",
-    "sha256": "1c5a9752fa2a72ee0ed836eafd277d1a01810a050bd7e6e72f7be3cf79d81071"
+    "sha256": "93de1bf2262eda569e028cb587f013cac3105d2500a28b78cd6e260977eb3314"
   },
   {
     "path": "tests/prehardware/audio-sdl.cpp",
@@ -4736,6 +4840,10 @@
     "sha256": "b288ba0116a71da76989d165fc564c0b8803378de391f3849a0be0cef9dbbb66"
   },
   {
+    "path": "tests/prehardware/hardware-text.cpp",
+    "sha256": "275d28c2790dc04fb15a300ac4e46757cbe6db4951a83942a94671fb5cc8538f"
+  },
+  {
     "path": "tests/prehardware/log.cpp",
     "sha256": "7cd8a5a7990c5dbe865fd66691469eb28fa3991c5185c8e2c82fe61edce25ec1"
   },
@@ -4752,12 +4860,20 @@
     "sha256": "29f34a1474837aa49508621a9ffc5ebc387774eb639060ec46e5efdb0ba7706b"
   },
   {
+    "path": "tests/prehardware/platform-services.py",
+    "sha256": "49189472cfb3c0ad2313c54f18e4c0bbf9e9c76a9f3dbece779443e7e2218dcc"
+  },
+  {
     "path": "tests/prehardware/runtime-probe.c",
     "sha256": "a76a6a9faea49b14a250a058360a5d7d14b74b4797217084f6defbf0b2d31554"
   },
   {
     "path": "tests/prehardware/sidebar-engine.cpp",
     "sha256": "be40d073bda94a5870b8d524c5d59e06accc4fbefef3b01c6576745d8ae5f236"
+  },
+  {
+    "path": "tests/prehardware/touch-engine.cpp",
+    "sha256": "3403904645035d761672a9fdd906c3f74d403f00c703a5e13bea96f33f83a2a5"
   },
   {
     "path": "tests/prehardware/ui-smoke.c",

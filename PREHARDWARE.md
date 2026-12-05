@@ -94,3 +94,36 @@ The loader silently rebuilds delta frames and the audio decoder's history before
 resuming. The audio feeder also waits for fresh source blocks instead of eagerly
 filling queued audio with repeated blocks. Emulator underrun counters and dummy
 audio output cannot establish audible smoothness on the board.
+
+## Android parity coverage (5 December 2026)
+
+The separate checkout OpenTS-RISCV-parity builds under
+`/opt/opents-riscv-parity-20261205/source`, preserving the approved build tree.
+Staging compares contents and refreshes timestamps for changed inputs. The first
+parity build was cleaned after detecting stale incremental objects.
+
+New RISC-V regressions cover eight-player lobby/rules state, shortcuts, language
+resources, hardware text and network timing/jitter reserve. Assertions remain
+enabled for imported assertion-based tests.
+
+`support/verify-parity.py` runs 14 platform tests on the host and again in the
+image's RISC-V Python. Synthetic private fixtures exercise data-only imports,
+traversal/link refusal, rollback, CRC/SHA checks, raw compression and libarchive
+fallback, localized ZIPs, archive allowlists, saved profiles, room filtering,
+report drafts, WebSocket framing/handshake and update preservation.
+
+The real Game tests its native Python bridge. A live secure relay probe joins
+two self-owned, unlisted peers and exchanges lobby/gameplay channels without
+creating public profiles or listings. The extracted image uses the host's lab
+resolver in `/run/resolv.conf` because DHCP has not run; no library is replaced.
+Unavailable external networking is explicitly unsupported, never a match pass.
+
+SDL finger injection checks pinch, camera pan, second-tap selection and release.
+Seventeen scripted menu transitions render the new menus, rules and map preview
+and check button bounds. Captures remain private for visual review. Scripted
+choices do not establish physical input quality.
+
+Packaging also requires a matching feature report and exact helper hashes. The
+earlier movie/save/loading/audio gate remains mandatory. Full device matches,
+physical input and HDMI audio need hardware testing. Bulk downloads are checked
+with pinned metadata and decoder fixtures; no multi-GB download success is claimed.

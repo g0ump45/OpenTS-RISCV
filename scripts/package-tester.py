@@ -7,6 +7,7 @@ parser.add_argument('--report',type=Path,default=root/'evidence/prehardware/repo
 parser.add_argument('--name',default='OpenTS-RISCV-experimental-20261130-prehardware.zip')
 parser.add_argument('--sidebar-report',type=Path,default=root/'evidence/sidebar/after-fix/report.json')
 parser.add_argument('--resume-report',type=Path,default=root/'evidence/resume-loading/report.json')
+parser.add_argument('--parity-report',type=Path,default=root/'evidence/feature-parity/report.json')
 args=parser.parse_args()
 binary = root / 'build-riscv64/bin/Game'
 if not binary.is_file():
@@ -31,6 +32,12 @@ if resume.get('Game_sha256')!=hashlib.sha256(raw).hexdigest() or len(resume.get(
     raise SystemExit('Movie resume/loading-screen report is not a passing match for this Game; refusing to package')
 if raw[:6] != b'\x7fELF\x02\x01' or int.from_bytes(raw[18:20], 'little') != 243:
     raise SystemExit('Expected a little-endian ELF64 RISC-V engine')
+if not args.parity_report.is_file():raise SystemExit('Missing native feature-parity report; refusing to package')
+parity=json.loads(args.parity_report.read_text())
+if parity.get('Game_sha256')!=hashlib.sha256(raw).hexdigest() or len(parity.get('results',[]))<6 or any(r.get('status')!='PASS' and not (r.get('required') is False and r.get('status')=='UNSUPPORTED') for r in parity['results']):
+    raise SystemExit('Native feature-parity report does not pass for this Game; refusing to package')
+for name in ('opents-platform.py','opents_setup.py','setup-manifests.json'):
+    if parity.get('helper_sha256',{}).get(name)!=hashlib.sha256((root/'packaging'/name).read_bytes()).hexdigest():raise SystemExit('Native helper changed after testing; refusing to package')
 dist = root / 'dist'
 dist.mkdir(exist_ok=True)
 if Path(args.name).name != args.name or not args.name.endswith('.zip'): raise SystemExit('Expected a ZIP filename')
@@ -48,12 +55,16 @@ with zipfile.ZipFile(path, 'w', zipfile.ZIP_DEFLATED) as z:
     if (root/'packaging/AUDIO-TEST.txt').is_file():
         add(root/'packaging/AUDIO-TEST.txt','AUDIO-TEST.txt')
     add(binary, 'opents-riscv/Game', True)
+    for name in ('opents-platform.py','opents_setup.py','setup-manifests.json'):
+        add(root/'packaging'/name,'opents-riscv/support/'+name)
+
     add(root/'TESTER.md', 'README.md')
     add(root/'evidence/BUILD-INFO.txt', 'opents-riscv/BUILD-INFO.txt')
     add(root/'provenance/riscv-source-manifest.json', 'opents-riscv/riscv-source-manifest.json')
     add(args.report,'opents-riscv/diagnostics/prehardware-report.json')
     add(args.sidebar_report,'opents-riscv/diagnostics/sidebar-report.json')
     add(args.resume_report,'opents-riscv/diagnostics/resume-loading-report.json')
+    add(args.parity_report,'opents-riscv/diagnostics/feature-parity-report.json')
     for name in ('LICENSE.md','THIRD_PARTY_NOTICES.md'):
         add(root/name, 'opents-riscv/'+name)
     for p in (root/'thirdparty').rglob('*'):

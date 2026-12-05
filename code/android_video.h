@@ -20,3 +20,10 @@ bool Android_Initialize_Engine_Surfaces(void);
 void Android_Video_Present(void const * pixels, int width, int height, int pitch);
 
 #endif
+
+#ifdef OPENTS_PORTMASTER
+#include "portmaster_touch.h"
+class Surface;
+inline double Android_Video_Get_Zoom(){return PortMaster_Get_Zoom();}
+inline void Android_Video_Zoom_Battlefield(Surface*){} // Native presenter performs the zoom.
+#endif

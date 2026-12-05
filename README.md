@@ -2,7 +2,17 @@
 
 Private experimental RISC-V Linux port of the latest local OpenTS-A PortMaster source, targeting Batocera on StarFive JH7110 / VisionFive 2. No public release is authorized.
 
-Latest update (4 December): new minimap-movie saves resume after loading; GDI/Nod loading text is centered correctly at 1024x576; movie audio avoids unnecessary repeated source blocks. SDL 256 and 1024x576 remain recommended. See TESTER.md and evidence/SAVE-LOAD-RESULTS-20261204.md.
+The 5 December experimental parity branch adds the latest local Android
+multiplayer features (source f8ca22e, v1.4.2 plus game rules), language resources,
+shared stability fixes and native equivalents for touch, setup and updates.
+The approved December 4 source/package remains separate. SDL 256 and 1024x576
+remain recommended. See TESTER.md for feature and saved-cutscene regression checks.
+
+Native services use Batocera's existing Python 3, TLS and libarchive; no runtime
+libraries or game data are bundled. Downloader manifests use Android's pinned
+metadata. Public rooms/profiles use the same existing Android endpoints and are
+contacted when requested. Setup/update actions require confirmation. Profile
+keys remain under the user's save directory and are never packaged.
 
 ## Test builds before hardware
 

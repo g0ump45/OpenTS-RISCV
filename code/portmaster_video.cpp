@@ -5,6 +5,8 @@
  ******************************************************************************/
 
 #include "always.h"
+#include "portmaster_touch.h"
+#include <cmath>
 #include "video.h"
 
 #include "_keyboar.h"
@@ -41,15 +43,15 @@ bool FrameDirty = false;
 std::unique_ptr<DSurface> CursorSurface;
 std::vector<uint8_t> CursorFrameRGBA;
 SDL_Rect CursorOverlayRect{};
-int ZoomLevel = 0;
+double ZoomLevel = 1.0;
 PortMasterPresentation Presentation;
 
 Rect Zoom_Crop()
 {
-	if (ZoomLevel == 0 || !ScenarioActive || !TacticalActive || TacticalRect.Width <= 0 || TacticalRect.Height <= 0)
+	if (ZoomLevel == 1.0 || !ScenarioActive || !TacticalActive || TacticalRect.Width <= 0 || TacticalRect.Height <= 0)
 		return Rect(0, 0, 0, 0);
-	int const width = TacticalRect.Width * 2 / (2 + ZoomLevel);
-	int const height = TacticalRect.Height * 2 / (2 + ZoomLevel);
+	int const width = int(TacticalRect.Width / ZoomLevel);
+	int const height = int(TacticalRect.Height / ZoomLevel);
 	return Rect(TacticalRect.X + (TacticalRect.Width - width) / 2,
 		TacticalRect.Y + (TacticalRect.Height - height) / 2, width, height);
 }
@@ -177,11 +179,11 @@ void Video_Mark_Dirty()
 void PortMaster_Adjust_Zoom(int step)
 {
 	Point2D const cursor = PortMaster_Pointer_To_Frame(Keyboard->Get_Mouse_Position());
-	ZoomLevel = std::clamp(ZoomLevel + step, 0, 2);
+	ZoomLevel = std::clamp(ZoomLevel + step*0.5, 1.0, 3.0);
 	Point2D const adjusted = PortMaster_Pointer_From_Frame(cursor);
 	Keyboard->Set_Mouse_Position(adjusted.X, adjusted.Y);
 	Map.Flag_To_Redraw(GS_REDRAW_ALL);
-	DebugString("PortMaster battlefield zoom: %d%%.\n", 100 + 50 * ZoomLevel);
+	DebugString("PortMaster battlefield zoom: %d%%.\n", int(ZoomLevel*100));
 	Video_Mark_Dirty();
 }
 
@@ -377,3 +379,6 @@ void PortMaster_Presentation_Bounds(int & x, int & y, int & width, int & height)
 	SDL_Rect const source = Presenter.source.w > 0 ? Presenter.source : SDL_Rect{0, 0, FrameWidth, FrameHeight};
 	x = source.x; y = source.y; width = source.w; height = source.h;
 }
+
+double PortMaster_Get_Zoom(){return ZoomLevel;}
+void PortMaster_Set_Zoom(double value){if(!std::isfinite(value))return;ZoomLevel=std::clamp(value,1.0,3.0);Map.Flag_To_Redraw(GS_REDRAW_ALL);Video_Mark_Dirty();}

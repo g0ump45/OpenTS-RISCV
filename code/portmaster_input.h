@@ -14,6 +14,7 @@ Point2D PortMaster_Pointer_To_Frame(Point2D point);
 Point2D PortMaster_Pointer_From_Frame(Point2D point);
 
 bool PortMaster_Key_Down(unsigned short key);
+bool PortMaster_Caps_Lock();
 enum PortMasterControlAction {
 	PM_CONTROL_LEFT_CLICK, PM_CONTROL_RIGHT_CLICK, PM_CONTROL_GROUPS, PM_CONTROL_OPTIONS,
 	PM_CONTROL_SELECT_TYPE, PM_CONTROL_ATTACK_MOVE, PM_CONTROL_ZOOM_OUT, PM_CONTROL_ZOOM_IN,

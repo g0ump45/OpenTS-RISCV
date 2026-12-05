@@ -1248,6 +1248,14 @@ namespace
 
 int main(void)
 {
+    NetTiming::TimingCensus relay{};relay.WorstRoundTrip=100;relay.WorstStallMilliseconds=500;
+    Expect("relay reserve requires fresh RTT reports",NetTiming::With_Relay_Jitter_Reserve(relay).WorstRoundTrip==100);
+    relay.FreshRoundTripReports=1;
+    Expect("relay stalls increase jitter headroom",NetTiming::With_Relay_Jitter_Reserve(relay).WorstRoundTrip>relay.WorstRoundTrip);
+    relay.WorstStallMilliseconds=5000;
+    Expect("relay reserve is bounded",NetTiming::With_Relay_Jitter_Reserve(relay).WorstRoundTrip<=350);
+    relay.WorstRoundTrip=std::numeric_limits<NetTiming::Milliseconds>::max();
+    Expect("relay reserve saturates without wrapping",NetTiming::With_Relay_Jitter_Reserve(relay).WorstRoundTrip==relay.WorstRoundTrip);
 	Test_Rtt_Estimator();
 	Test_Clock_And_Wrap();
 	Test_Retransmit_Backoff();

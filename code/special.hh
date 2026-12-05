@@ -28,4 +28,7 @@ enum SpecialDialogType {
 	SDLG_SPECIAL,
 	SDLG_QUICKLOAD,
 	SDLG_LOAD,
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	SDLG_CHAT,
+#endif
 };

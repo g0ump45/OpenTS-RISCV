@@ -11,6 +11,10 @@
 #pragma once
 
 #include "chat.hh"
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+#include <string>
+#include <vector>
+#endif
 
 class HouseClass;
 class IPXAddressClass;
@@ -21,5 +25,11 @@ bool Chat_Can_Open(ChatScopeType scope);
 bool Chat_Reaches(HouseClass const * from, HouseClass const * to, ChatScopeType scope);
 bool Chat_Begin(ChatScopeType scope, int house = -1);
 void Chat_Send(char const * text);
+void Chat_Send(char const * text, ChatScopeType scope);
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+extern bool AndroidMatchChatMuted;
+extern std::vector<std::string> AndroidMatchChatHistory;
+void Android_Reset_Match_Chat();
+#endif
 void Chat_Receive(GlobalPacketType const & packet, IPXAddressClass & from);
 void Chat_Show(HouseClass const * sender, ChatScopeType scope, char const * target, char const * text);

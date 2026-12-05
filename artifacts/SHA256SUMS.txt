@@ -3,3 +3,4 @@ a7059eaad4db255926fd7d6cddb030fd6b74d703a59ef9a4263c765b66bbca4e  OpenTS-RISCV-e
 5a135ef36815ca7cf7bb1e1a300ae309dcf8a8064953d94f19f7e09d1e064983  OpenTS-RISCV-experimental-20261202-audio-test.zip
 da3a1fe1c450710134f33429e1c7e7cab13c74820174cb121ae0cfb911d31ff7  OpenTS-RISCV-experimental-20261203-minimap-fix.zip
 899da74d0fc18293a76dc3d68f59b8b934adc9f2c5b4351ca5497ded0cc891e6  OpenTS-RISCV-experimental-20261204-save-load-text-fix.zip
+a406ef37c0b2a0465a6c26454b7728fde4790a595bf7237b7b783abec63361c9  OpenTS-RISCV-experimental-20261205-android-parity.zip

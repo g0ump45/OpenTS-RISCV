@@ -1,6 +1,6 @@
 MillisecondTimerClass low = 1000, high = 0
 OpenTS-RISCV experimental 20261130: startup
-[GameDirs] User directory is /.opents-lab/rs-2956d3017c54/shared-user/.
+[GameDirs] User directory is /.opents-lab/rs-2d5e8adce198/shared-user/.
 [GameDirs] Data directory is /.opents-lab/data/.
 [GameDirs] Searching /.opents-lab/data/INI/.
 [GameDirs] Searching /.opents-lab/data/MIX/.
@@ -109,7 +109,7 @@ MessageListClass::Set_Width(848)
 Set_View_Dimensions(exit)
 Checking available disk space
 GetDiskFreeSpaceEx failed with error code 0 - Success
-Session one time init. UniqueID is 7efb17e5
+Session one time init. UniqueID is e20f97e6
 Reading UI.INI
 UI.INI not found, using the defaults.
 Reading SOUND.INI
@@ -132,7 +132,7 @@ Reading THEME.INI
  Loaded THEME.INI
  Loaded THEME01.INI
 Init random number
-Seed is 0015fd0e
+Seed is 001b89cb
 Init Commands
 Game Init Completed.
 Theme::PlaySong(30) - Repeating
@@ -272,7 +272,7 @@ House Nod deployed object E3
 House Nod deployed object CYBORG
 Finished unit generation. Random number is 50015
 MessageListClass::Init(Width: 848)
-PortMaster mission load: 5414 ms (G_CANYON.MAP)
+PortMaster mission load: 5966 ms (G_CANYON.MAP)
 Theme::QueueSong(-2)
 SoundVolume = 0.700000
 VoiceVolume = 1.000000
@@ -362,12 +362,12 @@ Init theater TEMPERATE
 [MIX] registered E01VOX01.MIX count=196 size=6311296 data=19644688
  E01VOX01.MIX     Initializing SPEECH01.MIX
 [MIX] registered SPEECH01.MIX count=209 size=6025632 data=2604
-SWIZZLE ANNOUNCED TARGET ID 0000027A ptr=0x555556b84270
-SWIZZLE ANNOUNCED TARGET ID 0000027D ptr=0x5555583f9e40
-SWIZZLE ANNOUNCED TARGET ID 000002D7 ptr=0x5555584064d0
-SWIZZLE ANNOUNCED TARGET ID 000002D9 ptr=0x5555584066d0
-SWIZZLE ANNOUNCED TARGET ID 000002DB ptr=0x5555584188c0
-SWIZZLE ANNOUNCED TARGET ID 000002DD ptr=0x555558418ac0
+SWIZZLE ANNOUNCED TARGET ID 0000027A ptr=0x2aaadd83f460
+SWIZZLE ANNOUNCED TARGET ID 0000027D ptr=0x555557742020
+SWIZZLE ANNOUNCED TARGET ID 000002D7 ptr=0x2aaadd83a550
+SWIZZLE ANNOUNCED TARGET ID 000002D9 ptr=0x2aaadd83a750
+SWIZZLE ANNOUNCED TARGET ID 000002DB ptr=0x2aaadd83a950
+SWIZZLE ANNOUNCED TARGET ID 000002DD ptr=0x2aaadd84b2a0
 Loaded 344 isometric tiles consuming 1675 Kb
 Reading Session.Options
 ANDROID LOAD: before Post_Load_Game

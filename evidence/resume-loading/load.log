@@ -1,6 +1,6 @@
 MillisecondTimerClass low = 1000, high = 0
 OpenTS-RISCV experimental 20261130: startup
-[GameDirs] User directory is /.opents-lab/rs-2956d3017c54/shared-user/.
+[GameDirs] User directory is /.opents-lab/rs-2d5e8adce198/shared-user/.
 [GameDirs] Data directory is /.opents-lab/data/.
 [GameDirs] Searching /.opents-lab/data/INI/.
 [GameDirs] Searching /.opents-lab/data/MIX/.
@@ -109,7 +109,7 @@ MessageListClass::Set_Width(848)
 Set_View_Dimensions(exit)
 Checking available disk space
 GetDiskFreeSpaceEx failed with error code 0 - Success
-Session one time init. UniqueID is 672957e5
+Session one time init. UniqueID is c4b857e6
 Reading UI.INI
 UI.INI not found, using the defaults.
 Reading SOUND.INI
@@ -132,7 +132,7 @@ Reading THEME.INI
  Loaded THEME.INI
  Loaded THEME01.INI
 Init random number
-Seed is 00159dda
+Seed is 001b14af
 Init Commands
 Game Init Completed.
 Theme::PlaySong(30) - Repeating
@@ -272,7 +272,7 @@ House Nod deployed object E3
 House Nod deployed object CYBORG
 Finished unit generation. Random number is 50015
 MessageListClass::Init(Width: 848)
-PortMaster mission load: 5507 ms (G_CANYON.MAP)
+PortMaster mission load: 7774 ms (G_CANYON.MAP)
 Theme::QueueSong(-2)
 SoundVolume = 0.700000
 VoiceVolume = 1.000000
@@ -326,12 +326,13 @@ BATTLEFS.INI available: 1
 Battle default BATTLE.INI available=1 loaded=1 sections=2
 Battle expansion BATTLEFS.INI available=1 loaded=1 sections=2
 Campaign count after initialization: 4
-Scenario Load: ElapsedTimer = 1040
+Scenario Load: ElapsedTimer = 979
 Preparing Mixfiles for Side 00.
      Releasing SIDEC01.MIX
      Releasing SIDENC01.MIX
      Initializing E01SC01.MIX
 [MIX] registered E01SC01.MIX count=2 size=6208 data=19629688
+Audio: 1 commands dropped
      Initializing SIDEC01.MIX
 [MIX] registered SIDEC01.MIX count=24 size=998096 data=380
      Initializing SIDENC01.MIX
@@ -361,12 +362,12 @@ Init theater TEMPERATE
 [MIX] registered E01VOX01.MIX count=196 size=6311296 data=19644688
  E01VOX01.MIX     Initializing SPEECH01.MIX
 [MIX] registered SPEECH01.MIX count=209 size=6025632 data=2604
-SWIZZLE ANNOUNCED TARGET ID 0000027A ptr=0x555556b83830
-SWIZZLE ANNOUNCED TARGET ID 0000027D ptr=0x5555576e6d00
-SWIZZLE ANNOUNCED TARGET ID 000002D7 ptr=0x5555583ffa40
-SWIZZLE ANNOUNCED TARGET ID 000002D9 ptr=0x5555583ffc40
-SWIZZLE ANNOUNCED TARGET ID 000002DB ptr=0x555559d8a800
-SWIZZLE ANNOUNCED TARGET ID 000002DD ptr=0x555558bbdbc0
+SWIZZLE ANNOUNCED TARGET ID 0000027A ptr=0x555559e279f0
+SWIZZLE ANNOUNCED TARGET ID 0000027D ptr=0x555557734bc0
+SWIZZLE ANNOUNCED TARGET ID 000002D7 ptr=0x555558c0c120
+SWIZZLE ANNOUNCED TARGET ID 000002D9 ptr=0x555558465aa0
+SWIZZLE ANNOUNCED TARGET ID 000002DB ptr=0x555558465ca0
+SWIZZLE ANNOUNCED TARGET ID 000002DD ptr=0x555557741800
 Loaded 344 isometric tiles consuming 1675 Kb
 Reading Session.Options
 ANDROID LOAD: before Post_Load_Game
@@ -397,17 +398,16 @@ LAB_MOVIE_RESTORED frame=35 in a fresh process
 VQAClass::Advance_Frame() - Ready
 LAB_SIDEBAR_AUDIO non-silent decoded PCM submitted
 LAB_MOVIE_IMAGE_PASS restored picture is populated
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 Demand loading image for CAARMR_A
-Sidebar movie GDI01_SB.VQA: frame=60/116 audio_flags=132 time=446
+Sidebar movie GDI01_SB.VQA: frame=60/116 audio_flags=132 time=428
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-Sidebar movie GDI01_SB.VQA: frame=90/116 audio_flags=132 time=613
-Movie audio: repeat_blocks=0 underruns=2859
-Sidebar movie GDI01_SB.VQA stopped: result=-2 frame=116/116 elapsed=5.590 seconds
+Sidebar movie GDI01_SB.VQA: frame=90/116 audio_flags=132 time=634
+Movie audio: repeat_blocks=0 underruns=3515
+Sidebar movie GDI01_SB.VQA stopped: result=-2 frame=116/116 elapsed=6.400 seconds
 Radar: Movie done.
 Radar: DEACTIVING
 LAB_MOVIE_RESUME_PASS saved=35 reached=116; radar restored
-Game loop finished. Average FPS = 10
+Game loop finished. Average FPS = 9
 Theme::Stop(1)
 Theme::PlaySong(30) - Repeating
 MessageListClass::Init(Width: 632)

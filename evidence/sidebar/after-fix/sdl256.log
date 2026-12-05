@@ -1,6 +1,6 @@
 MillisecondTimerClass low = 1000, high = 0
 OpenTS-RISCV experimental 20261130: startup
-[GameDirs] User directory is /.opents-lab/sb-2956d3017c54/after-fix-sdl256/user/.
+[GameDirs] User directory is /.opents-lab/sb-2d5e8adce198/after-fix-sdl256/user/.
 [GameDirs] Data directory is /.opents-lab/data/.
 [GameDirs] Searching /.opents-lab/data/INI/.
 [GameDirs] Searching /.opents-lab/data/MIX/.
@@ -109,7 +109,7 @@ MessageListClass::Set_Width(848)
 Set_View_Dimensions(exit)
 Checking available disk space
 GetDiskFreeSpaceEx failed with error code 0 - Success
-Session one time init. UniqueID is 24fbd7e2
+Session one time init. UniqueID is 882e17e4
 Reading UI.INI
 UI.INI not found, using the defaults.
 Reading SOUND.INI
@@ -132,7 +132,7 @@ Reading THEME.INI
  Loaded THEME.INI
  Loaded THEME01.INI
 Init random number
-Seed is 00089513
+Seed is 001221e3
 Init Commands
 Game Init Completed.
 Theme::PlaySong(30) - Repeating
@@ -272,7 +272,7 @@ House Nod deployed object E3
 House Nod deployed object CYBORG
 Finished unit generation. Random number is 50015
 MessageListClass::Init(Width: 848)
-PortMaster mission load: 5285 ms (G_CANYON.MAP)
+PortMaster mission load: 6463 ms (G_CANYON.MAP)
 Theme::QueueSong(-2)
 SoundVolume = 0.700000
 VoiceVolume = 1.000000
@@ -322,58 +322,50 @@ LAB_SIDEBAR simulate a 2-second late game frame while audio keeps running
 SMOKE progress: 30 frames
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 Sidebar movie GDI01_SB.VQA: frame=30/116 audio_flags=132 time=215
-Sidebar movie GDI01_SB.VQA: frame=60/116 audio_flags=132 time=438
+Sidebar movie GDI01_SB.VQA: frame=60/116 audio_flags=132 time=419
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-Sidebar movie GDI01_SB.VQA: frame=90/116 audio_flags=132 time=623
+Sidebar movie GDI01_SB.VQA: frame=90/116 audio_flags=132 time=643
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-Movie audio: repeat_blocks=0 underruns=7324
-Sidebar movie GDI01_SB.VQA stopped: result=-2 frame=116/116 elapsed=8.580 seconds
+Movie audio: repeat_blocks=0 underruns=8476
+Sidebar movie GDI01_SB.VQA stopped: result=-2 frame=116/116 elapsed=8.030 seconds
 Radar: Movie done.
 Radar: DEACTIVING
 LAB_SIDEBAR completed first clip: frame=116 pixel_changes=116
 VQA GDI01_SB.VQA: opened 140x110, 116 frames at 15 fps with audio.
 LAB_SIDEBAR queued actual mission clip 2
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 SMOKE progress: 60 frames
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 VQAClass::Advance_Frame() - Ready
 LAB_SIDEBAR_AUDIO non-silent decoded PCM submitted
 Sidebar movie GDI01_SB.VQA: frame=0/116 audio_flags=132 time=0
 LAB_SIDEBAR simulate a 2-second late game frame while audio keeps running
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-Sidebar movie GDI01_SB.VQA: frame=30/116 audio_flags=132 time=250
-Sidebar movie GDI01_SB.VQA: frame=60/116 audio_flags=132 time=419
-Sidebar movie GDI01_SB.VQA: frame=90/116 audio_flags=132 time=624
-Movie audio: repeat_blocks=0 underruns=7212
-Sidebar movie GDI01_SB.VQA stopped: result=-2 frame=116/116 elapsed=8.650 seconds
+Sidebar movie GDI01_SB.VQA: frame=30/116 audio_flags=132 time=215
+Sidebar movie GDI01_SB.VQA: frame=60/116 audio_flags=132 time=436
+Sidebar movie GDI01_SB.VQA: frame=90/116 audio_flags=132 time=641
+SMOKE progress: 90 frames
+Movie audio: repeat_blocks=0 underruns=8652
+Sidebar movie GDI01_SB.VQA stopped: result=-2 frame=116/116 elapsed=8.660 seconds
 Radar: Movie done.
 Radar: DEACTIVING
 LAB_SIDEBAR completed second clip: frame=116 pixel_changes=116
 LAB_SIDEBAR_PASS two actual clips completed; queue empty; radar movie state cleared
 LAB_SIDEBAR_RESTORED_CAPTURE after subsequent normal renders
-SMOKE progress: 90 frames
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
@@ -384,6 +376,14 @@ SMOKE progress: 90 frames
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 SMOKE progress: 120 frames
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
+[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 SMOKE progress: 150 frames
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
@@ -400,19 +400,7 @@ SMOKE progress: 150 frames
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 SMOKE progress: 180 frames
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 SMOKE progress: 210 frames
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
-[RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
@@ -434,7 +422,7 @@ SMOKE progress: 210 frames
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 SMOKE progress: 240 frames
 SMOKE: presented 240 frames; quit queued=1
-Game loop finished. Average FPS = 14
+Game loop finished. Average FPS = 13
 Theme::Stop(1)
 Theme::PlaySong(30) - Repeating
 MessageListClass::Init(Width: 632)

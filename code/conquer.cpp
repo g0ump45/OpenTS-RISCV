@@ -71,6 +71,9 @@
 #endif
 
 #include "conquer.h"
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+#include "android_options.h"
+#endif
 
 #include "_keyboar.h"
 #include "_map.h"
@@ -233,8 +236,21 @@ void Ingame_Menu_Dialog(void)
 					break;
 				#endif
 
+				#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+				case SDLG_CHAT:
+					Android_Match_Chat_Menu();
+					SpecialDialog = SDLG_NONE;
+					if (!GameActive) return;
+					break;
+#endif
 				case SDLG_OPTIONS:
 					Game_Options_Dialog();
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+					if (!GameActive) {
+						SpecialDialog = SDLG_NONE;
+						return;
+					}
+#endif
 					if (SpecialDialog != SDLG_OPTIONS) {
 						break;
 					}

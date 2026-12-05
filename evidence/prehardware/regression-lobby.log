@@ -1,0 +1,3 @@
+PASS: eight-player roster, full lobby, map capacity, all-ready and delayed launch acknowledgment
+PASS: direct IPv4 join, invalid addresses, long-uptime initial join, timeout without broadcasts
+PASS: lobby, content mismatch, readiness, launch request/commit/ack loss recovery, frozen setup, timeout, ordering, malformed packets, bind failure

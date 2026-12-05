@@ -1,0 +1,1 @@
+{'profile': 'sdl256', 'status': 'FAIL', 'exit': 124, 'missing': ['Game loop finished', 'SMOKE: presented 240 frames; quit queued=1'], 'seconds': 360.09, 'log': 'sdl256.log'}

@@ -1,0 +1,65 @@
+{
+  "Game_sha256": "2d5e8adce19864efca5661c680eb6890c5a946c337103dfd8d3d687abf85e455",
+  "helper_sha256": {
+    "opents-platform.py": "ef5da9b1e848ac6abe9f298a31fb5bad108f2ad4eccebf3e7aed526b21cc106d",
+    "opents_setup.py": "fb0e53aa628ff33ce6f553759cb23928b7982a8ed053722eabb0e2db99c77a4b",
+    "setup-manifests.json": "a729248ebea55a6181f33afb515ae9bfb100e7e2fdd410abb10fc3b62ea1b047"
+  },
+  "results": [
+    {
+      "name": "host-platform-tests",
+      "status": "PASS",
+      "required": true,
+      "exit": 0,
+      "missing": [],
+      "seconds": 0.49,
+      "log": "host-platform-tests.log"
+    },
+    {
+      "name": "target-platform-tests",
+      "status": "PASS",
+      "required": true,
+      "exit": 0,
+      "missing": [],
+      "seconds": 2.63,
+      "log": "target-platform-tests.log"
+    },
+    {
+      "name": "native-platform-rpc",
+      "status": "PASS",
+      "required": true,
+      "exit": 0,
+      "missing": [],
+      "seconds": 3.04,
+      "log": "native-platform-rpc.log"
+    },
+    {
+      "name": "secure-live-relay",
+      "status": "PASS",
+      "required": false,
+      "exit": 0,
+      "missing": [],
+      "seconds": 6.77,
+      "log": "secure-live-relay.log"
+    },
+    {
+      "name": "touch-engine",
+      "status": "PASS",
+      "required": true,
+      "exit": 0,
+      "missing": [],
+      "seconds": 18.71,
+      "log": "touch-engine.log"
+    },
+    {
+      "name": "rendered-parity-menus",
+      "status": "PASS",
+      "required": true,
+      "exit": 0,
+      "missing": [],
+      "seconds": 31.45,
+      "log": "rendered-parity-menus.log"
+    }
+  ],
+  "scope": "Exact Batocera v44 userspace, QEMU sifive-u54, lab softpipe graphics, dummy audio. Synthetic private import/update files; rendered menu choices are scripted. Live relay uses two self-owned unlisted peers and creates no public profiles. Physical devices and full multiplayer matches remain hardware tests."
+}

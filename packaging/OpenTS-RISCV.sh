@@ -26,6 +26,17 @@ if [[ ${OPENTS_DIAGNOSTICS_ONLY:-0} == 1 ]]; then
     [[ ! -r /proc/asound/cards ]] || cat /proc/asound/cards
     echo 'Diagnostics complete; engine not started.'; exit 0
 fi
+export OPENTS_USER_DIR="$save_dir"
+export OPENTS_DATA_DIR="$game_dir/data"
+if [[ -f "$game_dir/support/opents-platform.py" ]]; then
+    if command -v python3 >/dev/null; then
+        python3 "$game_dir/support/opents-platform.py" --apply-update "$port_dir" || {
+            echo 'Setup/update is incomplete. Existing game files were kept; inspect this log.'; exit 5;
+        }
+    else
+        echo 'Python 3 unavailable: online/setup features cannot run.'
+    fi
+fi
 [[ -f "$game_dir/Game" ]] || { echo 'RISC-V Game binary missing; expected opents-riscv/Game beside this launcher.'; exit 3; }
 if [[ ! -x "$game_dir/Game" ]]; then
     echo 'Restoring executable permission on bundled Game.'

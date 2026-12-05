@@ -1,0 +1,7 @@
+MillisecondTimerClass low = 1000, high = 0
+OpenTS-RISCV experimental 20261130: startup
+[GameDirs] User directory is /.opents-lab/pt-2d5e8adce198/work/user/.
+[GameDirs] Data directory is /.opents-lab/data/.
+LAB_PLATFORM_HELPER_PASS actual RISC-V engine/Python RPC, language persistence and saved-profile listing
+LAB_RELAY_PASS secure relay joined two self-owned peers and carried both lobby/game channels; no public room listing or profiles created
+MessageListClass::Init(Width: 632)

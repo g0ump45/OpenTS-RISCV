@@ -1,6 +1,6 @@
 MillisecondTimerClass low = 1000, high = 0
 OpenTS-RISCV experimental 20261130: startup
-[GameDirs] User directory is /.opents-lab/rs-2956d3017c54/shared-user/.
+[GameDirs] User directory is /.opents-lab/rs-2d5e8adce198/shared-user/.
 [GameDirs] Data directory is /.opents-lab/data/.
 [GameDirs] Searching /.opents-lab/data/INI/.
 [GameDirs] Searching /.opents-lab/data/MIX/.
@@ -109,7 +109,7 @@ MessageListClass::Set_Width(848)
 Set_View_Dimensions(exit)
 Checking available disk space
 GetDiskFreeSpaceEx failed with error code 0 - Success
-Session one time init. UniqueID is 9e0657e5
+Session one time init. UniqueID is 057f17e7
 Reading UI.INI
 UI.INI not found, using the defaults.
 Reading SOUND.INI
@@ -132,7 +132,7 @@ Reading THEME.INI
  Loaded THEME.INI
  Loaded THEME01.INI
 Init random number
-Seed is 0016794c
+Seed is 001c177c
 Init Commands
 Game Init Completed.
 Theme::PlaySong(30) - Repeating
@@ -276,7 +276,7 @@ House Nod deployed object E1
 Finished unit generation. Random number is 8576
 MessageListClass::Init(Width: 848)
 LAB_LOADING background=LOAD400B.PCX text=(628,256) line=7 canvas=1024x576
-PortMaster mission load: 8079 ms (G_CANYON.MAP)
+PortMaster mission load: 8776 ms (G_CANYON.MAP)
 Theme::QueueSong(-2)
 SoundVolume = 0.700000
 VoiceVolume = 1.000000
@@ -311,7 +311,7 @@ Theme::PlaySong(1) - Playing
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 [RADAR-SURFACE-FILLED] count=15120 bounds=(0,0)-(139,107) surface=140x108
 SMOKE: presented 20 frames; quit queued=1
-Game loop finished. Average FPS = 9
+Game loop finished. Average FPS = 8
 Theme::Stop(1)
 Theme::PlaySong(30) - Repeating
 MessageListClass::Init(Width: 632)

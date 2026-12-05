@@ -22,6 +22,11 @@
 #include "video.h"
 #include "gamedirs.h"
 #include "sidebar.h"
+#include "android_controls.h"
+#include "android_shortcuts.h"
+#include "portmaster_touch.h"
+#include "android_options.h"
+#include "special.hh"
 
 #include <SDL.h>
 
@@ -33,6 +38,8 @@ bool LeftHeld = false;
 bool RightHeld = false;
 bool QuitRequested = false;
 bool KeysHeld[256]{};
+bool CapsLock=false;
+bool ChatPressed=false;
 int ControlButtons[PM_CONTROL_COUNT] = {SDL_CONTROLLER_BUTTON_A, SDL_CONTROLLER_BUTTON_B,
 	SDL_CONTROLLER_BUTTON_BACK, SDL_CONTROLLER_BUTTON_START, SDL_CONTROLLER_BUTTON_X,
 	SDL_CONTROLLER_BUTTON_Y, SDL_CONTROLLER_BUTTON_LEFTSHOULDER, SDL_CONTROLLER_BUTTON_RIGHTSHOULDER, -1};
@@ -80,6 +87,15 @@ unsigned short Virtual_Key(SDL_Keycode key)
 	if (key >= SDLK_0 && key <= SDLK_9) return '0' + key - SDLK_0;
 	if (key >= SDLK_F1 && key <= SDLK_F12) return VK_F1 + key - SDLK_F1;
 	switch (key) {
+		case SDLK_MINUS:return 0xbd;case SDLK_EQUALS:return 0xbb;
+        case SDLK_LEFTBRACKET:return 0xdb;case SDLK_RIGHTBRACKET:return 0xdd;
+        case SDLK_BACKSLASH:return 0xdc;case SDLK_SEMICOLON:return 0xba;
+        case SDLK_QUOTE:return 0xde;case SDLK_COMMA:return 0xbc;case SDLK_PERIOD:return 0xbe;
+        case SDLK_SLASH:return 0xbf;case SDLK_BACKQUOTE:return 0xc0;
+        case SDLK_KP_0:return 0x60;case SDLK_KP_1:return 0x61;case SDLK_KP_2:return 0x62;
+        case SDLK_KP_3:return 0x63;case SDLK_KP_4:return 0x64;case SDLK_KP_5:return 0x65;
+        case SDLK_KP_6:return 0x66;case SDLK_KP_7:return 0x67;case SDLK_KP_8:return 0x68;case SDLK_KP_9:return 0x69;
+        case SDLK_KP_PLUS:return 0x6b;case SDLK_KP_MINUS:return 0x6d;case SDLK_KP_MULTIPLY:return 0x6a;case SDLK_KP_DIVIDE:return 0x6f;case SDLK_KP_PERIOD:return 0x6e;
 		case SDLK_ESCAPE: return VK_ESCAPE;
 		case SDLK_SPACE: return VK_SPACE;
 		case SDLK_BACKSPACE: return VK_BACK;
@@ -112,6 +128,7 @@ void Update_Keyboard(SDL_KeyboardEvent const & event)
 	bool const pressed = event.type == SDL_KEYDOWN;
 	KeysHeld[key] = pressed;
 	auto const mods = event.keysym.mod;
+    CapsLock=(mods&KMOD_CAPS)!=0;
 	if (mods & KMOD_SHIFT) key |= WWKEY_SHIFT_BIT;
 	if (mods & KMOD_CTRL) key |= WWKEY_CTRL_BIT;
 	if (mods & KMOD_ALT) key |= WWKEY_ALT_BIT;
@@ -121,6 +138,7 @@ void Update_Keyboard(SDL_KeyboardEvent const & event)
 
 void Set_Pointer_From_Frame(int x, int y)
 {
+    PortMaster_Use_Mouse_Pointer();
 	if (!Keyboard) return;
 	auto const & scale = Video_Get_Scale_Info();
 	if (scale.GameWidth <= 0 || scale.GameHeight <= 0) return;
@@ -142,7 +160,17 @@ bool Set_Pointer_From_Window(float x, float y)
 
 void SendClick(unsigned short key, bool pressed, bool &held)
 {
-	if (pressed == held || !Keyboard) {
+    if(Keyboard && key==KN_LMOUSE && !AndroidMenuActive.load()) {
+        auto p=PortMaster_Pointer_To_Frame(Keyboard->Get_Mouse_Position());int chatX;
+        bool over=Android_Match_Chat_Button(chatX)&&p.Y>=0&&p.Y<16&&p.X>=chatX&&p.X<chatX+64;
+        if(pressed&&over){ChatPressed=true;return;}
+        if(!pressed&&ChatPressed){ChatPressed=false;if(over)SpecialDialog=SDLG_CHAT;return;}
+    }
+	if(Keyboard && key==KN_LMOUSE && !AndroidMenuActive.load()) {
+        auto p=PortMaster_Pointer_To_Frame(Keyboard->Get_Mouse_Position());
+        if(touch_shortcuts::panel.touch(pressed?touch_shortcuts::Phase::Down:touch_shortcuts::Phase::Up,p.X,p.Y,SDL_GetTicks64()*1000000))return;
+    }
+    if (pressed == held || !Keyboard) {
 		return;
 	}
 
@@ -158,6 +186,7 @@ void SendClick(unsigned short key, bool pressed, bool &held)
 
 void ReleaseClicks()
 {
+    ChatPressed=false;
 	SendClick(KN_LMOUSE, false, LeftHeld);
 	SendClick(KN_RMOUSE, false, RightHeld);
 }
@@ -338,11 +367,12 @@ bool PortMaster_Battlefield_Input_Active()
 bool PortMaster_Key_Down(unsigned short key)
 {
 	switch (key) {
-		case KN_LMOUSE: return LeftHeld;
+		case KN_LMOUSE: return LeftHeld || PortMaster_Touch_Left_Down();
 		case KN_RMOUSE: return RightHeld;
 		default: return key < 256 && KeysHeld[key];
 	}
 }
+bool PortMaster_Caps_Lock(){return CapsLock;}
 
 void PortMaster_Open_Input()
 {
@@ -379,6 +409,7 @@ bool PortMaster_Quit_Requested()
 
 void PortMaster_Poll_Input()
 {
+    PortMaster_Service_Touch();
 	static bool group_menu_open = false;
 	bool open_groups = false;
 	SDL_Event event;
@@ -413,13 +444,21 @@ void PortMaster_Poll_Input()
 		case SDL_KEYUP:
 			Update_Keyboard(event.key);
 			break;
-		case SDL_MOUSEMOTION:
-			if (event.motion.which != SDL_TOUCH_MOUSEID || ActiveFinger < 0)
+		case SDL_MOUSEWHEEL:
+            if(ScenarioActive && !AndroidMenuActive.load() && PortMaster_Presentation_Is_Game()) {
+                auto point=Keyboard->Get_Mouse_Position();int wheel=event.wheel.y;
+                if(event.wheel.direction==SDL_MOUSEWHEEL_FLIPPED)wheel=-wheel;
+                if(SidebarRect.Is_Point_Within(point))Map.Scroll(wheel>0,point.X>=SidebarRect.X+SidebarRect.Width/2?1:0);
+                else if(TacticalRect.Is_Point_Within(point)&&wheel)PortMaster_Adjust_Zoom(wheel>0?1:-1);
+            }
+            break;
+        case SDL_MOUSEMOTION:
+			if (event.motion.which != SDL_TOUCH_MOUSEID)
 				Set_Pointer_From_Window(event.motion.x, event.motion.y);
 			break;
 		case SDL_MOUSEBUTTONDOWN:
 		case SDL_MOUSEBUTTONUP:
-			if (event.button.which != SDL_TOUCH_MOUSEID || ActiveFinger < 0) {
+			if (event.button.which != SDL_TOUCH_MOUSEID) {
 				bool const pressed = event.type == SDL_MOUSEBUTTONDOWN;
 				bool const inside = Set_Pointer_From_Window(event.button.x, event.button.y);
 				if (inside || !pressed) {
@@ -428,46 +467,17 @@ void PortMaster_Poll_Input()
 				}
 			}
 			break;
-		case SDL_FINGERDOWN:
-			if (ActiveFinger < 0) {
-				SDL_Window *window = SDL_GetKeyboardFocus();
-				if (!window) window = SDL_GetMouseFocus();
-				int window_width = 0, window_height = 0;
-				if (window) SDL_GetWindowSize(window, &window_width, &window_height);
-				if (window && window_width > 0 && window_height > 0 &&
-					Set_Pointer_From_Window(event.tfinger.x * window_width, event.tfinger.y * window_height)) {
-					ActiveFinger = event.tfinger.fingerId;
-					SendClick(KN_LMOUSE, true, LeftHeld);
-				}
-			}
-			break;
-		case SDL_FINGERMOTION:
-			if (ActiveFinger == event.tfinger.fingerId) {
-				SDL_Window *window = SDL_GetKeyboardFocus();
-				if (!window) window = SDL_GetMouseFocus();
-				int window_width = 0, window_height = 0;
-				if (window) SDL_GetWindowSize(window, &window_width, &window_height);
-				if (window && window_width > 0 && window_height > 0)
-					Set_Pointer_From_Window(event.tfinger.x * window_width, event.tfinger.y * window_height);
-			}
-			break;
-		case SDL_FINGERUP:
-			if (ActiveFinger == event.tfinger.fingerId) {
-				SDL_Window *window = SDL_GetKeyboardFocus();
-				if (!window) window = SDL_GetMouseFocus();
-				int window_width = 0, window_height = 0;
-				if (window) SDL_GetWindowSize(window, &window_width, &window_height);
-				if (window && window_width > 0 && window_height > 0)
-					Set_Pointer_From_Window(event.tfinger.x * window_width, event.tfinger.y * window_height);
-				SendClick(KN_LMOUSE, false, LeftHeld);
-				ActiveFinger = -1;
-			}
-			break;
+        case SDL_FINGERDOWN:
+        case SDL_FINGERMOTION:
+        case SDL_FINGERUP:
+            PortMaster_Handle_Touch(event.tfinger,event.type);
+            break;
 		case SDL_WINDOWEVENT:
 			if (event.window.event == SDL_WINDOWEVENT_SIZE_CHANGED || event.window.event == SDL_WINDOWEVENT_RESIZED ||
 				event.window.event == SDL_WINDOWEVENT_EXPOSED || event.window.event == SDL_WINDOWEVENT_RESTORED)
 				Video_On_Resize(0, 0);
 			if (event.window.event == SDL_WINDOWEVENT_FOCUS_LOST) {
+                PortMaster_Cancel_Touch();
 				ReleaseClicks();
 				ActiveFinger = -1;
 				std::fill_n(KeysHeld, 256, false);

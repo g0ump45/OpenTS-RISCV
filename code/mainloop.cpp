@@ -36,6 +36,13 @@
 #include "dsurface.h"
 #include "fog.h"
 #include "globals.h"
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+#include "android_lan_game.h"
+#include "android_shortcuts.h"
+#include "android_controls.h"
+#include "init.h"
+#include "movies.h"
+#endif
 #include "goptions.h"
 #include "ipxmgr.h"
 #include "language/language.h"
@@ -192,6 +199,8 @@ bool Main_Loop(void)
 #if defined(OPENTS_PORTMASTER) && defined(OPENTS_PREHARDWARE_TESTS)
 	extern void Lab_Sidebar_Tick();
 	Lab_Sidebar_Tick();
+    extern void Lab_Touch_Tick();Lab_Touch_Tick();
+    extern void PortMaster_Lab_Parity_UI();PortMaster_Lab_Parity_UI();
 #endif
 	KeyNumType	input;					// Player input.
 	int x;
@@ -336,6 +345,13 @@ bool Main_Loop(void)
 
 	Call_Back();
 
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	Android_LAN_Record_Start();
+	if (PlayerWins && PlayerLoses) Android_LAN_Record_Result("draw", "completed");
+	else if (PlayerWins) Android_LAN_Record_Result("win", "completed");
+	else if (PlayerLoses) Android_LAN_Record_Result("loss", "completed");
+	else if (PlayerAborts) Android_LAN_Record_Result("unresolved", "aborted");
+#endif
 	bool done = false;
 	if (PlayerWins || PlayerLoses || PlayerRestarts || PlayerAborts) {
 		Unlock_Scenario_Input();
