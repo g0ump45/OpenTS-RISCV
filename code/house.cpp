@@ -129,6 +129,7 @@
  * - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - */
 
 #include "always.h"
+#include "android_lan_game.h"
 
 #include "house.h"
 
@@ -1227,6 +1228,9 @@ FactoryClass *HouseClass::Factory_Producing_This(ObjectTypeClass const * object)
  *=============================================================================================*/
 void HouseClass::AI(void)
 {
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	if (Android_LAN_Is_Commander_Seat(HeapID)) return;
+#endif
 	//assert(Houses.ID(this) == ID);
 
 	if (RecalcPower) {
@@ -1259,7 +1263,7 @@ void HouseClass::AI(void)
 	/*
 	**	Check to see if the house wins.
 	*/
-	if (IsToWin && BorrowedTime == 0 && (Session.Type != GAME_NORMAL || Blockage <= 0)) {
+	if (IsToWin && BorrowedTime == 0 && (!Session.Uses_Campaign_Rules() || Blockage <= 0)) {
 		CDTimerClass<SystemTimerClass> _timer = TIMER_SECOND * 2;
 		while (Is_Speaking() && _timer) {
 			Call_Back();
@@ -1494,7 +1498,8 @@ void HouseClass::AI(void)
 	**	may not properly set IScan etc for each house; you have to go
 	**	through each object's AI before it will be properly set.
 	*/
-	if (Session.Type != GAME_NORMAL && !IsDefeated && Frame > 0 && !Class->IsMultiplayPassive) {
+	bool const campaignRules = Session.Uses_Campaign_Rules();
+	if (!campaignRules && !IsDefeated && Frame > 0 && !Class->IsMultiplayPassive) {
 		bool defeated = false;
 		if (Session.Options.ShortGame) {
 			if (!CurBuildings && Count_Owned(UQuantity, Rule->BaseUnit) == 0) {
@@ -1603,7 +1608,7 @@ void HouseClass::AI(void)
 //	}
 
 	if (!Is_Human_Player() && !Class->IsMultiplayPassive) {
-		if (ProductionMode == EVERYTHING || Session.Type == GAME_NORMAL) {
+		if (ProductionMode == EVERYTHING || campaignRules) {
 			AI_Building();
 			AI_Unit();
 			AI_Infantry();
@@ -1806,7 +1811,7 @@ void HouseClass::Harvested(int tiberium, TiberiumType slot)
 {
 	PointTotal += tiberium * 5;
 
-	if (Session.Type != GAME_NORMAL && !IsHuman) {
+	if (!Session.Uses_Campaign_Rules() && !IsHuman) {
 		Credits += tiberium * Tiberiums[slot]->CreditValue;
 	} else {
 		int oldcap = Capacity;
@@ -2359,6 +2364,16 @@ void HouseClass::Adjust_Threat(int region, int threat)
 }
 
 
+static bool Show_Production(HouseClass const * house, RTTIType type, FactoryClass * factory)
+{
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	return Android_LAN_Production_Visible(house, type, factory);
+#else
+	return house == PlayerPtr;
+#endif
+}
+
+
 /***********************************************************************************************
  * HouseClass::Begin_Production -- Starts production of the specified object type.             *
  *                                                                                             *
@@ -2451,7 +2466,7 @@ ProdFailType HouseClass::Begin_Production(RTTIType type, int id, bool resume)
 			**	Link this factory to the sidebar so that proper graphic feedback
 			**	can take place.
 			*/
-			if (PlayerPtr == this) {
+			if (Show_Production(this, type, fptr)) {
 				Map.Factory_Link(fptr, type, id);
 			}
 		}
@@ -2511,7 +2526,7 @@ ProdFailType HouseClass::Suspend_Production(RTTIType type)
 	/*
 	**	Tell the sidebar that it needs to be redrawn because of this.
 	*/
-	if (PlayerPtr == this) {
+	if (Show_Production(this, type, fptr)) {
 		Map.SidebarClass::IsToRedraw = true;
 		Map.IsToBlitSidebar = true;
 		Map.Flag_To_Redraw();
@@ -2576,7 +2591,7 @@ ProdFailType HouseClass::Abandon_Production(RTTIType type, int id)
 	/*
 	**	Tell the sidebar that it needs to be redrawn because of this.
 	*/
-	if (PlayerPtr == this) {
+	if (Show_Production(this, type, fptr)) {
 		Map.Abandon_Production(type, fptr);
 
 		if (type == RTTI_BUILDINGTYPE || type == RTTI_BUILDING) {
@@ -2698,6 +2713,7 @@ bool HouseClass::Place_Object(RTTIType type, Cell const & cell)
 	bool placed = false;
 	TechnoClass * tech = 0;
 	FactoryClass * factory = Fetch_Factory(type);
+	bool const showProduction = Show_Production(this, type, factory);
 
 	/*
 	**	Only if there is a factory active for this type, can it be "placed".
@@ -2794,10 +2810,7 @@ bool HouseClass::Place_Object(RTTIType type, Cell const & cell)
 						Abandon_Production(type, -1);
 						placed = true;
 
-						if (PlayerPtr == this) {
-#ifdef OPENTS_PORTMASTER
-							DebugString("PortMaster: place step 8: reveal, sound, clear cursor.\n");
-#endif
+						if (showProduction) {
 							if (tech->IsActive && !tech->IsDiscoveredByPlayer) {
 								tech->Revealed(this);
 							}
@@ -2812,7 +2825,7 @@ bool HouseClass::Place_Object(RTTIType type, Cell const & cell)
 #endif
 					} else {
 						placed = false;
-						if (this == PlayerPtr) {
+						if (showProduction) {
 							Speak(VOX_DEPLOY);
 						}
 					}
@@ -3463,10 +3476,10 @@ void HouseClass::MPlayer_Defeated(void)
 
 		if (PlayerPtr->IsDefeated) {
 			DebugString("MPlayer_Defeated() - Flag_To_Lose\n");
-			Flag_To_Lose(false);
+			PlayerPtr->Flag_To_Lose(false);
 		} else {
 			DebugString("MPlayer_Defeated() - Flag_To_Win\n");
-			Flag_To_Win(false);
+			PlayerPtr->Flag_To_Win(false);
 		}
 	}
 }
@@ -4068,8 +4081,9 @@ int HouseClass::Expert_AI(void)
 	**	enemy that is closest is picked. However, don't pick an enemy if the
 	**	base has not been established yet.
 	*/
+	bool const campaignRules = Session.Uses_Campaign_Rules();
 	if (PickEnemyTimer == 0) {
-		if (Enemy == HOUSE_NONE && Session.Type != GAME_NORMAL && !Class->IsMultiplayPassive) {
+		if (Enemy == HOUSE_NONE && !campaignRules && !Class->IsMultiplayPassive) {
 			Coord center = Center;
 			if (center != COORD_NONE) {
 				int close = INT_MAX;
@@ -4122,7 +4136,7 @@ int HouseClass::Expert_AI(void)
 		}
 	}
 
-	if (Session.Type != GAME_NORMAL || IQ >= Rule->IQSuperWeapons) {
+	if (!campaignRules || IQ >= Rule->IQSuperWeapons) {
 		AI_Super_Weapons();
 	}
 
@@ -4631,6 +4645,15 @@ int HouseClass::AI_Building(void)
 }
 
 
+static bool Fill_Earliest_Team(DiffType difficulty)
+{
+	auto const & probabilities = Rule->FillEarliestTeamProbability;
+	int const index = static_cast<int>(difficulty);
+	int const chance = index >= 0 && index < probabilities.Count() ? probabilities[index] : 0;
+	return Random_Double(0, 0x7FFFFFFE) < chance / 100.0;
+}
+
+
 /***********************************************************************************************
  * HouseClass::AI_Unit -- Determines what unit to build next.                                  *
  *                                                                                             *
@@ -4652,7 +4675,7 @@ int HouseClass::AI_Unit(void)
 	int harv = Count_Owned(AUQuantity, Rule->HarvesterUnit);
 	int ref = Count_Owned(ABQuantity, Rule->BuildRefinery);
 	int mult;
-	if (Session.Type == GAME_NORMAL || Difficulty == DIFF_HARD) {
+	if (Session.Uses_Campaign_Rules() || Difficulty == DIFF_HARD) {
 		mult = 1;
 	} else {
 		mult = 2;
@@ -4740,7 +4763,7 @@ int HouseClass::AI_Unit(void)
 		}
 	}
 
-	if (Random_Double(0, 0x7FFFFFFE) < Rule->FillEarliestTeamProbability[Difficulty] / 100.0) {
+	if (Fill_Earliest_Team(Difficulty)) {
 		BuildUnit = lasttype;
 	} else {
 		/*
@@ -4844,7 +4867,7 @@ int HouseClass::AI_Infantry(void)
 		}
 	}
 
-	if (Random_Double(0, 0x7FFFFFFE) < Rule->FillEarliestTeamProbability[Difficulty] / 100.0) {
+	if (Fill_Earliest_Team(Difficulty)) {
 		BuildInfantry = lasttype;
 	} else {
 		/*
@@ -4947,7 +4970,7 @@ int HouseClass::AI_Aircraft(void)
 		}
 	}
 
-	if (Random_Double(0, 0x7FFFFFFE) < Rule->FillEarliestTeamProbability[Difficulty] / (100.0)) {
+	if (Fill_Earliest_Team(Difficulty)) {
 		BuildAircraft = lasttype;
 	} else {
 		/*
@@ -5417,6 +5440,9 @@ AbstractClass * HouseClass::Find_Juicy_Target(Coord const & coord) const
 FactoryClass * HouseClass::Fetch_Factory(RTTIType rtti) const
 {
 	FactoryClass * factory;
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	if (Android_LAN_Use_Production_Line(this, rtti, factory)) return factory;
+#endif
 
 	switch (rtti) {
 		case RTTI_INFANTRY:
@@ -5468,6 +5494,9 @@ FactoryClass * HouseClass::Fetch_Factory(RTTIType rtti) const
 void HouseClass::Set_Factory(RTTIType rtti, FactoryClass * factory)
 {
 	assert(rtti != RTTI_NONE);
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	if (Android_LAN_Set_Production_Queue(this, rtti, factory)) return;
+#endif
 
 	switch (rtti) {
 		case RTTI_UNIT:
@@ -5542,10 +5571,17 @@ void HouseClass::Read_All(CCINIClass const & ini)
 	}
 
 	for (index = HOUSE_FIRST; index < Houses.Count(); index++) {
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+		if (Android_LAN_Is_Commander_Seat(index)) continue;
+#endif
 		p = Houses[index];
 		p->Read_INI(ini);
-		if (Session.Type == GAME_NORMAL) {
-			if (p->Is_Human_Player()) {
+		if (Session.Uses_Campaign_Rules()) {
+			bool isHuman = p->Is_Human_Player();
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+			if (Android_LAN_Co_Commanders()) isHuman = p->Class->House == Scen->PlayerHouse;
+#endif
+			if (isHuman) {
 				p->Assign_Handicap(Scen->Difficulty);
 			} else {
 				p->Assign_Handicap(Scen->CDifficulty);
@@ -6364,6 +6400,9 @@ HouseClass * House_From_HousesType(HousesType house)
 	}
 
 	for (int index = 0; index < Houses.Count(); index++) {
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+		if (Android_LAN_Is_Commander_Seat(index)) continue;
+#endif
 		HouseClass * housep = Houses[index];
 		if (housep->Class->House == house) {
 			return(housep);
@@ -8216,58 +8255,54 @@ void HouseClass::Activate_Threat_Node(void)
 /// <param name="rtti">Which of the house's factories to bring up to date.</param>
 void HouseClass::Update_Factories(RTTIType rtti)
 {
-	FactoryClass * factory = NULL;
-
-	switch (rtti) {
-		case RTTI_BUILDINGTYPE:
-			factory = BuildingFactory;
-			break;
-
-		case RTTI_UNITTYPE:
-			factory = UnitFactory;
-			break;
-
-		case RTTI_INFANTRYTYPE:
-			factory = InfantryFactory;
-			break;
-
-		case RTTI_AIRCRAFTTYPE:
-			factory = AircraftFactory;
-			break;
-	}
-
-	if (factory != NULL) {
-		for (int i = factory->QueuedObjects.Count() - 1; i >= 0; i--) {
-			TechnoTypeClass const * ttype = factory->QueuedObjects[i];
-			if (ttype->Who_Can_Build_Me(true, false, true, this) == NULL) {
-				factory->QueuedObjects.Delete_Index(i);
+	if (rtti != RTTI_BUILDINGTYPE && rtti != RTTI_UNITTYPE && rtti != RTTI_INFANTRYTYPE && rtti != RTTI_AIRCRAFTTYPE) return;
+	auto update = [&](FactoryClass * factory) {
+		if (factory != NULL) {
+			for (int i = factory->QueuedObjects.Count() - 1; i >= 0; i--) {
+				TechnoTypeClass const * ttype = factory->QueuedObjects[i];
+				if (ttype->Who_Can_Build_Me(true, false, true, this) == NULL) {
+					factory->QueuedObjects.Delete_Index(i);
+				}
 			}
-		}
-		if (factory->Object != NULL) {
-			if (factory->Object->TClass->Who_Can_Build_Me(true, false, true, this) == NULL) {
-				factory->Abandon();
-				factory->Resume_Queue();
-			} else {
-				if (factory->Object->TClass->Who_Can_Build_Me(true, true, true, this) == NULL) {
-					factory->Suspend(false);
-					if (PlayerPtr == this) {
-						Map.SidebarClass::IsToRedraw = true;
-						Map.IsToBlitSidebar = true;
-						Map.Flag_To_Redraw();
-						Map.Column[0].Flag_To_Redraw();
-						Map.Column[1].Flag_To_Redraw();
-					}
+			if (factory->Object != NULL) {
+				if (factory->Object->TClass->Who_Can_Build_Me(true, false, true, this) == NULL) {
+					factory->Abandon();
+					factory->Resume_Queue();
 				} else {
-					if (factory->IsSuspended && !factory->IsOnHold) {
-						factory->Start(false);
+					if (factory->Object->TClass->Who_Can_Build_Me(true, true, true, this) == NULL) {
+						factory->Suspend(false);
+						if (Show_Production(this, rtti, factory)) {
+							Map.SidebarClass::IsToRedraw = true;
+							Map.IsToBlitSidebar = true;
+							Map.Flag_To_Redraw();
+							Map.Column[0].Flag_To_Redraw();
+							Map.Column[1].Flag_To_Redraw();
+						}
+					} else {
+						if (factory->IsSuspended && !factory->IsOnHold) {
+							factory->Start(false);
+						}
 					}
 				}
 			}
+			if (factory->Object == NULL && factory->QueuedObjects.Count() == 0) {
+				Set_Factory(rtti, nullptr);
+				delete factory;
+			}
 		}
-		if (factory->Object == NULL && factory->QueuedObjects.Count() == 0) {
-			delete factory;
+	};
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	if (Android_LAN_Co_Commanders() && this == PlayerPtr) {
+		for (int sender : {-2, 0, 1, 2, 3}) {
+			AndroidProductionScope scope(sender);
+			FactoryClass * factory = nullptr;
+			if (sender == -2) update(Fetch_Factory(rtti));
+			else if (Android_LAN_Use_Production_Line(this, rtti, factory) && Android_LAN_Production_Owner(factory) == sender) update(factory);
 		}
+		return;
 	}
+#endif
+	update(Fetch_Factory(rtti));
 }
 
 
@@ -8407,7 +8442,7 @@ bool HouseClass::Can_Create_Team(TeamTypeClass const * teamtype)
 /// <param name="type">The RTTI type of the object production has just dealt with.</param>
 void HouseClass::Update_Production_Mode(RTTIType type)
 {
-	if (Is_Human_Player() || Session.Type == GAME_NORMAL) return;
+	if (Is_Human_Player() || Session.Uses_Campaign_Rules()) return;
 
 	switch (ProductionMode) {
 		case BUILDINGS:
@@ -9087,6 +9122,11 @@ bool HouseClass::Is_Build_Limited(TechnoTypeClass const * type) const
 		if (factory != NULL) {
 			queued = factory->Total(type);
 		}
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+		if (Android_LAN_Co_Commanders() && this == PlayerPtr) {
+			queued = Android_LAN_Queued_Production(*this, *type);
+		}
+#endif
 
 		switch ((RTTIType)type->RTTI) {
 		case RTTI_UNITTYPE:

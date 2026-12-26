@@ -83,7 +83,11 @@
  *   DisplayClass::Write_INI -- Write the map data to the INI file specified.                  *
  * - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - */
 
+#include "german_display.h"
 #include "always.h"
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+#include "route_toolbar.h"
+#endif
 
 #include "display.h"
 
@@ -99,6 +103,7 @@
 #include "_rules.h"
 #include "_surface.h"
 #include "_tactica.h"
+#include "android_lan_game.h"
 #include "_tooltip.h"
 #include "_zbuffer.h"
 #include "airctype.h"
@@ -701,7 +706,7 @@ Cell DisplayClass::Set_Cursor_Pos(Cell const & xpos)
 	**	Follow the mouse position if no cell number is provided.
 	*/
 	if (pos == CELL_NONE) {
-		Point2D tl = TacticalRect.TopLeft;
+		Point2D tl = TacticalRect.Top_Left();
 		if (TacticalRect.Is_Point_Within(MouseCursor->Get_Mouse_Point())) {
 			Point2D mouse = MouseCursor->Get_Mouse_Point();
 			Cell click = Map.Click_Cell_Calc(mouse);
@@ -954,23 +959,14 @@ void DisplayClass::Submit(ObjectClass const * object)
  *=============================================================================================*/
 void DisplayClass::Remove(ObjectClass const * object)
 {
-	assert(object != 0);
-	assert(object->IsActive);
+	assert(object != nullptr);
+	if (!object || object->Layer == LAYER_NONE) return;
 
-	if (object) {
-		if (object->Layer != LAYER_NONE) {
-			if (Layer[object->Layer].Delete((ObjectClass *)object)) {
-				((ObjectClass *)object)->Layer = LAYER_NONE;
-			}
-
-			if (object->Layer != LAYER_NONE) {
-				for (int l = LAYER_FIRST; l < LAYER_COUNT; l++) {
-					while (Layer[l].Delete((ObjectClass *)object)) { } // delete all instances
-				}
-				((ObjectClass *)object)->Layer = LAYER_NONE;
-			}
-		}
+	// Purge every occurrence before the object can be destroyed.
+	for (int layer = LAYER_FIRST; layer < LAYER_COUNT; ++layer) {
+		while (Layer[layer].Delete(const_cast<ObjectClass *>(object))) {}
 	}
+	const_cast<ObjectClass *>(object)->Layer = LAYER_NONE;
 }
 
 
@@ -2293,6 +2289,12 @@ void Bandbox_Selection_Callback(ObjectClass *object);
  *=============================================================================================*/
 void DisplayClass::Mouse_Left_Release(Coord const & coord, Cell const & cell, ObjectClass * object, ActionType action, bool wsmall)
 {
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+    if(Android_LAN_Co_Commanders() && TacticalMap){
+        auto p=TacticalMap->Coord_To_Pixel_Absolute(coord);
+        if(Android_Commander_Mark(p.X,p.Y))return;
+    }
+#endif
 	if (object != NULL && ScenarioActive && GameActive && !Debug_Map && object->Visual_Character() == VISUAL_HIDDEN) {
 		object = NULL;
 	}
@@ -2741,7 +2743,13 @@ void DisplayClass::Sell_Mode_Control(int control)
 /// started?</param>
 void DisplayClass::Waypoint_Mode_Control(int control, bool edit_selected_path)
 {
-	bool mode = IsWaypointMode;
+	#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+    if(control!=0&&route_ui::hidden){
+        route_ui::hidden=false;
+        Map.Flag_To_Redraw(GS_REDRAW_ALL);
+    }
+#endif
+    bool mode = IsWaypointMode;
 	switch (control) {
 		case 0:
 			mode = false;
@@ -3784,7 +3792,7 @@ char const * DisplayClass::Help_Text(int id)
 	ObjectClass * object;
 	bool fog, shadow;
 
-	Map.Resolve_Point(Get_Mouse_Point() - TacticalRect.TopLeft, cell, coord, object, fog, shadow);
+	Map.Resolve_Point(Get_Mouse_Point() - TacticalRect.Top_Left(), cell, coord, object, fog, shadow);
 
 	/*
 	**	Give a generic help message when over shadow terrain.
@@ -3819,7 +3827,7 @@ char const * DisplayClass::Help_Text(int id)
 		**	Fetch the name of the object. If it is an enemy object, then
 		**	the exact identity is glossed over with a generic text.
 		*/
-		text = object->Full_Name();
+		text = German_Display(object->Full_Name());
 
 		if (techno != NULL) {
 			if (object->RTTI != RTTI_BUILDING || !((BuildingClass *)object)->IsNominal) {
@@ -3983,7 +3991,11 @@ void DisplayClass::Active_Click(ObjectClass * object, Cell cell, ActionType acti
 	}
 
 	cell = Map.Clip_To_Map(cell);
-	WaypointClass * waypoint = PlayerPtr->Waypoint_At(cell);
+	WaypointClass * waypoint =
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+        route_ui::hidden ? nullptr :
+#endif
+        PlayerPtr->Waypoint_At(cell);
 	if (waypoint != NULL) {
 		PlayerPtr->Fetch_Waypoint_Data(waypoint, waypoint_path, waypoint_id);
 	}
@@ -4190,8 +4202,11 @@ void DisplayClass::Active_Click(ObjectClass * object, Cell cell, ActionType acti
 /// original action is returned unchanged.</returns>
 ActionType DisplayClass::Action_To_Waypoint_Action(ActionType action, Cell const & cell)
 {
-	if (PlayerPtr->Waypoint_At(cell) != NULL) {
-		switch (action) {
+	#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+    if(route_ui::hidden)return action;
+#endif
+    if (PlayerPtr->Waypoint_At(cell) != NULL) {
+        switch (action) {
 			case ACTION_MOVE:
 			case ACTION_NOMOVE:
 				return(ACTION_FOLLOW_WAYPOINT);

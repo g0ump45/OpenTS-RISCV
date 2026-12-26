@@ -36,6 +36,13 @@
 #include "dsurface.h"
 #include "fog.h"
 #include "globals.h"
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+#include "android_lan_game.h"
+#include "android_shortcuts.h"
+#include "android_controls.h"
+#include "init.h"
+#include "movies.h"
+#endif
 #include "goptions.h"
 #include "ipxmgr.h"
 #include "language/language.h"
@@ -187,11 +194,15 @@ bool InMainLoop = false;
  * HISTORY:                                                                                    *
  *   10/01/1994 JLB : Created.                                                                 *
  *=============================================================================================*/
+#include "tactical_process.inc"
+
 bool Main_Loop(void)
 {
 #if defined(OPENTS_PORTMASTER) && defined(OPENTS_PREHARDWARE_TESTS)
 	extern void Lab_Sidebar_Tick();
 	Lab_Sidebar_Tick();
+    extern void Lab_Touch_Tick();Lab_Touch_Tick();
+    extern void PortMaster_Lab_Parity_UI();PortMaster_Lab_Parity_UI();
 #endif
 	KeyNumType	input;					// Player input.
 	int x;
@@ -221,6 +232,16 @@ bool Main_Loop(void)
 		}
 	}
 	#endif
+
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	if (Android_LAN_Active()) {
+		Android_LAN_Service();
+		if (Android_LAN_Wait_For_Commander() == AndroidCommanderReturn::Ended) {
+			InMainLoop = false;
+			return true;
+		}
+	}
+#endif
 
 	/*
 	**	Sync-bug trapping code
@@ -283,6 +304,7 @@ bool Main_Loop(void)
 	if (!Session.Play) {
 		if (SpecialDialog == SDLG_NONE && GameInFocus) {
 			Map.Input(input, x, y);
+			touch_shortcuts::Process_Tactical_Controls();
 			if (input) {
 				Keyboard_Process(input);
 			}
@@ -336,6 +358,13 @@ bool Main_Loop(void)
 
 	Call_Back();
 
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	Android_LAN_Record_Start();
+	if (PlayerWins && PlayerLoses) Android_LAN_Record_Result("draw", "completed");
+	else if (PlayerWins) Android_LAN_Record_Result("win", "completed");
+	else if (PlayerLoses) Android_LAN_Record_Result("loss", "completed");
+	else if (PlayerAborts) Android_LAN_Record_Result("unresolved", "aborted");
+#endif
 	bool done = false;
 	if (PlayerWins || PlayerLoses || PlayerRestarts || PlayerAborts) {
 		Unlock_Scenario_Input();
@@ -424,6 +453,9 @@ bool Main_Loop(void)
 		Sync_Delay();
 		Process_Deferred_Deletion();
 		SaveManager.Service();
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+        Android_Commander_Write_Pending();
+#endif
 	}
 
 	BEnd(BENCH_GAME_FRAME);

@@ -58,6 +58,15 @@ unsigned char EventClass::EventLength[EventClass::LAST_EVENT] = {
 	size_of(EventClass, Data.General),               // REMOVEPLAYER
 	size_of(EventClass, Data.General),               // LATENCYFUDGE
 	size_of(EventClass, Data.NetworkReport),         // NETWORK_REPORT
+	size_of(EventClass, Data.Target),                // COMMANDER_SELECT
+	size_of(EventClass, Data.Target),                // COMMANDER_DESELECT
+    size_of(EventClass, Data.Target), // COMMANDER_PASS_0
+    size_of(EventClass, Data.Target), // COMMANDER_PASS_1
+    size_of(EventClass, Data.Target), // COMMANDER_PASS_2
+    size_of(EventClass, Data.Target), // COMMANDER_PASS_3
+    size_of(EventClass, Data.General), // COMMANDER_PING
+    size_of(EventClass, Data.General), // COMMANDER_LINE
+    size_of(EventClass, Data.General), // COMMANDER_DUTY
 };
 
 char const * EventClass::EventNames[EventClass::LAST_EVENT] = {
@@ -98,4 +107,13 @@ char const * EventClass::EventNames[EventClass::LAST_EVENT] = {
 	"REMOVEPLAYER",
 	"LATENCYFUDGE",
 	"NETWORK_REPORT",
+	"COMMANDER_SELECT",
+	"COMMANDER_DESELECT",
+    "COMMANDER_PASS_0",
+    "COMMANDER_PASS_1",
+    "COMMANDER_PASS_2",
+    "COMMANDER_PASS_3",
+    "COMMANDER_PING",
+    "COMMANDER_LINE",
+    "COMMANDER_DUTY",
 };

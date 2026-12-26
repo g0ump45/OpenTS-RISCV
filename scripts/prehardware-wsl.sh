@@ -23,7 +23,7 @@ python3 "$root/scripts/batocera-lab.py" prepare --lab "$lab"
 python3 "$root/scripts/prepare-software-graphics.py" --lab "$lab" --sysroot /opt/opents-riscv-20261130/sysroot
 bash "$root/scripts/build-prehardware.sh"
 status=0
-python3 "$root/scripts/run-prehardware.py" --lab "$lab" --build /opt/opents-riscv-20261130/source/build-riscv64 --data "$data" || status=$?
+python3 "$root/scripts/run-prehardware.py" --lab "$lab" --build /opt/opents-riscv-parity-20261205/source/build-riscv64 --data "$data" || status=$?
 latest=$(cat "$lab/latest-report.txt")
 [[ -n "$latest" && -f "$latest" ]] || { echo 'This run did not produce a complete report; previous reports are not used.'; exit 1; }
 cp -a "$(dirname -- "$latest")/." "$preview/"
@@ -32,7 +32,7 @@ cp "$preview/report.json" "$root/evidence/prehardware/report.json"
 for logfile in "$preview/"*.log; do cp "$logfile" "$root/evidence/prehardware/"; done
 if [[ $status == 0 ]]; then
     mkdir -p "$root/build-riscv64/bin"
-    cp -a /opt/opents-riscv-20261130/source/build-riscv64/bin/Game "$root/build-riscv64/bin/"
+    cp -a /opt/opents-riscv-parity-20261205/source/build-riscv64/bin/Game "$root/build-riscv64/bin/"
     riscv64-linux-gnu-readelf -h -A -d --version-info "$root/build-riscv64/bin/Game" > "$root/evidence/Game-elf.txt"
     python3 "$root/scripts/write-build-info.py"
 fi

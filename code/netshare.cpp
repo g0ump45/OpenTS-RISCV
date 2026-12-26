@@ -1653,7 +1653,7 @@ int CreateRandomMap(void)
 		char * digest = CalcRandomMapDigest();
 		MultiMission * scenario = new MultiMission(RANDOM_MAP_FILE_NAME, RandomMapGen.SeedData.MapDescription, digest);
 		Session.Scenarios.Add(scenario);
-		delete digest;
+		delete[] digest;
 	} else {
 		Session.Scenarios[index]->Set_Description(RandomMapGen.SeedData.MapDescription);
 	}

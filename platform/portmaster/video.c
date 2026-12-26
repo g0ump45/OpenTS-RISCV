@@ -140,6 +140,39 @@ int PortMaster_PresentFrame(PortMasterVideo *video, const void *pixels, int pitc
     return PortMaster_PresentFrameWithCursor(video, pixels, pitch, NULL, 0, NULL);
 }
 
+
+/* Tactical controls are composed after battlefield zoom, before the cursor. */
+static int Present_Tactical_UI(PortMasterVideo *video, SDL_Rect source) {
+    if (!video->ui_pixels || video->ui_count<=0) return 0;
+    if (video->ui_pitch<video->width*2 || source.w<=0 || source.h<=0) return -1;
+#ifdef OPENTS_PS4
+    SDL_Surface *output=SDL_GetWindowSurface(video->window);
+    SDL_Surface *ui=SDL_CreateRGBSurfaceWithFormatFrom((void*)video->ui_pixels,video->width,video->height,16,video->ui_pitch,SDL_PIXELFORMAT_RGB565);
+    if(!output||!ui){if(ui)SDL_FreeSurface(ui);return -1;}
+#else
+    if(!video->ui_texture)video->ui_texture=SDL_CreateTexture(video->renderer,SDL_PIXELFORMAT_RGB565,SDL_TEXTUREACCESS_STREAMING,video->width,video->height);
+    if(!video->ui_texture)return -1;
+#endif
+    int result=0;
+    for(int i=0;i<video->ui_count&&i<2;i++){
+        SDL_Rect rect=video->ui_rects[i];
+        if(rect.x<0||rect.y<0||rect.w<=0||rect.h<=0||rect.x+rect.w>video->width||rect.y+rect.h>video->height)continue;
+        SDL_Rect dest={video->destination.x+(rect.x-source.x)*video->destination.w/source.w,
+            video->destination.y+(rect.y-source.y)*video->destination.h/source.h,
+            SDL_max(1,rect.w*video->destination.w/source.w),SDL_max(1,rect.h*video->destination.h/source.h)};
+#ifdef OPENTS_PS4
+        if(SDL_BlitScaled(ui,&rect,output,&dest)){result=-1;break;}
+#else
+        const void* pixels=(const unsigned char*)video->ui_pixels+rect.y*video->ui_pitch+rect.x*2;
+        if(SDL_UpdateTexture(video->ui_texture,&rect,pixels,video->ui_pitch)||SDL_RenderCopy(video->renderer,video->ui_texture,&rect,&dest)){result=-1;break;}
+#endif
+    }
+#ifdef OPENTS_PS4
+    SDL_FreeSurface(ui);
+#endif
+    return result;
+}
+
 int PortMaster_PresentFrameWithCursor(PortMasterVideo *video, const void *pixels, int pitch,
     const void *cursor_rgba, int cursor_pitch, const SDL_Rect *cursor_rect)
 {
@@ -150,6 +183,7 @@ int PortMaster_PresentFrameWithCursor(PortMasterVideo *video, const void *pixels
     }
     if (cursor_rgba && (!video->cursor_texture || video->cursor_texture_width != cursor_rect->w ||
         video->cursor_texture_height != cursor_rect->h)) {
+        // Cursor dimensions do not affect the full-size UI texture. Keep it alive.
         if (video->cursor_texture) SDL_DestroyTexture(video->cursor_texture);
         video->cursor_texture = SDL_CreateTexture(video->renderer, SDL_PIXELFORMAT_RGBA32,
             SDL_TEXTUREACCESS_STREAMING, cursor_rect->w, cursor_rect->h);
@@ -186,6 +220,7 @@ int PortMaster_PresentFrameWithCursor(PortMasterVideo *video, const void *pixels
         SDL_RenderCopy(video->renderer, video->texture, &video->zoom_source, &video->zoom_destination) != 0) {
         return -1;
     }
+    if (Present_Tactical_UI(video, source)) return -1;
     if (cursor_rgba) {
         SDL_Rect cursor_destination = {
             video->destination.x + (cursor_rect->x - source.x) * video->destination.w / source.w,
@@ -202,6 +237,7 @@ int PortMaster_PresentFrameWithCursor(PortMasterVideo *video, const void *pixels
 
 void PortMaster_CloseVideo(PortMasterVideo *video)
 {
+    if (video->ui_texture) SDL_DestroyTexture(video->ui_texture);
     if (video->cursor_texture) SDL_DestroyTexture(video->cursor_texture);
     if (video->presentation_texture) SDL_DestroyTexture(video->presentation_texture);
     if (video->texture) SDL_DestroyTexture(video->texture);

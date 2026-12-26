@@ -38,6 +38,7 @@ if(OPENTS_PORTMASTER)
     list(FILTER OPENTS_SRC EXCLUDE REGEX "\\.rc$")
     list(APPEND OPENTS_SRC
         "${CMAKE_CURRENT_SOURCE_DIR}/android_language.cpp"
+        "${CMAKE_CURRENT_SOURCE_DIR}/android_controls.cpp"
         "${CMAKE_CURRENT_SOURCE_DIR}/android_options.cpp"
         "${CMAKE_CURRENT_SOURCE_DIR}/android_lan.cpp"
         "${CMAKE_CURRENT_SOURCE_DIR}/android_lan_game.cpp"
@@ -59,6 +60,7 @@ elseif(OPENTS_PORTMASTER)
     if(OPENTS_PREHARDWARE_TESTS)
         target_compile_definitions(OpenTS PRIVATE OPENTS_PREHARDWARE_TESTS)
         target_sources(OpenTS PRIVATE "${PROJECT_SOURCE_DIR}/tests/prehardware/sidebar-engine.cpp")
+        target_sources(OpenTS PRIVATE "${PROJECT_SOURCE_DIR}/tests/prehardware/touch-engine.cpp")
     endif()
 else()
     add_executable(OpenTS WIN32 ${OPENTS_SRC})
@@ -105,4 +107,9 @@ elseif(OPENTS_PORTMASTER)
     target_link_libraries(OpenTS PRIVATE VQALib opents_handheld_video miniaudio lzo Threads::Threads ${CMAKE_DL_LIBS} m)
 else()
     target_link_libraries(OpenTS PRIVATE VQALib bgfx bx bimg miniaudio lzo EGL GLESv2 log android m)
+endif()
+
+# Keep simulation rounding identical across NDK, AArch64 Linux and RV64GC.
+if(CMAKE_CXX_COMPILER_ID MATCHES "Clang|GNU")
+  target_compile_options(OpenTS PRIVATE -ffp-contract=off -fno-fast-math -fwrapv -fno-strict-aliasing)
 endif()

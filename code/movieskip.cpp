@@ -121,7 +121,7 @@ namespace MovieSkip
 		}
 
 
-		void Send_Status(void)
+		void Send_Status(bool acknowledge = false)
 		{
 			int const local = Local_Player();
 			GlobalPacketType packet;
@@ -134,7 +134,7 @@ namespace MovieSkip
 			packet.MovieSkip.Vote = local >= 0 && State.Votes[local] ? 1 : 0;
 
 			for (int index = 1; index < Session.Players.Count(); index++) {
-				Ipx.Send_Global_Message(&packet, sizeof(packet), 0, &Session.Players[index]->Address);
+				Ipx.Send_Global_Message(&packet, sizeof(packet), acknowledge, &Session.Players[index]->Address);
 			}
 			State.StatusTimer = STATUS_INTERVAL;
 		}
@@ -148,7 +148,7 @@ namespace MovieSkip
 			}
 			State.Votes[local] = true;
 			DebugString("Movie skip: this machine votes to skip movie %08x/%u.\n", State.Movie, State.Instance);
-			Send_Status();
+			Send_Status(true);
 		}
 
 
@@ -178,18 +178,26 @@ namespace MovieSkip
 	}	// namespace
 
 
+	void Begin_Match(void)
+	{
+		State = VoteState();
+		MoviesStarted = 0;
+		LastIgnoredMovie = LastIgnoredInstance = 0;
+	}
+
 	Playback::Playback(char const * name)
 	{
 		State = VoteState();
 #ifdef __ANDROID__
 		Reset_Android_Hold();
+		// A touch that started in gameplay or a previous movie cannot skip this one.
+		AndroidHoldTriggered = Keyboard && Keyboard->AndroidLeftMouseDown.load();
 		AndroidHoldEnabled = true;
 #endif
 		if (!Is_Network_Game()) {
 			return;
 		}
 
-		MoviesStarted++;
 		if (LocalScopeDepth > 0) {
 			DebugString("Movie skip: movie \"%s\" ends on ESC alone.\n", name != NULL ? name : "");
 			return;
@@ -197,7 +205,7 @@ namespace MovieSkip
 
 		State.IsActive = true;
 		State.Movie = Movie_Digest(name);
-		State.Instance = MoviesStarted;
+		State.Instance = ++MoviesStarted;
 		DebugString("Movie skip: movie %08x/%u \"%s\" waits for every player.\n", State.Movie, State.Instance, name != NULL ? name : "");
 	}
 

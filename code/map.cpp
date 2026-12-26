@@ -3145,7 +3145,8 @@ bool MapClass::Is_Same_Cell_Zone(Cell const & from, Cell const & to, MZoneType m
 		return(true);
 	}
 
-	return(Get_Cell_Zone(from, mzone, from_bridge) == Get_Cell_Zone(to, mzone, to_bridge));
+	int const fromZone = Get_Cell_Zone(from, mzone, from_bridge);
+	return fromZone >= 0 && fromZone == Get_Cell_Zone(to, mzone, to_bridge);
 }
 
 
@@ -3161,6 +3162,8 @@ bool MapClass::Is_Same_Cell_Zone(Cell const & from, Cell const & to, MZoneType m
 /// crossing recorded returns -1.</returns>
 int MapClass::Get_Cell_Zone(Cell const & cell, MZoneType mzone, bool bridge)
 {
+	if (mzone < MZONE_FIRST || mzone >= MZONE_COUNT || !Zones[mzone] || !CellZones) return -1;
+	if (cell.X < 0 || cell.Y < 0 || !In_Radar(cell)) return -1;
 	Cell const * p;
 	if (bridge && Map[cell].IsUnderBridge) {
 		int index = Zone_Connection_Index(cell, 1, 0);
@@ -3186,7 +3189,10 @@ int MapClass::Get_Cell_Zone(Cell const & cell, MZoneType mzone, bool bridge)
 	} else {
 		p = &cell;
 	}
-	return(Zones[mzone][Get_Cell_Zone_ID(*p)]);
+	int const index = Get_Cell_Zone_Index(*p);
+	if (index < 0 || index >= CellZoneCount) return -1;
+	int const zone = CellZones[index].ZoneID;
+	return zone >= 0 && zone < ZoneCount ? Zones[mzone][zone] : -1;
 }
 
 
@@ -9044,7 +9050,7 @@ bool MapClass::Damage_Low_Bridge_EW(Cell const & cell)
 			break;
 		}
 
-		draw_rect = Union(draw_rect, Union(cellptr1->Overlay_Render_Rect(), cellptr1->Overlay_Shadow_Render_Rect())) - TacticalRect.TopLeft;
+		draw_rect = Union(draw_rect, Union(cellptr1->Overlay_Render_Rect(), cellptr1->Overlay_Shadow_Render_Rect())) - TacticalRect.Top_Left();
 		TacticalMap->Register_Dirty_Area(draw_rect);
 
 		cellptr1->Recalc_Attributes(-1);
@@ -9120,7 +9126,7 @@ bool MapClass::Damage_Low_Bridge_NS(Cell const & cell)
 			break;
 		}
 
-		draw_rect = Union(draw_rect, Union(cellptr1->Overlay_Render_Rect(), cellptr1->Overlay_Shadow_Render_Rect())) - TacticalRect.TopLeft;
+		draw_rect = Union(draw_rect, Union(cellptr1->Overlay_Render_Rect(), cellptr1->Overlay_Shadow_Render_Rect())) - TacticalRect.Top_Left();
 		TacticalMap->Register_Dirty_Area(draw_rect);
 
 		cellptr1->Recalc_Attributes(-1);
@@ -9256,7 +9262,7 @@ void MapClass::Damage_Low_Bridge_Piece_EW(Cell const & cell)
 
 		cellptr3->Overlay = cellptr2->Overlay = cellptr1->Overlay = newoverlay;
 
-		draw_rect = Union(draw_rect, Union(cellptr1->Overlay_Render_Rect(), cellptr1->Overlay_Shadow_Render_Rect())) - TacticalRect.TopLeft;
+		draw_rect = Union(draw_rect, Union(cellptr1->Overlay_Render_Rect(), cellptr1->Overlay_Shadow_Render_Rect())) - TacticalRect.Top_Left();
 		TacticalMap->Register_Dirty_Area(draw_rect, false);
 
 		if (newoverlay == OVERLAY_LOWBRIDGE_27) {
@@ -9335,7 +9341,7 @@ void MapClass::Damage_Low_Bridge_Piece_NS(Cell const & cell)
 
 		cellptr3->Overlay = cellptr2->Overlay = cellptr1->Overlay = newoverlay;
 
-		draw_rect = Union(draw_rect, Union(cellptr1->Overlay_Render_Rect(), cellptr1->Overlay_Shadow_Render_Rect())) - TacticalRect.TopLeft;
+		draw_rect = Union(draw_rect, Union(cellptr1->Overlay_Render_Rect(), cellptr1->Overlay_Shadow_Render_Rect())) - TacticalRect.Top_Left();
 		TacticalMap->Register_Dirty_Area(draw_rect, false);
 
 		if (newoverlay == OVERLAY_LOWBRIDGE_28) {
@@ -9447,7 +9453,7 @@ void MapClass::Repair_Low_Bridge_EW(Cell const & cell)
 			cellptr2->Overlay = newtype;
 			cellptr3->Overlay = newtype;
 
-			draw_rect = Union(draw_rect, Union(cellptr1->Overlay_Render_Rect(), cellptr1->Overlay_Shadow_Render_Rect())) - TacticalRect.TopLeft;
+			draw_rect = Union(draw_rect, Union(cellptr1->Overlay_Render_Rect(), cellptr1->Overlay_Shadow_Render_Rect())) - TacticalRect.Top_Left();
 			TacticalMap->Register_Dirty_Area(draw_rect, false);
 
 			if (otype == OVERLAY_LOWBRIDGE_27) {
@@ -9532,7 +9538,7 @@ void MapClass::Repair_Low_Bridge_NS(Cell const & cell)
 			cellptr2->Overlay = newtype;
 			cellptr3->Overlay = newtype;
 
-			draw_rect = Union(draw_rect, Union(cellptr1->Overlay_Render_Rect(), cellptr1->Overlay_Shadow_Render_Rect())) - TacticalRect.TopLeft;
+			draw_rect = Union(draw_rect, Union(cellptr1->Overlay_Render_Rect(), cellptr1->Overlay_Shadow_Render_Rect())) - TacticalRect.Top_Left();
 			TacticalMap->Register_Dirty_Area(draw_rect, false);
 
 			if (otype == OVERLAY_LOWBRIDGE_28) {

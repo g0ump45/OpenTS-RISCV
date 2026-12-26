@@ -43,6 +43,7 @@
  * - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - */
 
 #include "always.h"
+#include "android_lan_game.h"
 #ifdef __ANDROID__
 #include <android/log.h>
 #endif
@@ -696,15 +697,27 @@ void EventClass::Execute(void)
 	}
 
 	HouseClass * house = Houses[ID];
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	bool const production = Type == PLACE || Type == PRODUCE || Type == SUSPEND || Type == ABANDON;
+	AndroidProductionScope productionScope(production && Android_LAN_Is_Commander_Seat(ID) ? ID : -1);
+#endif
 	if (Session.Type == GAME_IPX || Session.Type == GAME_INTERNET) {
 		bool requires_ownership = false;
 		TechnoClass * subject = Event_Subject(*this, requires_ownership);
+		if (requires_ownership || Type == PRODUCE || Type == PLACE || Type == SUSPEND
+			|| Type == ABANDON || Type == SPECIAL_PLACE || Type == SELLCELL) {
+			house = Houses[Session.Command_House_ID(ID)];
+			if (house == NULL) return;
+		}
 		if (requires_ownership) {
 			if (subject == NULL || !subject->IsActive || subject->Strength <= 0) {
 				return;
 			}
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+			if (!Android_LAN_Selection_Allows(ID, *subject)) return;
+#endif
 			int const owner = subject->House != NULL ? subject->House->HeapID : -1;
-			if (!NetSemantic::Subject_Owner_Is_Valid(ID, owner)) {
+			if (!NetSemantic::Subject_Owner_Is_Valid(house->HeapID, owner)) {
 				Log_Event_Rejection(EventRejectReason::UnauthorizedSubject, Type, ID, owner);
 				return;
 			}
@@ -811,7 +824,7 @@ void EventClass::Execute(void)
 		*/
 		case SELL:
 			techno = Data.Target.Whom.As_Techno();
-			if (techno && techno->IsActive && techno->House->HeapID == ID) {
+			if (techno && techno->IsActive && techno->House == house) {
 				if (techno->RTTI == RTTI_BUILDING || ((techno->RTTI == RTTI_UNIT || techno->RTTI == RTTI_AIRCRAFT) && Map[techno->Center_Coord()].Cell_Building() != NULL)) {
 					techno->Sell_Back(-1);
 				}
@@ -893,7 +906,12 @@ void EventClass::Execute(void)
 				Log_Event_Rejection(EventRejectReason::InvalidProductionSelector, Type, ID, Data.Specific.ID);
 				break;
 			}
-			house->Begin_Production(Data.Specific.Type, Data.Specific.ID);
+			#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+            if(!Android_Commander_Production(ID,Data.Specific.Type,Data.Specific.ID))break;
+            if(house->Begin_Production(Data.Specific.Type,Data.Specific.ID)==PROD_OK)Android_Commander_Order(ID,1);
+#else
+            house->Begin_Production(Data.Specific.Type,Data.Specific.ID);
+#endif
 			break;
 
 		/*
@@ -923,6 +941,9 @@ void EventClass::Execute(void)
 			{
 				BuildingClass * building = Data.Target.Whom.As_Building();
 				if (building && building->IsActive) {
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+					if (Android_LAN_Choose_Production_Primary(ID, *building)) break;
+#endif
 					building->Toggle_Primary();
 				}
 			}
@@ -960,7 +981,10 @@ void EventClass::Execute(void)
 			//		Data.MegaMission.Destination.As_TARGET());
 			//}
 			techno = Data.MegaMission.Whom.As_Techno();
-			if (techno != NULL && techno->IsActive && techno->Strength > 0 && !techno->IsInLimbo) {
+            if (techno != NULL && techno->IsActive && techno->Strength > 0 && !techno->IsInLimbo) {
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+                Android_Commander_Order(ID,0);
+#endif
 
 				/*
 				**	Fetch a pointer to the object of the mission. If there is an error with
@@ -1254,7 +1278,7 @@ void EventClass::Execute(void)
 			// for (i=0;i<Data.Variable.Size;i++) {
 			// 	printf("%d\n", ((char *)Data.Variable.Pointer)[i]);
 			// }
-			if (ID != PlayerPtr->HeapID) {
+			if (ID != Session.Local_Network_Player_ID()) {
 				delete [] Data.Variable.Pointer;
 			}
 			break;
@@ -1392,6 +1416,23 @@ void EventClass::Execute(void)
 					break;
 				}
 			}
+			break;
+
+		case COMMANDER_PASS_0: case COMMANDER_PASS_1: case COMMANDER_PASS_2: case COMMANDER_PASS_3:
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+            Android_Commander_Apply(ID,Type,0,&Data.Target.Whom);
+#endif
+            break;
+        case COMMANDER_PING: case COMMANDER_LINE: case COMMANDER_DUTY:
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+            Android_Commander_Apply(ID,Type,Data.General.Value,nullptr);
+#endif
+            break;
+        case COMMANDER_SELECT:
+		case COMMANDER_DESELECT:
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+			Android_LAN_Apply_Selection(ID, Data.Target.Whom, Type == COMMANDER_SELECT);
+#endif
 			break;
 
 		case NETWORK_REPORT:

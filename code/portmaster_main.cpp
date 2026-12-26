@@ -5,6 +5,10 @@
  ******************************************************************************/
 
 #include "always.h"
+#include "portmaster_services.h"
+#include "android_controls.h"
+extern void Android_Init_Language();
+#include "battlefield_preview.h"
 
 #include "_alpha.h"
 #include "_deploymentconfig.h"
@@ -186,6 +190,12 @@ int main(int argc, char *argv[])
 		fprintf(stderr, "%s\n", Game_Directory_Error());
 		return EXIT_FAILURE;
 	}
+	PortMaster_Init_Services(argv[0]);
+#ifdef OPENTS_PREHARDWARE_TESTS
+    if(std::getenv("OPENTS_LAB_PLATFORM_PROBE"))return PortMaster_Lab_Services();
+#endif
+	Android_Load_Control_Settings();
+	Android_Init_Language();
 	DeploymentConfig.Read_File(Data_Directory().c_str());
 	Init_Search_Folders(DeploymentConfig.SearchPaths.c_str());
 
@@ -212,6 +222,8 @@ int main(int argc, char *argv[])
 
 		RegisterClasses();
 		AudioEngine.Init();
+
+        field2::persist(User_File_Write_Name("FIELD.cfg"),false);
 		int const game_status = Main_Game(argc, argv);
 		AudioEngine.End();
 

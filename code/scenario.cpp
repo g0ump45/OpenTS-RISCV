@@ -58,6 +58,7 @@
  * - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - */
 
 #include "always.h"
+#include "_rand.h"
 
 #ifdef OPENTS_PORTMASTER
 #include "gametime.h"
@@ -66,7 +67,7 @@
 #include "android_lan_game.h"
 #endif
 
-#ifdef __ANDROID__
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
 #include "android_options.h"
 #endif
 
@@ -200,7 +201,7 @@ static void Create_Units(bool official);
 static Cell const Clip_Scatter(Cell const & cell, int maxdist);
 static Cell const Clip_Move(Cell const & cell, FacingType facing, int dist);
 static void Multiplayer_Last_Minute_Fixups(bool official = true);
-static char const * Pick_Load_Background_Name(Point2D & text_pos);
+static char const * Pick_Load_Background_Name(Point2D & text_pos, int missionSide = -1);
 
 
 /***********************************************************************************************
@@ -370,6 +371,10 @@ bool Start_Scenario(char const * name, bool briefing, CampaignType campaign)
 		}
 	}
 
+    // Some callers pass Scen->ScenarioName, which the campaign loader rewrites.
+    std::string const requestedMission(name ? name : "");
+    if (requestedMission.empty()) return false;
+    name = requestedMission.c_str();
 	Scen->Campaign = campaign;
 
 	DebugString("\n----- Starting scnenario: %s -----\n", name);
@@ -380,9 +385,47 @@ bool Start_Scenario(char const * name, bool briefing, CampaignType campaign)
 
 	Theme.Stop();
 
+#if !defined(__ANDROID__) && !defined(OPENTS_PORTMASTER)
 	if ((briefing == true) && (campaign != CAMPAIGN_NONE) && (Scen->Scenario == 1) && (Campaigns[Scen->Campaign]->CDNumber < 2)) {
 		Choose_Side(Campaigns[Scen->Campaign]->CDNumber);
 	}
+
+#endif
+
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	bool const first_base_mission = Android_LAN_First_Campaign_Mission() || (campaign != CAMPAIGN_NONE
+		&& Campaigns[campaign]->RequiredAddon == ADDON_BASE_GAME
+		&& strcmpi(name, Campaigns[campaign]->ScenarioName) == 0);
+    // Read movie names before showing progress. Keep the full loader's fallback for
+    // custom maps, missing metadata and movies registered by the mission itself.
+    auto const * mission = Session.Uses_Campaign_Rules()
+        ? AndroidLanProbe::Campaign_Mission_For_File(name) : nullptr;
+    bool playedIntro = false;
+    bool playedBrief = false;
+    if (briefing && mission && !Session.LoadGame && !Session.Play) {
+        CCFileClass source(name);
+        CCINIClass header;
+        if (source.Is_Available() && header.Load(source, false) && header.Is_Present("Basic")) {
+            source.Close();
+            VQType const intro = header.Get_VQType("Basic", "Intro", VQ_NONE);
+            VQType const brief = header.Get_VQType("Basic", "Brief", VQ_NONE);
+            if (first_base_mission && (intro == VQ_INTRO || (intro == VQ_NONE && brief == VQ_NONE))) {
+                int const side = mission->Nod ? 2 : 1;
+                DebugString("Campaign intro before load: %s, INTR%d.VQA\n",name,side);
+                Choose_Side(side);
+                playedIntro = true;
+            } else if (intro != VQ_NONE) {
+                Play_Movie(intro);
+                playedIntro = true;
+            }
+            if (brief != VQ_NONE) {
+                Play_Movie(brief);
+                playedBrief = true;
+            }
+        }
+    }
+
+#endif
 
 	DebugString("Reading scenario: %s\n", name);
 
@@ -393,8 +436,24 @@ bool Start_Scenario(char const * name, bool briefing, CampaignType campaign)
 	Theme.Stop();
 
 	if (briefing) {
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+		if (!playedIntro) {
+			bool const missing_opening = first_base_mission && Scen->IntroMovie == VQ_NONE && Scen->BriefMovie == VQ_NONE;
+			if (((campaign != CAMPAIGN_NONE || first_base_mission) && Scen->IntroMovie == VQ_INTRO) || missing_opening) {
+				int const faction = Scen->PlayerSide == SIDE_FIRST ? 1 : 2;
+				DebugString("Campaign intro: player side=%d, faction alias=INTR%d.VQA\n", (int)Scen->PlayerSide, faction);
+				Choose_Side(faction);
+			} else {
+				Play_Movie(Scen->IntroMovie);
+			}
+		}
+#else
 		Play_Movie(Scen->IntroMovie);
-		Play_Movie(Scen->BriefMovie);
+#endif
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+        if (!playedBrief)
+#endif
+            Play_Movie(Scen->BriefMovie);
 	}
 
 	/*
@@ -728,14 +787,20 @@ bool Read_Scenario(char const * fname)
 			players = Session.Players.Count();
 		}
 
-#ifdef OPENTS_PORTMASTER
-		Point2D prog_bar_pos(-1, -1);
-		char const * background = Pick_Load_Background_Name(prog_bar_pos);
-#else
-		Point2D prog_bar_pos;
-		char const * background = "LOAD400A.PCX"; // Quest safe
+        Point2D prog_bar_pos(-1,-1);
+        int missionSide = -1;
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+        if (Session.Uses_Campaign_Rules()) {
+            if (auto const * m = AndroidLanProbe::Campaign_Mission_For_File(name))
+                missionSide = m->Nod ? 1 : 0;
+        }
 #endif
-		char const * source = nullptr; // Quest safe
+#ifdef OPENTS_PORTMASTER
+        char const * background = Pick_Load_Background_Name(prog_bar_pos, missionSide);
+#else
+        char const * background = missionSide == 0 ? "LOAD400C.PCX" : "LOAD400A.PCX";
+#endif
+        char const * source = nullptr; // Quest safe
 		DebugString("Loading screen %s%s%s%s\n", background, source != NULL ? " (" : "", source != NULL ? source : "", source != NULL ? ")" : "");
 		Progress.Initialize(100, players);
 
@@ -856,7 +921,7 @@ bool Read_Scenario(char const * fname)
 	Progress.End();
 
 #ifdef OPENTS_PORTMASTER
-	DebugString("PortMaster mission load: %u ms (%s)\n", Get_Game_Time() - load_started, fname);
+	DebugString("PortMaster mission load: %u ms (%s)\n", Get_Game_Time() - load_started, name);
 #endif
 	BEnd(BENCH_SCENARIO);
 
@@ -903,7 +968,11 @@ void Fill_In_Data(void)
 	if (!Debug_Map) {
 		Map.SidebarClass::Activate(1);
 
-		if (Session.Type == GAME_NORMAL) {
+		bool campaignStart = Session.Type == GAME_NORMAL;
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+		campaignStart = campaignStart || (Android_LAN_Co_Commanders() && !Android_Shared_Skirmish());
+#endif
+		if (campaignStart) {
 			bool flag = Environment.Globals[0];
 			Cell view = Scen->Get_Waypoint_Cell(flag ? Scen->AltHome : Scen->Home);
 
@@ -1211,6 +1280,27 @@ void Do_Win(void)
 		Session.GameName[0] = 0;
 	}
 
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	if ((Android_LAN_Co_Commanders() && !Android_Shared_Skirmish())) {
+		if (!Session.Play) {
+			bool continueCampaign;
+			{
+				MovieSkip::LocalScope local;
+				Play_Movie(Scen->WinMovie);
+				continueCampaign = Android_Co_Commander_Debrief(true);
+				if (continueCampaign) {
+					Play_Movie(Scen->PostScoreMovie);
+					Play_Movie(Scen->PreMapSelectMovie);
+				}
+			}
+			if (continueCampaign) Android_LAN_Advance_Campaign();
+		}
+		GameActive = false;
+		Show_Mouse();
+		return;
+	}
+#endif
+
 	/*
 	**	Stop here if this is a multiplayer game.
 	*/
@@ -1383,6 +1473,19 @@ void Do_Lose(void)
 	}
 
 	Stop_Speaking();
+
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	if ((Android_LAN_Co_Commanders() && !Android_Shared_Skirmish())) {
+		if (!Session.Play) {
+			MovieSkip::LocalScope local;
+			Play_Movie(Scen->LoseMovie);
+			Android_Co_Commander_Debrief(false);
+		}
+		GameActive = false;
+		Show_Mouse();
+		return;
+	}
+#endif
 
 	/*
 	**	Stop here if this is a multiplayer game.
@@ -1651,7 +1754,7 @@ SideType Side_For_Player(void)
 /// </summary>
 /// <param name="pos">Filled in with the position the loading text belongs at.</param>
 /// <returns>Returns with the filename of the backdrop picture to display.</returns>
-char const * Pick_Load_Background_Name(Point2D & pos)
+char const * Pick_Load_Background_Name(Point2D & pos, int missionSide)
 {
 	static char _backgrounds[12][13] = {
 		"LOAD400C.PCX",
@@ -1691,7 +1794,9 @@ char const * Pick_Load_Background_Name(Point2D & pos)
 		player = 0;
 	}
 
-	int choice = (player << 1) + Random_Pick(0, 1);
+	if (missionSide >= 0) player = missionSide;
+    // Decorative artwork must never advance the simulation RNG.
+    int choice = (player << 1) + Sim_Random_Pick(0, 1);
 
 	if (VisibleRect.Width == 640) {
 		if (VisibleRect.Height == 480) {
@@ -1834,18 +1939,33 @@ void Multiplayer_Last_Minute_Fixups(bool official)
 ScenarioState Read_Scenario_INI(CCINIClass const & ini, bool is_mapgen)
 {
 	char buffer[32];
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	bool const coCommanders = (Android_LAN_Co_Commanders() && !Android_Shared_Skirmish());
+#else
+	bool const coCommanders = false;
+#endif
+	bool const campaignScenario = Session.Type == GAME_NORMAL || coCommanders;
 
 	ScenarioInit++;
 
 	DebugString("Clearing old scenario\n");
 	Clear_Scenario();
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	// Teardown can consume random numbers from the previous match.
+	// Start building Android network scenarios from the agreed lobby seed.
+	if (Android_LAN_Active() && !Session.LoadGame && !Session.Play) {
+		Scen->RandomNumber = Seed;
+		NonCriticalRandomNumber = Seed;
+		DebugString("Android network scenario seed reset: %08x\n", unsigned(Seed));
+	}
+#endif
 
 	// A generated map has no file to hold.
 	if (is_mapgen) {
 		Scen->SourceFile.Clear();
 	}
 
-	if (Session.Type == GAME_NORMAL) {
+	if (campaignScenario) {
 		Scen->Difficulty = Session.CampaignDifficulty;
 		Scen->CDifficulty = Session.CampaignCDifficulty;
 		Scen->Special.IsFogOfWar = false;
@@ -1866,7 +1986,7 @@ ScenarioState Read_Scenario_INI(CCINIClass const & ini, bool is_mapgen)
 	Scen->InitTime = ini.Get_Int(BASIC, "InitTime", 10000);
 	bool official = ini.Get_Bool(BASIC, "Official", false);
 
-	if (Session.Type == GAME_NORMAL) {
+	if (campaignScenario) {
 		Disable_Addon(ADDON_ANY);
 		Scen->RequiredAddOn = (AddonType)ini.Get_Int(BASIC, "RequiredAddOn", ADDON_BASE_GAME);
 		Set_Required_Addon(Scen->RequiredAddOn);
@@ -1908,7 +2028,7 @@ ScenarioState Read_Scenario_INI(CCINIClass const & ini, bool is_mapgen)
 	// side's archives are mounted, so the roster is rebuilt before the side is chosen.
 	Prepare_Side_Roster();
 
-	if (Session.Type == GAME_NORMAL) {
+	if (campaignScenario) {
 		ini.Get_String(BASIC, "Player", "GDI", buffer, sizeof(buffer));
 		HousesType player = HouseTypeClass::From_Name(buffer);
 		Scen->PlayerHouse = player != HOUSE_NONE ? player : HOUSE_FIRST;
@@ -1943,7 +2063,7 @@ ScenarioState Read_Scenario_INI(CCINIClass const & ini, bool is_mapgen)
 	/*
 	**
 	*/
-	if (Session.Type == GAME_NORMAL) {
+	if (campaignScenario) {
 		Scen->SpeechSide = ini.Get_Side("Basic", "SpeechSide", Scen->SpeechSide);
 	}
 
@@ -1988,8 +2108,14 @@ ScenarioState Read_Scenario_INI(CCINIClass const & ini, bool is_mapgen)
 	**	Read in the specific information for each of the house types.  This creates
 	**	the houses of different types.
 	*/
-	if (Session.Type == GAME_NORMAL) {
+	if (campaignScenario) {
 		DebugString("Reading in scenario house types\n");
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+		if (coCommanders && !Android_LAN_Prepare_Commander_Seats()) {
+			DebugString("Could not reserve network seats for Co-Commander\n");
+			return ScenarioState::NotRead;
+		}
+#endif
 		HouseClass::Read_All(ini);
 	}
 	Session.Update_Progress(50);
@@ -2006,9 +2132,16 @@ ScenarioState Read_Scenario_INI(CCINIClass const & ini, bool is_mapgen)
 	/*
 	**
 	*/
-	if (Session.Type != GAME_NORMAL && !Session.Options.BridgeDestruction) {
+	if (!campaignScenario && !Session.Options.BridgeDestruction) {
 		Special.IsDestroyBridges = Session.Options.BridgeDestruction;
 	}
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	if (Android_LAN_Active() && !coCommanders && !Session.LoadGame && !Session.Play) {
+		Special.IsHarvesterImmune = Session.Options.HarvTruce;
+		Special.IsDestroyBridges = Session.Options.BridgeDestruction;
+		Special.IsFogOfWar = Session.Options.FogOfWar;
+	}
+#endif
 	Special.Apply_To_Game();
 
 	Call_Back();
@@ -2019,7 +2152,7 @@ ScenarioState Read_Scenario_INI(CCINIClass const & ini, bool is_mapgen)
 	Scen->Read_Waypoints(ini);
 
 	// Owners are resolved as objects are read, so start positions are settled ahead of them.
-	if (Session.Type != GAME_NORMAL && !is_mapgen && !Debug_Map) {
+	if (!campaignScenario && !is_mapgen && !Debug_Map) {
 		Assign_Start_Positions(official);
 		Read_Spawn_Houses(ini);
 	}
@@ -2175,7 +2308,7 @@ ScenarioState Read_Scenario_INI(CCINIClass const & ini, bool is_mapgen)
 	CCINIClass mini;
 	CCFileClass cfile;
 
-	if (Session.Type == GAME_NORMAL) {
+	if (campaignScenario) {
 		_splitpath(Scen->ScenarioName, NULL, NULL, buffer, NULL);
 		strcat(buffer, ".INI");
 		cfile.Set_Name(buffer);
@@ -2201,12 +2334,22 @@ ScenarioState Read_Scenario_INI(CCINIClass const & ini, bool is_mapgen)
 		if (cfile.Is_Available() == true) {
 			mini.Load(cfile, false);
 
-			if (mini.Is_Present(Scen->ScenarioName, "Name")) {
-				mini.Get_String(Scen->ScenarioName, "Name", "", Scen->Description, sizeof(Scen->Description));
+			char const * mission = Scen->ScenarioName;
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+			mission = Android_Mission_Text_Section(mini, mission);
+#endif
+			if (mini.Is_Present(mission, "Name")) {
+				mini.Get_String(mission, "Name", "", Scen->Description, sizeof(Scen->Description));
 			}
 
-			if (mini.Is_Present(Scen->ScenarioName, "Briefing")) {
-				mini.Get_String(Scen->ScenarioName, "Briefing", "", buffer, sizeof(buffer));
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+            extern bool Android_Spanish_Game(void);
+            bool const keep_map_briefing = Android_Spanish_Game() && Scen->BriefingText[0];
+#else
+            bool const keep_map_briefing = false;
+#endif
+			if (!keep_map_briefing && mini.Is_Present(mission, "Briefing")) {
+				mini.Get_String(mission, "Briefing", "", buffer, sizeof(buffer));
 
 				if (strlen(buffer) > 0) {
 					mini.Get_TextBlock(buffer, Scen->BriefingText, sizeof(Scen->BriefingText));
@@ -2248,7 +2391,7 @@ ScenarioState Read_Scenario_INI(CCINIClass const & ini, bool is_mapgen)
 	**	- Remove any flag spot overlays lying around
 	**	- If capture-the-flag is enabled, assign flags to cells.
 	*/
-	if (Session.Type != GAME_NORMAL && !is_mapgen) {
+	if (!campaignScenario && !is_mapgen) {
 		Multiplayer_Last_Minute_Fixups(ini.Get_Bool(BASIC, "Official", false));
 	}
 
@@ -2261,7 +2404,7 @@ ScenarioState Read_Scenario_INI(CCINIClass const & ini, bool is_mapgen)
 
 	Process_Deferred_Deletion();
 
-	if (Session.Type != GAME_NORMAL) {
+	if (!campaignScenario) {
 		Scen->Special = Special;
 	}
 
@@ -2284,7 +2427,7 @@ ScenarioState Read_Scenario_INI(CCINIClass const & ini, bool is_mapgen)
 		Map.Init_Fog_System();
 	}
 
-	if (Session.Type != GAME_NORMAL && PlayerPtr->IsObserver) {
+	if (!campaignScenario && PlayerPtr->IsObserver) {
 		PlayerPtr->Become_ObiWan();
 	}
 
@@ -2475,8 +2618,15 @@ void Assign_Houses(void)
 		housep->Scheme = Session.Color_Index_To_Scheme(player->Player.Color);
 		housep->Initialize_Radar_Color();
 
-		if (index == 0) {
-			PlayerPtr = housep;
+		#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+        if(Android_Shared_Skirmish()){
+            // Network identities stay in colour order but own no base or starting position.
+            housep->IsObserver=true;
+            housep->IsDefeated=true;
+        } else
+#endif
+        if (index == 0) {
+            PlayerPtr = housep;
 			PlayerPtr->IsPlayerControl = true;
 		}
 
@@ -2503,7 +2653,24 @@ void Assign_Houses(void)
 //		DebugString( "Assigned ID of %i to %s\n", house, player->Name );
 	}
 
-	// With nobody playing, only the computer's last enemy falling can end the match.
+	#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+    if(Android_Shared_Skirmish()){
+        auto type=HousesType(Session.Players[0]->Player.House);
+        int colour=0;
+        while(colour<7 && !color_used[colour])++colour;
+        PlayerPtr=new HouseClass(HouseTypes[type]);
+        PlayerPtr->IniName="Co-Commanders";
+        PlayerPtr->IsHuman=true;
+        PlayerPtr->IsPlayerControl=true;
+        PlayerPtr->Init_Data(colour,type,Session.Options.Credits);
+        PlayerPtr->Scheme=Session.Color_Index_To_Scheme(colour);
+        PlayerPtr->Initialize_Radar_Color();
+        PlayerPtr->Control.TechLevel=BuildLevel;
+        PlayerPtr->Assign_Handicap(DIFF_NORMAL);
+        PlayerPtr->SpawnWaypoint=-1;
+    }
+#endif
+    // With nobody playing, only the computer's last enemy falling can end the match.
 	Session.AIOnly = true;
 	for (i = 0; i < Session.Players.Count(); i++) {
 		if (!Session.Players[i]->Player.IsObserver) {
@@ -3515,7 +3682,7 @@ void ScenarioClass::Serialize(SaveStreamClass & stream)
 /// </summary>
 bool ScenarioClass::Is_Campaign_Base_AI(void) const
 {
-	return(Session.Type == GAME_NORMAL || IsMPAIBaseNodes);
+	return(Session.Uses_Campaign_Rules() || IsMPAIBaseNodes);
 }
 
 
@@ -3852,7 +4019,9 @@ bool ScenarioClass::Read_INI(CCINIClass const & ini)
 	IsInheritTimer = ini.Get_Bool(BASIC, "TimerInherit", IsInheritTimer);
 	IsEndOfGame = ini.Get_Bool(BASIC, "EndOfGame", IsEndOfGame);
 	TransitTheme = ini.Get_ThemeType(BASIC, "Theme", TransitTheme);
-	NewINIFormat = ini.Get_Int(BASIC, "NewINIFormat", 0);
+	// German FSNOD01 and FSNOD03 omit the format key. Packed TS maps
+	// encode terrain positions as 1000*y+x, not legacy 128*y+x.
+	NewINIFormat = ini.Get_Int(BASIC, "NewINIFormat", ini.Is_Present("IsoMapPack5") ? 4 : 0);
 	CarryOverPercent = ini.Get_Float(BASIC, "CarryOverMoney", CarryOverPercent);
 	CarryOverPercent = std::min(CarryOverPercent, 1.0);
 	CarryOverCap = ini.Get_Int(BASIC, "CarryOverCap", CarryOverCap);
@@ -3914,17 +4083,28 @@ bool ScenarioClass::Read_INI(CCINIClass const & ini)
 	**	Assign PlayerPtr by reading the player's house from the INI;
 	**	Must be done before any TechnoClass objects are created.
 	*/
-	if (Session.Type == GAME_NORMAL) {
+	#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+	bool const coCommanders = (Android_LAN_Co_Commanders() && !Android_Shared_Skirmish());
+#else
+	bool const coCommanders = false;
+#endif
+	if (Session.Type == GAME_NORMAL || coCommanders) {
 		HousesType house = ini.Get_HousesType(BASIC, "Player", HOUSE_NONE);
 		if (house == HOUSE_NONE) {
 			house = HOUSE_FIRST;
 		}
 		PlayerHouse = house;
 		PlayerPtr = House_From_HousesType(house);
-
+		if (PlayerPtr == NULL) return false;
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+		if (coCommanders && !Android_LAN_Bind_Commanders(*PlayerPtr)) return false;
+#endif
 	} else {
 		Assign_Houses();
-	}
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+        if(Android_Shared_Skirmish() && !Android_LAN_Bind_Commanders(*PlayerPtr))return false;
+#endif
+    }
 
 	PlayerPtr->IsHuman = true;
 	PlayerPtr->IsPlayerControl = true;

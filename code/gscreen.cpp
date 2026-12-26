@@ -45,8 +45,26 @@
 #include "always.h"
 
 #include "gscreen.h"
-#ifdef __ANDROID__
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
 #include "android_video.h"
+#include "android_controls.h"
+#include "android_shortcuts.h"
+#include "_convert.h"
+#include "dialog.h"
+#include "draw.h"
+#include "font.h"
+#include "scheme.h"
+#include "shapeset.h"
+#include "sidebar.h"
+#include "techno.h"
+#include "house.h"
+#include <array>
+#include <optional>
+#include "globals.h"
+#include "win.h"
+#include "movies.h"
+#include "special.hh"
+#include "scenario.h"
 #endif
 
 #include "_alpha.h"
@@ -72,8 +90,14 @@
 #include "zbuffer.h"
 
 #include "bench.hh"
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
+#include "android_options.h"
+#endif
 
 #include <algorithm>
+
+
+#include "tactical_draw.inc"
 
 void Multiplayer_Debug_Print(void);
 
@@ -600,15 +624,28 @@ void Update_Visible_Surface(Surface *surface, Rect *rect)
 	 */
 	VisibleSurface->Blit_From(dest_rect, *surface, src_rect, false, true);
 
-#ifdef __ANDROID__
+#if defined(__ANDROID__) || defined(OPENTS_PORTMASTER)
 	if (surface == CompositeSurface && ScenarioActive) {
 		Android_Video_Zoom_Battlefield(VisibleSurface);
 		Surface * const previous = LogicalSurface;
 		LogicalSurface = VisibleSurface;
+#ifdef __ANDROID__
 		Session.Messages.Draw();
+#endif
+		int chatX;
+		if (_dialog_count == 0 && GameInFocus && Android_Match_Chat_Button(chatX)) {
+			Rect const button(chatX, 0, 64, 16);
+			VisibleSurface->Fill_Rect(button, DSurface::Build_Hicolor_Pixel(20, 25, 19));
+			VisibleSurface->Draw_Rect(button, DSurface::Build_Hicolor_Pixel(114, 115, 95));
+			auto * scheme = Fetch_Scheme_By_Name(DEFAULT_GADGET_SCHEME);
+			if (scheme && scheme->Converter)
+				Simple_Text_Print("Chat", *VisibleSurface, button, Point2D(32, 2),
+					scheme, TBLACK, TPF_BUTTON, PURPLE);
+		}
 		LogicalSurface = previous;
 	}
 #endif
+	Draw_Tactical_Controls(surface == CompositeSurface);
 	Heal_Dialog_Controls();
 #ifdef __ANDROID__
 	DSurface * visible = static_cast<DSurface *>(VisibleSurface);

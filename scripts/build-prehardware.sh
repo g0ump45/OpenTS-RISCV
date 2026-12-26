@@ -1,11 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 root=$(cd -- "$(dirname -- "$0")/.." && pwd)
-native=/opt/opents-riscv-20261130/source
+native=/opt/opents-riscv-parity-20261205/source
 mkdir -p "$native"
-for item in CMakeLists.txt LICENSE.md THIRD_PARTY_NOTICES.md cmake code platform thirdparty scripts tests packaging; do
-    cp -a "$root/$item" "$native/"
-done
+python3 "$root/scripts/sync-build-source.py" "$root" "$native"
 export OPENTS_RISCV_SYSROOT=/opt/opents-riscv-20261130/sysroot
 cmake -S "$native" -B "$native/build-riscv64" -G Ninja \
     -DCMAKE_TOOLCHAIN_FILE="$native/cmake/toolchains/riscv64-linux-clang.cmake" \

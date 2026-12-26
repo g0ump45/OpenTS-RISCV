@@ -18,6 +18,10 @@ typedef struct PortMasterVideo {
     int height;
     SDL_bool cursor_visible;
     SDL_Point cursor;
+    const void *ui_pixels;
+    int ui_pitch, ui_count;
+    SDL_Rect ui_rects[2];
+    SDL_Texture *ui_texture;
     SDL_Rect zoom_source;
     SDL_Rect zoom_destination;
     SDL_Rect destination;

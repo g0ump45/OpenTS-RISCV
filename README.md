@@ -70,7 +70,7 @@ Attach the newest **`/userdata/saves/opents-riscv/logs/startup-*.log`** after cl
 
 ## Building from source
 
-Use the corresponding **source ZIP attached to the same release or draft** as your executable. For this build it is `OpenTS-RISCV-controls-20261212-r2-source.zip`; release snapshots can contain changes ahead of the default branch.
+The latest source is on `main`. For an exact match to a particular release, use the source ZIP attached to that release.
 
 See the [pre-hardware test guide](PREHARDWARE.md) for the prepared Batocera/QEMU lab, coverage and limits. It does not replace physical-device testing.
 

@@ -1,0 +1,1153 @@
+{
+  "source_android": "f8ca22e",
+  "en": [
+    {
+      "name": "TSinstaller.exe",
+      "label": "Base game",
+      "url": "https://downloads.cnc-comm.com/tiberian-sun/tsins/TSinstaller.exe",
+      "bytes": 65595640,
+      "sha256": "3e32c97d098ca161438d2d8dd3a6daf0c1ea510fbec481ba3b1cb2a2c09d6a3c",
+      "offset": 423433,
+      "packed": 64745742,
+      "properties": 93,
+      "dictionary": 33554432,
+      "entries": [
+        {
+          "name": "EXPAND01.MIX",
+          "offset": 2321274,
+          "bytes": 35604233,
+          "crc": 4276123153
+        },
+        {
+          "name": "GMENU.MIX",
+          "offset": 43010226,
+          "bytes": 3916077,
+          "crc": 2911998126
+        },
+        {
+          "name": "MAPS01.MIX",
+          "offset": 47049183,
+          "bytes": 3755663,
+          "crc": 2730310654
+        },
+        {
+          "name": "MULTI.MIX",
+          "offset": 50804846,
+          "bytes": 12166325,
+          "crc": 2948096531
+        },
+        {
+          "name": "PATCH.MIX",
+          "offset": 62971171,
+          "bytes": 887588,
+          "crc": 708846308
+        },
+        {
+          "name": "TIBSUN.MIX",
+          "offset": 63858759,
+          "bytes": 75094736,
+          "crc": 2492340761
+        },
+        {
+          "name": "RULES.INI",
+          "offset": 149751843,
+          "bytes": 239412,
+          "crc": 326394230
+        },
+        {
+          "name": "FIRESTRM.INI",
+          "offset": 149991255,
+          "bytes": 34504,
+          "crc": 2014559511
+        }
+      ]
+    },
+    {
+      "name": "campaign.exe",
+      "label": "Campaign and mission speech",
+      "url": "https://tore29.com/tsins/campaign.exe",
+      "bytes": 18675702,
+      "sha256": "24be98c809ec22ac83dc40ae6fdc736cd9e95ca274d1a7cfe7de8a050c2fe0e4",
+      "offset": 113299,
+      "packed": 18562147,
+      "properties": 93,
+      "dictionary": 16777216,
+      "entries": [
+        {
+          "name": "E01SCD01.MIX",
+          "offset": 0,
+          "bytes": 350116,
+          "crc": 2468485647
+        },
+        {
+          "name": "E01SCD02.MIX",
+          "offset": 350116,
+          "bytes": 275012,
+          "crc": 3908814375
+        },
+        {
+          "name": "MAPS01.MIX",
+          "offset": 625128,
+          "bytes": 3668236,
+          "crc": 3555112408
+        },
+        {
+          "name": "MAPS02.MIX",
+          "offset": 4293364,
+          "bytes": 3503740,
+          "crc": 3722274728
+        },
+        {
+          "name": "MAPS03.MIX",
+          "offset": 7797104,
+          "bytes": 3714132,
+          "crc": 1825015462
+        },
+        {
+          "name": "SIDECD01.MIX",
+          "offset": 11511236,
+          "bytes": 12304212,
+          "crc": 717140311
+        },
+        {
+          "name": "SIDECD02.MIX",
+          "offset": 23815448,
+          "bytes": 11141636,
+          "crc": 4278753378
+        }
+      ]
+    },
+    {
+      "name": "scores.exe",
+      "label": "Music",
+      "url": "https://tore29.com/tsins/scores.exe",
+      "bytes": 62194276,
+      "sha256": "856ad2bc16362f378b917a03d615facc24c64ae354f48da52833f802d3cb9313",
+      "offset": 113299,
+      "packed": 62080887,
+      "properties": 93,
+      "dictionary": 16777216,
+      "entries": [
+        {
+          "name": "SCORES.MIX",
+          "offset": 0,
+          "bytes": 75389377,
+          "crc": 3103875242
+        }
+      ]
+    },
+    {
+      "name": "movies01.exe",
+      "label": "GDI movies",
+      "url": "https://tore29.com/tsins/movies01.exe",
+      "bytes": 407068678,
+      "sha256": "f4c1a0800a06f7445bf1f3cc6aefc53dc4abd33d7ebbf100e73dd4a825d7e67a",
+      "offset": 110759,
+      "packed": 406957821,
+      "properties": 93,
+      "dictionary": 67108864,
+      "entries": [
+        {
+          "name": "MOVIES01.MIX",
+          "offset": 0,
+          "bytes": 489981546,
+          "crc": 3235634291
+        }
+      ]
+    },
+    {
+      "name": "movies02.exe",
+      "label": "Nod movies",
+      "url": "https://tore29.com/tsins/movies02.exe",
+      "bytes": 407904370,
+      "sha256": "11080939b0b76e3645e6828450fbae3e5755d081ce04120d86597c567797ea1e",
+      "offset": 110759,
+      "packed": 407793513,
+      "properties": 93,
+      "dictionary": 67108864,
+      "entries": [
+        {
+          "name": "MOVIES02.MIX",
+          "offset": 0,
+          "bytes": 490656915,
+          "crc": 4041663546
+        }
+      ]
+    },
+    {
+      "name": "movies03.exe",
+      "label": "Firestorm movies",
+      "url": "https://tore29.com/tsins/movies03.exe",
+      "bytes": 274570881,
+      "sha256": "91fd4db00877b1340f4f7fa3e76fba5bf51de756a9e5269d4892e10c8f268bc1",
+      "offset": 110759,
+      "packed": 274460024,
+      "properties": 93,
+      "dictionary": 67108864,
+      "entries": [
+        {
+          "name": "MOVIES03.MIX",
+          "offset": 0,
+          "bytes": 462370047,
+          "crc": 4035436416
+        }
+      ]
+    }
+  ],
+  "de": {
+    "name": "OpenTS-A-de-GameData.zip",
+    "label": "German game data",
+    "url": "https://github.com/g0ump45/OpenTS-A/releases/download/game-data/OpenTS-A-de-GameData.zip",
+    "bytes": 1901161361,
+    "sha256": "5c6877c64ce3323e9e1fc8c9ee62198af7b70c6ec2995bd233699853a66b60cb",
+    "offset": 0,
+    "packed": 0,
+    "properties": 0,
+    "dictionary": 0,
+    "entries": [
+      {
+        "name": "MISSION.INI",
+        "offset": 0,
+        "bytes": 27256,
+        "crc": 3575128600
+      },
+      {
+        "name": "MISSION1.INI",
+        "offset": 0,
+        "bytes": 14204,
+        "crc": 729692177
+      },
+      {
+        "name": "TUTORIAL.INI",
+        "offset": 0,
+        "bytes": 28298,
+        "crc": 3049565894
+      },
+      {
+        "name": "LANGUAGE.DLL",
+        "offset": 0,
+        "bytes": 135168,
+        "crc": 1386314488
+      },
+      {
+        "name": "FSGDI01.MAP",
+        "offset": 0,
+        "bytes": 110382,
+        "crc": 1282128991
+      },
+      {
+        "name": "FSGDI02.MAP",
+        "offset": 0,
+        "bytes": 248140,
+        "crc": 1202940707
+      },
+      {
+        "name": "FSGDI03.MAP",
+        "offset": 0,
+        "bytes": 157286,
+        "crc": 3042747554
+      },
+      {
+        "name": "FSGDI04.MAP",
+        "offset": 0,
+        "bytes": 166144,
+        "crc": 1233306246
+      },
+      {
+        "name": "FSGDI05.MAP",
+        "offset": 0,
+        "bytes": 215926,
+        "crc": 2168021405
+      },
+      {
+        "name": "FSGDI06.MAP",
+        "offset": 0,
+        "bytes": 138355,
+        "crc": 3048793496
+      },
+      {
+        "name": "FSGDI07.MAP",
+        "offset": 0,
+        "bytes": 257927,
+        "crc": 1859619799
+      },
+      {
+        "name": "FSGDI08.MAP",
+        "offset": 0,
+        "bytes": 257632,
+        "crc": 3850250697
+      },
+      {
+        "name": "FSGDI09.MAP",
+        "offset": 0,
+        "bytes": 327684,
+        "crc": 984869596
+      },
+      {
+        "name": "FSNOD01.MAP",
+        "offset": 0,
+        "bytes": 188246,
+        "crc": 2512354083
+      },
+      {
+        "name": "FSNOD02.MAP",
+        "offset": 0,
+        "bytes": 246638,
+        "crc": 4111174060
+      },
+      {
+        "name": "FSNOD03.MAP",
+        "offset": 0,
+        "bytes": 185262,
+        "crc": 901222473
+      },
+      {
+        "name": "FSNOD04.MAP",
+        "offset": 0,
+        "bytes": 135354,
+        "crc": 3799920548
+      },
+      {
+        "name": "FSNOD05.MAP",
+        "offset": 0,
+        "bytes": 154973,
+        "crc": 3554080551
+      },
+      {
+        "name": "FSNOD06.MAP",
+        "offset": 0,
+        "bytes": 225433,
+        "crc": 2385322395
+      },
+      {
+        "name": "FSNOD07.MAP",
+        "offset": 0,
+        "bytes": 156180,
+        "crc": 2553870621
+      },
+      {
+        "name": "FSNOD08.MAP",
+        "offset": 0,
+        "bytes": 209104,
+        "crc": 1053365706
+      },
+      {
+        "name": "FSNOD09.MAP",
+        "offset": 0,
+        "bytes": 342104,
+        "crc": 1683339765
+      },
+      {
+        "name": "GDI10A.MAP",
+        "offset": 0,
+        "bytes": 246062,
+        "crc": 342810206
+      },
+      {
+        "name": "GDI10B.MAP",
+        "offset": 0,
+        "bytes": 245815,
+        "crc": 3557118538
+      },
+      {
+        "name": "GDI11A.MAP",
+        "offset": 0,
+        "bytes": 130997,
+        "crc": 1187676547
+      },
+      {
+        "name": "GDI12A.MAP",
+        "offset": 0,
+        "bytes": 209402,
+        "crc": 3288323066
+      },
+      {
+        "name": "GDI1A.MAP",
+        "offset": 0,
+        "bytes": 87457,
+        "crc": 2819434323
+      },
+      {
+        "name": "GDI1ADSHP.MAP",
+        "offset": 0,
+        "bytes": 87457,
+        "crc": 1348695171
+      },
+      {
+        "name": "GDI2A.MAP",
+        "offset": 0,
+        "bytes": 133324,
+        "crc": 4157842739
+      },
+      {
+        "name": "GDI3A.MAP",
+        "offset": 0,
+        "bytes": 148780,
+        "crc": 2498634459
+      },
+      {
+        "name": "GDI3B.MAP",
+        "offset": 0,
+        "bytes": 152045,
+        "crc": 3257832338
+      },
+      {
+        "name": "GDI4A.MAP",
+        "offset": 0,
+        "bytes": 133365,
+        "crc": 4215124770
+      },
+      {
+        "name": "GDI5A.MAP",
+        "offset": 0,
+        "bytes": 170479,
+        "crc": 1980027978
+      },
+      {
+        "name": "GDI5B.MAP",
+        "offset": 0,
+        "bytes": 202666,
+        "crc": 2601105560
+      },
+      {
+        "name": "GDI5C.MAP",
+        "offset": 0,
+        "bytes": 213623,
+        "crc": 4178124650
+      },
+      {
+        "name": "GDI6A.MAP",
+        "offset": 0,
+        "bytes": 151254,
+        "crc": 1960266757
+      },
+      {
+        "name": "GDI6B.MAP",
+        "offset": 0,
+        "bytes": 257084,
+        "crc": 663087537
+      },
+      {
+        "name": "GDI7A.MAP",
+        "offset": 0,
+        "bytes": 218409,
+        "crc": 3840014152
+      },
+      {
+        "name": "GDI8A.MAP",
+        "offset": 0,
+        "bytes": 173596,
+        "crc": 2225274147
+      },
+      {
+        "name": "GDI9A.MAP",
+        "offset": 0,
+        "bytes": 236965,
+        "crc": 621490433
+      },
+      {
+        "name": "GDI9B.MAP",
+        "offset": 0,
+        "bytes": 203982,
+        "crc": 2957026556
+      },
+      {
+        "name": "GDI9C.MAP",
+        "offset": 0,
+        "bytes": 126416,
+        "crc": 3539792776
+      },
+      {
+        "name": "GDI9D.MAP",
+        "offset": 0,
+        "bytes": 226882,
+        "crc": 2230103897
+      },
+      {
+        "name": "NOD10A.MAP",
+        "offset": 0,
+        "bytes": 224763,
+        "crc": 1480132320
+      },
+      {
+        "name": "NOD11A.MAP",
+        "offset": 0,
+        "bytes": 299157,
+        "crc": 4252222688
+      },
+      {
+        "name": "NOD12A.MAP",
+        "offset": 0,
+        "bytes": 384586,
+        "crc": 1707549942
+      },
+      {
+        "name": "NOD12B.MAP",
+        "offset": 0,
+        "bytes": 104727,
+        "crc": 758142348
+      },
+      {
+        "name": "NOD1A.MAP",
+        "offset": 0,
+        "bytes": 84039,
+        "crc": 1327662064
+      },
+      {
+        "name": "NOD2A.MAP",
+        "offset": 0,
+        "bytes": 130120,
+        "crc": 3545833392
+      },
+      {
+        "name": "NOD3A.MAP",
+        "offset": 0,
+        "bytes": 154926,
+        "crc": 188195978
+      },
+      {
+        "name": "NOD3B.MAP",
+        "offset": 0,
+        "bytes": 103901,
+        "crc": 3600771204
+      },
+      {
+        "name": "NOD4A.MAP",
+        "offset": 0,
+        "bytes": 192986,
+        "crc": 1903891356
+      },
+      {
+        "name": "NOD4B.MAP",
+        "offset": 0,
+        "bytes": 189341,
+        "crc": 1263641637
+      },
+      {
+        "name": "NOD5A.MAP",
+        "offset": 0,
+        "bytes": 170386,
+        "crc": 3815924777
+      },
+      {
+        "name": "NOD6A.MAP",
+        "offset": 0,
+        "bytes": 161176,
+        "crc": 271252831
+      },
+      {
+        "name": "NOD6B.MAP",
+        "offset": 0,
+        "bytes": 149713,
+        "crc": 3362781077
+      },
+      {
+        "name": "NOD6C.MAP",
+        "offset": 0,
+        "bytes": 224786,
+        "crc": 1728321686
+      },
+      {
+        "name": "NOD7A.MAP",
+        "offset": 0,
+        "bytes": 217839,
+        "crc": 1718594155
+      },
+      {
+        "name": "NOD7B.MAP",
+        "offset": 0,
+        "bytes": 137678,
+        "crc": 359231611
+      },
+      {
+        "name": "NOD8A.MAP",
+        "offset": 0,
+        "bytes": 179403,
+        "crc": 88308578
+      },
+      {
+        "name": "NOD9A.MAP",
+        "offset": 0,
+        "bytes": 231516,
+        "crc": 1414452559
+      },
+      {
+        "name": "NOD9B.MAP",
+        "offset": 0,
+        "bytes": 164349,
+        "crc": 3799090371
+      },
+      {
+        "name": "TSDEMO1.MAP",
+        "offset": 0,
+        "bytes": 86728,
+        "crc": 3250571048
+      },
+      {
+        "name": "TSDEMO2.MAP",
+        "offset": 0,
+        "bytes": 85328,
+        "crc": 1505200941
+      },
+      {
+        "name": "E01SCD01.MIX",
+        "offset": 0,
+        "bytes": 593895,
+        "crc": 778872727
+      },
+      {
+        "name": "E01SCD02.MIX",
+        "offset": 0,
+        "bytes": 460119,
+        "crc": 787123324
+      },
+      {
+        "name": "E01VOX01.MIX",
+        "offset": 0,
+        "bytes": 7056798,
+        "crc": 1641353463
+      },
+      {
+        "name": "E01VOX02.MIX",
+        "offset": 0,
+        "bytes": 2634455,
+        "crc": 2287695375
+      },
+      {
+        "name": "MOVIES01.MIX",
+        "offset": 0,
+        "bytes": 584935806,
+        "crc": 4154258699
+      },
+      {
+        "name": "MOVIES02.MIX",
+        "offset": 0,
+        "bytes": 623900888,
+        "crc": 4158019577
+      },
+      {
+        "name": "MOVIES03.MIX",
+        "offset": 0,
+        "bytes": 606560992,
+        "crc": 4065295581
+      },
+      {
+        "name": "SIDECD01.MIX",
+        "offset": 0,
+        "bytes": 16732042,
+        "crc": 3662907973
+      },
+      {
+        "name": "SIDECD02.MIX",
+        "offset": 0,
+        "bytes": 13829092,
+        "crc": 4036797477
+      },
+      {
+        "name": "SIDENC01.MIX",
+        "offset": 0,
+        "bytes": 7299880,
+        "crc": 198696355
+      },
+      {
+        "name": "SIDENC02.MIX",
+        "offset": 0,
+        "bytes": 7338876,
+        "crc": 3780876306
+      },
+      {
+        "name": "SOUNDS.MIX",
+        "offset": 0,
+        "bytes": 4487236,
+        "crc": 3439842329
+      },
+      {
+        "name": "SPEECH01.MIX",
+        "offset": 0,
+        "bytes": 7232410,
+        "crc": 2069541629
+      },
+      {
+        "name": "SPEECH02.MIX",
+        "offset": 0,
+        "bytes": 6363915,
+        "crc": 3365628031
+      },
+      {
+        "name": "LANGRULE.INI",
+        "offset": 0,
+        "bytes": 13061,
+        "crc": 147567587
+      },
+      {
+        "name": "GMENU.MIX",
+        "offset": 0,
+        "bytes": 351378,
+        "crc": 671021814
+      }
+    ]
+  },
+  "fr": {
+    "name": "OpenTS-A-fr-GameData.zip",
+    "label": "French game data",
+    "url": "https://github.com/g0ump45/OpenTS-A/releases/download/game-data/OpenTS-A-fr-GameData.zip",
+    "bytes": 1677999600,
+    "sha256": "25ec5cd425ffbae1ba376d9a89defe050bd099a37beb0cf69f448fcb93bacb2a",
+    "offset": 0,
+    "packed": 0,
+    "properties": 0,
+    "dictionary": 0,
+    "entries": [
+      {
+        "name": "E01SCD01.MIX",
+        "offset": 0,
+        "bytes": 350116,
+        "crc": 43964251
+      },
+      {
+        "name": "E01SCD02.MIX",
+        "offset": 0,
+        "bytes": 275012,
+        "crc": 3581586518
+      },
+      {
+        "name": "EXPAND01.MIX",
+        "offset": 0,
+        "bytes": 37212444,
+        "crc": 48087915
+      },
+      {
+        "name": "GMENU.MIX",
+        "offset": 0,
+        "bytes": 3911052,
+        "crc": 3417041731
+      },
+      {
+        "name": "LANGUAGE.DLL",
+        "offset": 0,
+        "bytes": 135168,
+        "crc": 1207935163
+      },
+      {
+        "name": "MAPS01.MIX",
+        "offset": 0,
+        "bytes": 3669100,
+        "crc": 3049381200
+      },
+      {
+        "name": "MAPS02.MIX",
+        "offset": 0,
+        "bytes": 3504676,
+        "crc": 3363326402
+      },
+      {
+        "name": "MAPS03.MIX",
+        "offset": 0,
+        "bytes": 3714132,
+        "crc": 1312996354
+      },
+      {
+        "name": "MOVIES01.MIX",
+        "offset": 0,
+        "bytes": 491711436,
+        "crc": 2746250031
+      },
+      {
+        "name": "MOVIES02.MIX",
+        "offset": 0,
+        "bytes": 490057292,
+        "crc": 1967727706
+      },
+      {
+        "name": "MOVIES03.MIX",
+        "offset": 0,
+        "bytes": 462382436,
+        "crc": 2290019366
+      },
+      {
+        "name": "MULTI.MIX",
+        "offset": 0,
+        "bytes": 8559100,
+        "crc": 3684544108
+      },
+      {
+        "name": "PATCH.MIX",
+        "offset": 0,
+        "bytes": 887588,
+        "crc": 708846308
+      },
+      {
+        "name": "SCORES.MIX",
+        "offset": 0,
+        "bytes": 51332268,
+        "crc": 2725348827
+      },
+      {
+        "name": "SCORES01.MIX",
+        "offset": 0,
+        "bytes": 20079580,
+        "crc": 3842605726
+      },
+      {
+        "name": "SIDECD01.MIX",
+        "offset": 0,
+        "bytes": 12968148,
+        "crc": 412629345
+      },
+      {
+        "name": "SIDECD02.MIX",
+        "offset": 0,
+        "bytes": 11621908,
+        "crc": 894811763
+      },
+      {
+        "name": "TIBSUN.MIX",
+        "offset": 0,
+        "bytes": 75626000,
+        "crc": 1553278318
+      }
+    ]
+  },
+  "es": {
+    "page": "https://www.mediafire.com/file/5fro3j0hjjw9x4a/traduccion_ts-client.rar/file",
+    "bytes": 1535671541,
+    "sha256": "b7d7ce979073739ef24b6e1c934a00b9d382638d287c72c2c5d43c4151cd95a3",
+    "entries": [
+      {
+        "path": "Maps/Missions/fsgdi01.map",
+        "name": "FSGDI01.MAP",
+        "bytes": 110335
+      },
+      {
+        "path": "Maps/Missions/fsgdi02.map",
+        "name": "FSGDI02.MAP",
+        "bytes": 248116
+      },
+      {
+        "path": "Maps/Missions/fsgdi03.map",
+        "name": "FSGDI03.MAP",
+        "bytes": 157294
+      },
+      {
+        "path": "Maps/Missions/fsgdi04.map",
+        "name": "FSGDI04.MAP",
+        "bytes": 166114
+      },
+      {
+        "path": "Maps/Missions/fsgdi05.map",
+        "name": "FSGDI05.MAP",
+        "bytes": 215941
+      },
+      {
+        "path": "Maps/Missions/fsgdi06.map",
+        "name": "FSGDI06.MAP",
+        "bytes": 138273
+      },
+      {
+        "path": "Maps/Missions/fsgdi07.map",
+        "name": "FSGDI07.MAP",
+        "bytes": 258241
+      },
+      {
+        "path": "Maps/Missions/fsgdi08.map",
+        "name": "FSGDI08.MAP",
+        "bytes": 257644
+      },
+      {
+        "path": "Maps/Missions/fsgdi09.map",
+        "name": "FSGDI09.MAP",
+        "bytes": 328202
+      },
+      {
+        "path": "Maps/Missions/fsnod01.map",
+        "name": "FSNOD01.MAP",
+        "bytes": 188201
+      },
+      {
+        "path": "Maps/Missions/fsnod02.map",
+        "name": "FSNOD02.MAP",
+        "bytes": 246603
+      },
+      {
+        "path": "Maps/Missions/fsnod03.map",
+        "name": "FSNOD03.MAP",
+        "bytes": 186102
+      },
+      {
+        "path": "Maps/Missions/fsnod04.map",
+        "name": "FSNOD04.MAP",
+        "bytes": 135280
+      },
+      {
+        "path": "Maps/Missions/fsnod05.map",
+        "name": "FSNOD05.MAP",
+        "bytes": 154815
+      },
+      {
+        "path": "Maps/Missions/fsnod06.map",
+        "name": "FSNOD06.MAP",
+        "bytes": 225999
+      },
+      {
+        "path": "Maps/Missions/fsnod07.map",
+        "name": "FSNOD07.MAP",
+        "bytes": 156567
+      },
+      {
+        "path": "Maps/Missions/fsnod08.map",
+        "name": "FSNOD08.MAP",
+        "bytes": 209683
+      },
+      {
+        "path": "Maps/Missions/fsnod09.map",
+        "name": "FSNOD09.MAP",
+        "bytes": 342603
+      },
+      {
+        "path": "Maps/Missions/gdi10a.map",
+        "name": "GDI10A.MAP",
+        "bytes": 246062
+      },
+      {
+        "path": "Maps/Missions/gdi10b.map",
+        "name": "GDI10B.MAP",
+        "bytes": 245793
+      },
+      {
+        "path": "Maps/Missions/gdi11a.map",
+        "name": "GDI11A.MAP",
+        "bytes": 130944
+      },
+      {
+        "path": "Maps/Missions/gdi12a.map",
+        "name": "GDI12A.MAP",
+        "bytes": 209292
+      },
+      {
+        "path": "Maps/Missions/gdi1a.map",
+        "name": "GDI1A.MAP",
+        "bytes": 87453
+      },
+      {
+        "path": "Maps/Missions/gdi1adshp.map",
+        "name": "GDI1ADSHP.MAP",
+        "bytes": 87517
+      },
+      {
+        "path": "Maps/Missions/gdi2a.map",
+        "name": "GDI2A.MAP",
+        "bytes": 133326
+      },
+      {
+        "path": "Maps/Missions/gdi3a.map",
+        "name": "GDI3A.MAP",
+        "bytes": 148763
+      },
+      {
+        "path": "Maps/Missions/gdi3b.map",
+        "name": "GDI3B.MAP",
+        "bytes": 151953
+      },
+      {
+        "path": "Maps/Missions/gdi4a.map",
+        "name": "GDI4A.MAP",
+        "bytes": 133264
+      },
+      {
+        "path": "Maps/Missions/gdi5a.map",
+        "name": "GDI5A.MAP",
+        "bytes": 170451
+      },
+      {
+        "path": "Maps/Missions/gdi5b.map",
+        "name": "GDI5B.MAP",
+        "bytes": 202655
+      },
+      {
+        "path": "Maps/Missions/gdi5c.map",
+        "name": "GDI5C.MAP",
+        "bytes": 213614
+      },
+      {
+        "path": "Maps/Missions/gdi6a.map",
+        "name": "GDI6A.MAP",
+        "bytes": 151273
+      },
+      {
+        "path": "Maps/Missions/gdi6b.map",
+        "name": "GDI6B.MAP",
+        "bytes": 257054
+      },
+      {
+        "path": "Maps/Missions/gdi7a.map",
+        "name": "GDI7A.MAP",
+        "bytes": 218438
+      },
+      {
+        "path": "Maps/Missions/gdi8a.map",
+        "name": "GDI8A.MAP",
+        "bytes": 173521
+      },
+      {
+        "path": "Maps/Missions/gdi9a.map",
+        "name": "GDI9A.MAP",
+        "bytes": 236869
+      },
+      {
+        "path": "Maps/Missions/gdi9b.map",
+        "name": "GDI9B.MAP",
+        "bytes": 204008
+      },
+      {
+        "path": "Maps/Missions/gdi9c.map",
+        "name": "GDI9C.MAP",
+        "bytes": 126368
+      },
+      {
+        "path": "Maps/Missions/gdi9d.map",
+        "name": "GDI9D.MAP",
+        "bytes": 226824
+      },
+      {
+        "path": "Maps/Missions/nod10a.map",
+        "name": "NOD10A.MAP",
+        "bytes": 224691
+      },
+      {
+        "path": "Maps/Missions/nod11a.map",
+        "name": "NOD11A.MAP",
+        "bytes": 299113
+      },
+      {
+        "path": "Maps/Missions/nod12a.map",
+        "name": "NOD12A.MAP",
+        "bytes": 384512
+      },
+      {
+        "path": "Maps/Missions/nod12b.map",
+        "name": "NOD12B.MAP",
+        "bytes": 104603
+      },
+      {
+        "path": "Maps/Missions/nod1a.map",
+        "name": "NOD1A.MAP",
+        "bytes": 83984
+      },
+      {
+        "path": "Maps/Missions/nod2a.map",
+        "name": "NOD2A.MAP",
+        "bytes": 130157
+      },
+      {
+        "path": "Maps/Missions/nod3a.map",
+        "name": "NOD3A.MAP",
+        "bytes": 154839
+      },
+      {
+        "path": "Maps/Missions/nod3b.map",
+        "name": "NOD3B.MAP",
+        "bytes": 103783
+      },
+      {
+        "path": "Maps/Missions/nod4a.map",
+        "name": "NOD4A.MAP",
+        "bytes": 192913
+      },
+      {
+        "path": "Maps/Missions/nod4b.map",
+        "name": "NOD4B.MAP",
+        "bytes": 189291
+      },
+      {
+        "path": "Maps/Missions/nod5a.map",
+        "name": "NOD5A.MAP",
+        "bytes": 170300
+      },
+      {
+        "path": "Maps/Missions/nod6a.map",
+        "name": "NOD6A.MAP",
+        "bytes": 161132
+      },
+      {
+        "path": "Maps/Missions/nod6b.map",
+        "name": "NOD6B.MAP",
+        "bytes": 149643
+      },
+      {
+        "path": "Maps/Missions/nod6c.map",
+        "name": "NOD6C.MAP",
+        "bytes": 224748
+      },
+      {
+        "path": "Maps/Missions/nod7a.map",
+        "name": "NOD7A.MAP",
+        "bytes": 217814
+      },
+      {
+        "path": "Maps/Missions/nod7b.map",
+        "name": "NOD7B.MAP",
+        "bytes": 137612
+      },
+      {
+        "path": "Maps/Missions/nod8a.map",
+        "name": "NOD8A.MAP",
+        "bytes": 179442
+      },
+      {
+        "path": "Maps/Missions/nod9a.map",
+        "name": "NOD9A.MAP",
+        "bytes": 231518
+      },
+      {
+        "path": "Maps/Missions/nod9b.map",
+        "name": "NOD9B.MAP",
+        "bytes": 164286
+      },
+      {
+        "path": "MIX/MOVIES01.MIX",
+        "name": "MOVIES01.MIX",
+        "bytes": 1030965077
+      },
+      {
+        "path": "MIX/MOVIES02.MIX",
+        "name": "MOVIES02.MIX",
+        "bytes": 673418974
+      },
+      {
+        "path": "MIX/SideCD01.mix",
+        "name": "SIDECD01.MIX",
+        "bytes": 12094436
+      },
+      {
+        "path": "MIX/SideCD02.mix",
+        "name": "SIDECD02.MIX",
+        "bytes": 11924164
+      },
+      {
+        "path": "MIX/sounds.mix",
+        "name": "SOUNDS.MIX",
+        "bytes": 3101080
+      },
+      {
+        "path": "MIX/speech01.mix",
+        "name": "SPEECH01.MIX",
+        "bytes": 6219020
+      },
+      {
+        "path": "MIX/speech02.mix",
+        "name": "SPEECH02.MIX",
+        "bytes": 7067460
+      },
+      {
+        "path": "Resources/language_640x480.dll",
+        "name": "LANGUAGE.DLL",
+        "bytes": 135168
+      },
+      {
+        "path": "INI/LANGRULE.INI",
+        "name": "LANGRULE.INI",
+        "bytes": 8321
+      }
+    ]
+  }
+}
